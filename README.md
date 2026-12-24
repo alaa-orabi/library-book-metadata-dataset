@@ -2,7 +2,7 @@
 
 ## 1. Question
 What editions, subjects, languages and availability do the books on MIT OpenCourseWare course reading lists have,
-and which list items cannot be identified?
+and which list items cannot be identified??
 
 ## 2. Sources
 Details: [reports/source_evaluation.md](reports/source_evaluation.md).
