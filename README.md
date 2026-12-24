@@ -117,3 +117,4 @@ Median year: 1997 in citations, 1998 in the cleaned books.
 | Sama Taha | Dates, transformation and text | `src/dates.py`, `src/transformation.py`, `src/text.py` |
 | Loay Magdy | Integration and validation | `src/integration.py`, `src/validation.py` |
 | Jana Mohammed | Visualization and publishing | figures and final outputs in `src/publishing.py`, `src/pipeline.py`, `src/utils.py`, `config.yaml`, `schedule.md`, `README.md` |
+                
