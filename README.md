@@ -7,7 +7,7 @@ and which list items cannot be identified??
 ## 2. Sources
 Details: [reports/source_evaluation.md](reports/source_evaluation.md).
 
-| source | contains | main defects |
+| source | contains | main defects | 
 |---|---|---|
 | MIT OpenCourseWare readings/syllabus pages (scraped) | free-text book citations | ISBN-10/13 with or without hyphens, edition text inside titles, author names in different orders |
 | Open Library API | editions, works, authors, subjects | redirects, authors stored as references, missing pages |
