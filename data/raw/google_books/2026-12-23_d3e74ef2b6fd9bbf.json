@@ -1,0 +1,536 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 91,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "vWk6AAAACAAJ",
+      "etag": "b5oXmF0nanM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vWk6AAAACAAJ",
+      "volumeInfo": {
+        "title": "Lille by hvad så?",
+        "subtitle": "historien om Ranum Uddannelsescenter",
+        "authors": [
+          "Peter Ussing Olsen"
+        ],
+        "publishedDate": "1993",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8798157523"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788798157526"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=vWk6AAAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=vWk6AAAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Lille_by_hvad_s%C3%A5.html?hl=&id=vWk6AAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vWk6AAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UoBZkgAACAAJ",
+      "etag": "99dXwF0cMN8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UoBZkgAACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Seminarium i undervisningsåret 1880-81 - 1898-99",
+        "subtitle": "årsberetning",
+        "publishedDate": "1881",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:473877134"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=UoBZkgAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=UoBZkgAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Seminarium_i_undervisnings%C3%A5ret_18.html?hl=&id=UoBZkgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UoBZkgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UAFLuAAACAAJ",
+      "etag": "IdHgq/pMBUA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UAFLuAAACAAJ",
+      "volumeInfo": {
+        "title": "Ranum-Staten 1949-1949",
+        "authors": [
+          "Ejnar Poulsen"
+        ],
+        "publishedDate": "1949",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:770673941"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 185,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=UAFLuAAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=UAFLuAAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Staten_1949_1949.html?hl=&id=UAFLuAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UAFLuAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "efhRkgAACAAJ",
+      "etag": "Mxd1N6UfFoY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/efhRkgAACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Statsseminarium i undervisningsårene 1934-35 - 1948-49",
+        "publishedDate": "1937",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:473877196"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=efhRkgAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=efhRkgAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Statsseminarium_i_undervisnings%C3%A5r.html?hl=&id=efhRkgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=efhRkgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pGAnGQAACAAJ",
+      "etag": "W/MvP55ZeT8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pGAnGQAACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Seminarium 1948-73",
+        "subtitle": "årsskrift 1974",
+        "publishedDate": "1973",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:464577866"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=pGAnGQAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=pGAnGQAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Seminarium_1948_73.html?hl=&id=pGAnGQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pGAnGQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vR46kgAACAAJ",
+      "etag": "BcTLa0tGNfU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vR46kgAACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Seminarium i undervisningsåret 1879-80 - 1890-91",
+        "subtitle": "årsberetning",
+        "publishedDate": "1880",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:473877160"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=vR46kgAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=vR46kgAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Seminarium_i_undervisnings%C3%A5ret_18.html?hl=&id=vR46kgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vR46kgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3CdeNwAACAAJ",
+      "etag": "lgMXKfrTNas",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3CdeNwAACAAJ",
+      "volumeInfo": {
+        "title": "Den store danske encyklopaedi",
+        "subtitle": "Panama - Ranum. Bind 15",
+        "authors": [
+          "[Anonymus AC02666522]"
+        ],
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8777890329"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788777890321"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 648,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=3CdeNwAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=3CdeNwAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Den_store_danske_encyklopaedi.html?hl=&id=3CdeNwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3CdeNwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9qt8NQEACAAJ",
+      "etag": "+tNwXOcFrF4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9qt8NQEACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Statsseminarium 1848 - 1. September - 1948",
+        "authors": [
+          "Elevforeningen med Støtte af Undervisningsministeriet"
+        ],
+        "publishedDate": "1948",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:468368045"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=9qt8NQEACAAJ&dq=intitle:%22Ranum%22&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=9qt8NQEACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Statsseminarium_1848_1_September_1.html?hl=&id=9qt8NQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9qt8NQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OEWUYgEACAAJ",
+      "etag": "BQ56E7vmq40",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OEWUYgEACAAJ",
+      "volumeInfo": {
+        "title": "Fritidsaktiviteter i Ranum",
+        "subtitle": "et socialt og kulturelt anliggende : evaluering af projektet",
+        "authors": [
+          "Linda Oddershede"
+        ],
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:477140583"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 4,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=OEWUYgEACAAJ&dq=intitle:%22Ranum%22&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=OEWUYgEACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fritidsaktiviteter_i_Ranum.html?hl=&id=OEWUYgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OEWUYgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wrmAQwAACAAJ",
+      "etag": "Q18g4zEzQYg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wrmAQwAACAAJ",
+      "volumeInfo": {
+        "title": "Ranum By og Omegns Sparekasse 1872 1. Marts 1947",
+        "authors": [
+          "A. Pedersen",
+          "Ranum By og Omegns Sparekasse"
+        ],
+        "publishedDate": "1947",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:465109648"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 53,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=wrmAQwAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=wrmAQwAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_By_og_Omegns_Sparekasse_1872_1_Mar.html?hl=&id=wrmAQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wrmAQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

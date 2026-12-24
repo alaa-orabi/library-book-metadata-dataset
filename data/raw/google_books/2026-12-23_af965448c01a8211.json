@@ -1,0 +1,72 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "mT2yMgEACAAJ",
+      "etag": "Glk6Bj+78NQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mT2yMgEACAAJ",
+      "volumeInfo": {
+        "title": "Oracle9i",
+        "subtitle": "The Complete Reference",
+        "authors": [
+          "Kevin Loney",
+          "George Koch"
+        ],
+        "publishedDate": "2002",
+        "description": "Master all the powerful features of Oracle9i using the exclusive information inside this indispensable resource. Written by best-selling Oracle Press authors Kevin Loney and George Koch, this volume explains how to implement all the components of Oracle9i. This is a must-have reference for all Oracle professionals.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0072227079"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780072227079"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1256,
+        "printType": "BOOK",
+        "categories": [
+          "Oracle (Computer file)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=mT2yMgEACAAJ&dq=isbn:9780072227079&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=mT2yMgEACAAJ&dq=isbn:9780072227079&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Oracle9i.html?hl=&id=mT2yMgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mT2yMgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Written by best-selling Oracle Press authors Kevin Loney and George Koch, this volume explains how to implement all the components of Oracle9i. This is a must-have reference for all Oracle professionals."
+      }
+    }
+  ]
+}

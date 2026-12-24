@@ -1,0 +1,625 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 9,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nu4QEgAAQBAJ",
+      "etag": "qx5Np5EiAYE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nu4QEgAAQBAJ",
+      "volumeInfo": {
+        "title": "Email, Made Simple",
+        "subtitle": "Gmail, Outlook and a Tidy Inbox for Seniors: The Large-Print, Step-by-Step Guide for Beginners Over 60 to Reading, Replying, Attachments, Spam and Spotting a Scam Email",
+        "authors": [
+          "Richard Elhaj"
+        ],
+        "publisher": "Ryzon Limited Publishing",
+        "publishedDate": "2026-09-21",
+        "description": "Email is the oldest thing most people do online, and often the one that causes the most quiet dread: a lifetime of unread messages, uncertainty about which button replies to everyone, and worry about whether the next message is a bill or a scam. It is also the address your bank, your doctor and your family actually use, and the key that resets almost every other account you own, which is exactly why it deserves to be understood properly, not only endured. Inside this book: Work out which email service you actually have, and get back in when locked out Read every part of the inbox screen, in both Gmail and Outlook Reply, reply-all and forward, and know which one is about to embarrass you Send photographs and documents that arrive the right way round and the right size Set up folders in Outlook or labels in Gmail, and keep them under control Recognise a scam email using seven concrete tells Unsubscribe from marketing mail properly, and tame the spam folder Clear a decade of backlog in one afternoon, and keep it that way Use email on the phone and the computer without the two disagreeing The type is set in a genuinely large, 14.5-point size, every setting comes with the way back, and nothing is left in jargon without a plain explanation. It is written for an adult who wants a calm inbox, not a course in computing. Covers Gmail and Outlook side by side, so it stays useful whichever one you actually use.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PKEY:6610001383817"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 167,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nu4QEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nu4QEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=nu4QEgAAQBAJ&printsec=frontcover&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=nu4QEgAAQBAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Email_Made_Simple.html?hl=&id=nu4QEgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Email_Made_Simple-sample-epub.acsm?id=nu4QEgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Email_Made_Simple-sample-pdf.acsm?id=nu4QEgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nu4QEgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Inside this book: Work out which email service you actually have, and get back in when locked out Read every part of the inbox screen, in both Gmail and Outlook Reply, reply-all and forward, and know which one is about to embarrass you Send ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QsGQEQAAQBAJ",
+      "etag": "C3KDoeqoeSw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QsGQEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Inbox Influence",
+        "subtitle": "Mastering the Art of Building, Growing, and Profiting from Your Author Email List",
+        "authors": [
+          "Book Marketing Pro Press"
+        ],
+        "publisher": "eBookIt.com",
+        "publishedDate": "2025-10-21",
+        "description": "Transform Your Connection with Readers Into a Thriving Author Career Imagine having direct access to your most loyal readers–people who eagerly await every word you write. This book offers a complete roadmap for authors to build, grow, and monetize an email list that becomes the heartbeat of their writing journey. Whether you're just getting started or looking to deepen your relationship with your audience, Inbox Influence shows you how to turn casual browsers into devoted fans and consistent buyers. The journey begins by revealing the undeniable power of cultivating your own author email list. You'll learn how to identify your ideal readers and create magnetic sign-up offers that compel them to join your community instantly. Step-by-step guidance will help you set up an efficient infrastructure, from irresistible opt-in forms to choosing tools that fit your unique needs. Growth comes through strategy and authentic engagement. Discover how to organically expand your audience using your website and social media, and how collaboration with fellow authors can open doors to new readers. Plus, crafting newsletters that balance genuine value with subtle promotion will keep readers coming back for more. Take your efforts further by segmenting your list to personalize each message, and employ automation to nurture relationships on autopilot. The book also dives into proven monetization tactics–from exclusive offers to multiple income streams–empowering you to turn your list into a sustainable source of revenue. With detailed advice on tracking performance and best practices to maintain a healthy, compliant list, Inbox Influence equips you with everything needed for lasting success. If you're ready to gain control over your author platform and transform how you connect and profit from your readers, this guide is the key you've been searching for.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781456672737"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1456672738"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 113,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QsGQEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QsGQEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=QsGQEQAAQBAJ&printsec=frontcover&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=QsGQEQAAQBAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Inbox_Influence.html?hl=&id=QsGQEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Inbox_Influence-sample-epub.acsm?id=QsGQEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QsGQEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book offers a complete roadmap for authors to build, grow, and monetize an email list that becomes the heartbeat of their writing journey."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QzYiEgAAQBAJ",
+      "etag": "+qZdaec3IxI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QzYiEgAAQBAJ",
+      "volumeInfo": {
+        "title": "Hidden AI in Email: What can it read, write and send?",
+        "authors": [
+          "Russell Parrott"
+        ],
+        "publisher": "Russell Parrott",
+        "publishedDate": "2026-10-28",
+        "description": "An email summary can preserve the delivery date while losing the payment condition. A polished reply can turn an expectation into a promise. An internal note can help prepare an answer without belonging in the message the customer receives. Hidden AI in Email: What can it read, write and send? explores how AI helps organise correspondence, summarise conversations and prepare replies and what those activities can change. It follows the information available to the assistant, how that material is interpreted and what happens when somebody relies on the result. Written in plain English, this short book shows how useful assistance can make an unfinished conversation easier to understand without making it appear settled. Practical, fictional examples follow an outstanding artwork approval, a conditional delivery offer, a revised quotation and an internal discount limit. Each shows why the meaning of correspondence depends on more than its headline details. You will discover: 1.Which messages, attachments and connected records can contribute to an answer and why availability does not establish actual use. 2. How summaries can preserve or lose conditions, revisions and unresolved questions. 3. Why a summary of messages mentioning an attachment is not necessarily a summary of the attachment itself. 4. How drafting and rewriting can introduce unsupported deadlines, concessions or guarantees. 5. Why accurate internal information may still be unsuitable for the intended recipients. 6. What separates generating wording, accepting it into a draft and authorising its sending. 7. Why processing, retention and model training require separate answers. Part of Hidden AI: The Beginner Series, this independent guide focuses on information, interpretation and communication not simply writing faster or learning a particular supplier’s features. It includes a plain-English glossary and ten questions to help you examine your own setup. No technical knowledge is required.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 23,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QzYiEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QzYiEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=QzYiEgAAQBAJ&printsec=frontcover&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=QzYiEgAAQBAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Hidden_AI_in_Email_What_can_it_read_writ.html?hl=&id=QzYiEgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QzYiEgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Written in plain English, this short book shows how useful assistance can make an unfinished conversation easier to understand without making it appear settled."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SxfJEQAAQBAJ",
+      "etag": "UZdBAix8h7M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SxfJEQAAQBAJ",
+      "volumeInfo": {
+        "title": "E-mail Security Manual",
+        "subtitle": "A Practical Beginner to Advanced Guide to Protecting Your Digital Communication",
+        "authors": [
+          "Vijay Kumar Yadav "
+        ],
+        "publisher": "Vijay Kumar Yadav ",
+        "publishedDate": "2026-03-14",
+        "description": "**E-mail Security Manual: A Practical Beginner to Advanced Guide to Protecting Your Digital Communication** is a comprehensive and easy-to-understand resource designed to help readers safeguard their email accounts and online communication. In today’s digital world, email is essential for personal, academic, and business activities, making it a common target for cyber threats such as phishing, malware, spam, and identity theft. This practical guide explains the fundamentals of email security, including how to create strong passwords, recognize suspicious messages, use two-factor authentication, and handle attachments safely. It also covers advanced topics such as encryption, secure email configuration, data privacy awareness, and protection strategies for mobile users, students, professionals, and businesses. Written in a clear and structured format, this manual empowers readers with actionable tips, real-world examples, and security checklists. Whether you are a beginner or an experienced user, this book will help you build safe digital habits and confidently protect your email communication from evolving cyber threats.",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 19,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SxfJEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SxfJEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=SxfJEQAAQBAJ&printsec=frontcover&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=SxfJEQAAQBAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/E_mail_Security_Manual.html?hl=&id=SxfJEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/E_mail_Security_Manual-sample-pdf.acsm?id=SxfJEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SxfJEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Whether you are a beginner or an experienced user, this book will help you build safe digital habits and confidently protect your email communication from evolving cyber threats."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "q-A6EAAAQBAJ",
+      "etag": "xJVmmM+tKrQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q-A6EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Get Your Emails Delivered",
+        "authors": [
+          "Barb Drozdowich"
+        ],
+        "publisher": "Barb Drozdowich",
+        "publishedDate": "2019-09-23",
+        "description": "Do you struggle to understand how to communicate with readers effectively and efficiently? Are you frustrated by newsletters not being delivered? Do you feel like you are shouting into the void and no one is listening? Author Consultant Barb Drozdowich, turns her sights to explaining email deliverability in this down-to-earth book. She tackles the topics that many experts gloss over and takes them to level that anyone can understand. Get Your Emails Delivered attacks subjects such as: What are Spam filters and firewalls and why should you care? How to troubleshoot deliverability issues so you can reach more readers How can you increase reader engagement with your newsletter Get Your Emails Delivered is a part of a 3-book box set entitled The Complete Mailing List Toolkit. This box set takes a holistic approach to the subject of communicating with readers. Pick up this book and let Barb share her extensive knowledge of communicating with readers with you. Let this book make a difference in your understanding today!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781988821320"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1988821320"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 89,
+        "printType": "BOOK",
+        "categories": [
+          "Language Arts & Disciplines"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q-A6EAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q-A6EAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=q-A6EAAAQBAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=q-A6EAAAQBAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Get_Your_Emails_Delivered.html?hl=&id=q-A6EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q-A6EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Pick up this book and let Barb share her extensive knowledge of communicating with readers with you. Let this book make a difference in your understanding today!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ViJY0AEACAAJ",
+      "etag": "ZlHL5gw8vC0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ViJY0AEACAAJ",
+      "volumeInfo": {
+        "title": "Send",
+        "subtitle": "Why People Email So Badly and how to Do it Better",
+        "authors": [
+          "David Shipley",
+          "Will Schwalbe"
+        ],
+        "publisher": "Knopf",
+        "publishedDate": "2008",
+        "description": "Filled with real-life e-mail success (and horror) stories and a wealth of entertaining examples, \"Send\" reveals the hidden minefields and pitfalls of e-mail.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0307270602"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780307270603"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Business communication"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ViJY0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ViJY0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ViJY0AEACAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ViJY0AEACAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Send.html?hl=&id=ViJY0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ViJY0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Filled with real-life e-mail success (and horror) stories and a wealth of entertaining examples, &quot;Send&quot; reveals the hidden minefields and pitfalls of e-mail."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "y7k3tAEACAAJ",
+      "etag": "iCEN5ZsMIwo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/y7k3tAEACAAJ",
+      "volumeInfo": {
+        "title": "E-mail Security",
+        "subtitle": "How to Keep Your Electronic Messages Private",
+        "authors": [
+          "Bruce Schneier"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1024805628"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 365,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=y7k3tAEACAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=y7k3tAEACAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/E_mail_Security.html?hl=&id=y7k3tAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=y7k3tAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lDwfAQAAIAAJ",
+      "etag": "XA0b4PuT91c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lDwfAQAAIAAJ",
+      "volumeInfo": {
+        "title": "E-mail Security",
+        "subtitle": "How to Keep Your Electronic Messages Private",
+        "authors": [
+          "Bruce Schneier"
+        ],
+        "publishedDate": "1995-01-25",
+        "description": "The first full-length book on the provocative subject of e-mail privacy, E-Mail Security takes a hard look at issues of privacy in e-mail, rates the security of the most popular e-mail programs, and offers practical solutions in the form of today's two leading-edge encryption programs, PEM and PGP.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCSC:32106014247941"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 390,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lDwfAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lDwfAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=lDwfAQAAIAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=lDwfAQAAIAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/E_mail_Security.html?hl=&id=lDwfAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lDwfAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this book, security expert Bruce Schneier shows you how to protect your privacy by sealing your messages in &quot;electronic envelopes."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BTjg0QEACAAJ",
+      "etag": "jcdMw6x82qE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BTjg0QEACAAJ",
+      "volumeInfo": {
+        "title": "AI for Email Marketing and Digital Products",
+        "authors": [
+          "EDWIN. TRASK"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2026-02-20",
+        "description": "You've published a book. Maybe two. You're building a YouTube channel and people are watching. But when those readers and viewers are done, they disappear - and you have no way to reach them again unless they happen to find your next book on their own. That's the problem this book solves. AI for Email Marketing and Digital Products gives you the complete system for turning an audience you rent into an audience you own - and then converting that owned audience into income streams that go well beyond book royalties. The first half covers email marketing from the ground up: how to build a list from your existing books and YouTube channel, what to send and how often, how to write emails that people actually open and read, and how AI makes the entire operation manageable for one person working part-time. Edwin Trask built his email list while writing books and recording videos, without hiring help and without a marketing background. This book shows exactly how. The second half covers digital products - the courses, templates, guides, and resources that deliver your expertise in formats your readers will pay more for than a book and that you can create once and sell indefinitely. You'll learn how to identify the right product for your audience, how to build it with AI assistance, how to price it, and how to deliver it without a complicated technical setup. By the end of this book, you will have the tools to reach your audience directly, whenever you have something worth saying - and to offer them something worth buying. The audience is waiting. Now go build the relationship.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798249081218"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BTjg0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BTjg0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=BTjg0QEACAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=BTjg0QEACAAJ&dq=intitle:%22Who%E2%80%99s+Reading+Your+E-Mail%22+inauthor:%22Behar%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/AI_for_Email_Marketing_and_Digital_Produ.html?hl=&id=BTjg0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BTjg0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Edwin Trask built his email list while writing books and recording videos, without hiring help and without a marketing background. This book shows exactly how."
+      }
+    }
+  ]
+}

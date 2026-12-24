@@ -1,0 +1,660 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 13,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ZWZPAAAAMAAJ",
+      "etag": "QMDeBPm6Cuo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZWZPAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Introduction to Telephones and Telephone Systems",
+        "authors": [
+          "A. Michael Noll"
+        ],
+        "publisher": "Artech House Communications Li",
+        "publishedDate": "1998",
+        "description": "\"Introduction to Telephones and Telephone Systems\" provides a non-technical, easy-to-understand explanation of every major aspect of today's telecommunications systems perfect for telephone system managers, telecommunications sales professionals, and students. The book gives readers a comprehensive coverage of the four major areas of telephone systems--station apparatus, transmission, switching, signaling--plus fiber optics, PCS systems, regulatory issues and more.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015043820078"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 408,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZWZPAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZWZPAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ZWZPAAAAMAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ZWZPAAAAMAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_Telephones_and_Telephone.html?hl=&id=ZWZPAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZWZPAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The book gives readers a comprehensive coverage of the four major areas of telephone systems--station apparatus, transmission, switching, signaling--plus fiber optics, PCS systems, regulatory issues and more."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bPJPVXnlSekC",
+      "etag": "az/3wm8DJuE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bPJPVXnlSekC",
+      "volumeInfo": {
+        "title": "Wireless Basics",
+        "authors": [
+          "Harry E. Young"
+        ],
+        "publisher": "Apdg Publishing",
+        "publishedDate": "1999",
+        "description": "The third edition of the already popular line of Wireless Basics books explains how various wireless services work and their interconnection with traditional telephone networks. It is a well-known fact that wireless technology and services are continually changing. Author and industry veteran Harry E. Young understands these changes in the industry and provides descriptions and diagrams of typical interconnection arrangements for cellular, paging, PCS, land mobile radio, SMR and satellite systems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0872887170"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780872887176"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 204,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bPJPVXnlSekC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bPJPVXnlSekC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=bPJPVXnlSekC&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=bPJPVXnlSekC&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Wireless_Basics.html?hl=&id=bPJPVXnlSekC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bPJPVXnlSekC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The third edition of the already popular line of Wireless Basics books explains how various wireless services work and their interconnection with traditional telephone networks."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_VBPAAAAMAAJ",
+      "etag": "j+uzAqOvO/Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_VBPAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Introduction to Telephones & Telephone Systems",
+        "authors": [
+          "A. Michael Noll"
+        ],
+        "publisher": "Artech House Publishers",
+        "publishedDate": "1991",
+        "description": "The second edition contains updated and expanded chapters and many new illustrations. It places increased emphasis on digital technology and provides a new chapter on services.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015019475253"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 268,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_VBPAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_VBPAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=_VBPAAAAMAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=_VBPAAAAMAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_Telephones_Telephone_Sys.html?hl=&id=_VBPAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_VBPAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The second edition contains updated and expanded chapters and many new illustrations. It places increased emphasis on digital technology and provides a new chapter on services."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "72MOQmxCkx8C",
+      "etag": "xYeJNdRkrLI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/72MOQmxCkx8C",
+      "volumeInfo": {
+        "title": "Wireless Telecommunications",
+        "publishedDate": "1992",
+        "industryIdentifiers": [
+          {
+            "type": "ISSN",
+            "identifier": "10575391"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 20,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=72MOQmxCkx8C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=72MOQmxCkx8C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=72MOQmxCkx8C&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=72MOQmxCkx8C&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Wireless_Telecommunications.html?hl=&id=72MOQmxCkx8C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=72MOQmxCkx8C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SFaYPAAACAAJ",
+      "etag": "Bn61fFSog8g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SFaYPAAACAAJ",
+      "volumeInfo": {
+        "title": "Operator's Wireless Telegraph and Telephone Handbook",
+        "subtitle": "A Complete Treatise on the Construction and Operation of the Wireless Telegraph and Telephone (1",
+        "authors": [
+          "Victor Hugo Laughter"
+        ],
+        "publisher": "Kessinger Publishing",
+        "publishedDate": "2008-10-01",
+        "description": "This scarce antiquarian book is a facsimile reprint of the original. Due to its age, it may contain imperfections such as marks, notations, marginalia and flawed pages. Because we believe this work is culturally important, we have made it available as part of our commitment for protecting, preserving, and promoting the world's literature in affordable, high quality, modern editions that are true to the original work.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1437078877"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781437078879"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 212,
+        "printType": "BOOK",
+        "categories": [
+          "Law"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SFaYPAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SFaYPAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=SFaYPAAACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=SFaYPAAACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Operator_s_Wireless_Telegraph_and_Teleph.html?hl=&id=SFaYPAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SFaYPAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Because we believe this work is culturally important, we have made it available as part of our commitment for protecting, preserving, and promoting the world&#39;s literature in affordable, high quality, modern editions, that are true to their ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kWMZ0AEACAAJ",
+      "etag": "jmYF8dv6C1g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kWMZ0AEACAAJ",
+      "volumeInfo": {
+        "title": "Operator's Wireless Telegraph and Telephone Handbook: A Complete Treatise On the Construction and Operation of the Wireless Telegraph and Telephone, I",
+        "authors": [
+          "Victor Hugo Laughter"
+        ],
+        "publisher": "Legare Street Press",
+        "publishedDate": "2023-07-18",
+        "description": "Originally published in 1918, this comprehensive handbook provides detailed and practical information on the construction and operation of wireless telegraphs and telephones. Written for operators in the military and naval services, it includes information on codes, abbreviations, and best practices for effective communication. This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it. This work is in the \"public domain in the United States of America, and possibly other nations. Within the United States, you may freely copy and distribute this work, as no entity (individual or corporate) has a copyright on the body of the work. Scholars believe, and we concur, that this work is important enough to be preserved, reproduced, and made generally available to the public. We appreciate your support of the preservation process, and thank you for being an important part of keeping this knowledge alive and relevant.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1021660108"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781021660107"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kWMZ0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kWMZ0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=kWMZ0AEACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=kWMZ0AEACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Operator_s_Wireless_Telegraph_and_Teleph.html?hl=&id=kWMZ0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kWMZ0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it. This work is in the &quot;public domain in the United States of America, and possibly other nations."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3z_bAAAAMAAJ",
+      "etag": "D9yhAOpVKXo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3z_bAAAAMAAJ",
+      "volumeInfo": {
+        "title": "The Emerging World of Wireless Communications",
+        "publisher": "Brookings Institution Press",
+        "publishedDate": "1996",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015040985080"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 204,
+        "printType": "BOOK",
+        "categories": [
+          "Political Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3z_bAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3z_bAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=3z_bAAAAMAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=3z_bAAAAMAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Emerging_World_of_Wireless_Communica.html?hl=&id=3z_bAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3z_bAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "I947MQAACAAJ",
+      "etag": "+oDNxOBT9kw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/I947MQAACAAJ",
+      "volumeInfo": {
+        "title": "Cellular Mobile Telephone Service",
+        "subtitle": "An Overview of Radio System Aspects",
+        "authors": [
+          "A. G. H. Bacon",
+          "S. G. Chong",
+          "New Zealand Post Office. Engineer in Chief's Office. Professional Services Section"
+        ],
+        "publishedDate": "1986",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:152378585"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 25,
+        "printType": "BOOK",
+        "categories": [
+          "Cellular radio"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=I947MQAACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=I947MQAACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Cellular_Mobile_Telephone_Service.html?hl=&id=I947MQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=I947MQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wAUBGwAACAAJ",
+      "etag": "Jhpv3SrE0og",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wAUBGwAACAAJ",
+      "volumeInfo": {
+        "title": "Modern Telephone Service for the Home",
+        "publishedDate": "192?",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:28058912"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 32,
+        "printType": "BOOK",
+        "categories": [
+          "Telephone"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=wAUBGwAACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=wAUBGwAACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Modern_Telephone_Service_for_the_Home.html?hl=&id=wAUBGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wAUBGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5bfMsgEACAAJ",
+      "etag": "Rcmpl61Qygk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5bfMsgEACAAJ",
+      "volumeInfo": {
+        "title": "Manual of Wireless Telegraphy and Telephony (Classic Reprint)",
+        "authors": [
+          "A. Frederick Collins"
+        ],
+        "publishedDate": "2015-06-30",
+        "description": "Excerpt from Manual of Wireless Telegraphy and Telephony The tremendous strides in wireless during the past ten years have necessitated a revision of this Manual. In the matter of improved apparatus the alternating current transformer has largely taken the place of the induction coil and the auto receptor has all but superseded the coherer receptor in practical installations, with the result that both the working and the efficiency of stations have been greatly improved. Due to these and other advances it has been found expedient to segregate the chapter on The Apparatus of a Commercial Station and treat the transmitting and the receiving instruments separately. Aerials is a subject to which much new text has been added since the flat-tops or T aerial has come into general use together with better methods of suspension than those treated of in the previous editions of this Manual. Furthermore, considerable useful data have been appended under the caption of Suggestions to Operators relating to the management of stations. About the Publisher Forgotten Books publishes hundreds of thousands of rare and classic books. Find more at www.forgottenbooks.com This book is a reproduction of an important historical work. Forgotten Books uses state-of-the-art technology to digitally reconstruct the work, preserving the original format whilst repairing imperfections present in the aged copy. In rare cases, an imperfection in the original, such as a blemish or missing page, may be replicated in our edition. We do, however, repair the vast majority of imperfections successfully; any imperfections that remain are intentionally left to preserve the state of such historical works.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1330497880"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781330497883"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 324,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5bfMsgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5bfMsgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=5bfMsgEACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=5bfMsgEACAAJ&dq=intitle:%22Wireless+Telephone+Service%22+inauthor:%22Noll%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Manual_of_Wireless_Telegraphy_and_Teleph.html?hl=&id=5bfMsgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5bfMsgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "About the Publisher Forgotten Books publishes hundreds of thousands of rare and classic books. Find more at www.forgottenbooks.com This book is a reproduction of an important historical work."
+      }
+    }
+  ]
+}

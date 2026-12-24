@@ -1,0 +1,683 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 212,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "MX0_tAEACAAJ",
+      "etag": "jJUIkwGaax8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MX0_tAEACAAJ",
+      "volumeInfo": {
+        "title": "Finance Series",
+        "subtitle": "Reprints from 'Harvard Business Review'.",
+        "authors": [
+          "Harvard Business Review"
+        ],
+        "publishedDate": "196?",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1017829060"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 157,
+        "printType": "BOOK",
+        "categories": [
+          "Finance"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=MX0_tAEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=MX0_tAEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Finance_Series.html?hl=&id=MX0_tAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MX0_tAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "en4izQEACAAJ",
+      "etag": "CKoy+UbmaEY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/en4izQEACAAJ",
+      "volumeInfo": {
+        "title": "Harvard Business Review Library",
+        "subtitle": "Index",
+        "authors": [
+          "Harvard Business Review"
+        ],
+        "publishedDate": "1978",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:225945246"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Business literature"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=en4izQEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=en4izQEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harvard_Business_Review_Library.html?hl=&id=en4izQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=en4izQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "l11xEQAAQBAJ",
+      "etag": "xMbRLnj6CF0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/l11xEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Management Tips 2026: From Harvard Business Review",
+        "authors": [
+          "Harvard Business Review"
+        ],
+        "publisher": "Harvard Business Press",
+        "publishedDate": "2026-04-28",
+        "description": "A year's worth of quick, practical management advice from Harvard Business Review—all in one place. How to exude confidence. Present with style. Overcome overthinking. Give difficult feedback. To succeed at work, you need accessible, actionable, succinct ideas to help you solve your most common challenges. Drawing from Management Tip of the Day, HBR's most popular newsletter, this concise, handy annual collection is packed with easy-to-read tips on a broad range of topics. Management Tips 2026 puts the best management practices and insights, from top thinkers in the field, right at your fingertips. Pick it up any time you have a few minutes to spare, and you'll have a fresh, powerful idea you can immediately put into action. Want more tips in your inbox every workday? Subscribe to the Management Tip of the Day newsletter at hbr.org/newsletters.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798892792639"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 215,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=l11xEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=l11xEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=l11xEQAAQBAJ&printsec=frontcover&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=l11xEQAAQBAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Management_Tips_2026_From_Harvard_Busine.html?hl=&id=l11xEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Management_Tips_2026_From_Harvard_Busine-sample-epub.acsm?id=l11xEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Management_Tips_2026_From_Harvard_Busine-sample-pdf.acsm?id=l11xEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=l11xEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A year&#39;s worth of quick, practical management advice from Harvard Business Review—all in one place."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "l8iQtAEACAAJ",
+      "etag": "rqPx94LtEMk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/l8iQtAEACAAJ",
+      "volumeInfo": {
+        "title": "Harvard Business Review 2008: A Year of Management",
+        "publisher": "Harvard Business School Press",
+        "publishedDate": "2018-02-20",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1422155684"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781422155684"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=l8iQtAEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=l8iQtAEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harvard_Business_Review_2008_A_Year_of_M.html?hl=&id=l8iQtAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=l8iQtAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wep5EAAAQBAJ",
+      "etag": "Ac8NR66Dh4Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wep5EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Web3: The Insights You Need from Harvard Business Review",
+        "authors": [
+          "Harvard Business Review",
+          "Andrew McAfee",
+          "Jeff John Roberts",
+          "Reid Blackman",
+          "Molly White"
+        ],
+        "publisher": "Harvard Business Press",
+        "publishedDate": "2023-03-28",
+        "description": "Web3 may be the next big disrupter in business. Don't be caught unprepared. Blockchain and crypto aren't just for speculators anymore—they're the backbone of the rising decentralized internet. Web3 has the potential to rewrite the past decade's rules: monopolies may be shattered, the web could be remade, and an entirely new breed of products and services will likely emerge. Where does your business fit in? Web3: The Insights You Need from Harvard Business Review will show you how today's most innovative organizations are choosing Web3, experimenting with their brands, evaluating their risks, and preparing to win in the newer, better internet age. Business is changing. Will you adapt or be left behind? Get up to speed and deepen your understanding of the topics that are shaping your company's future with the Insights You Need from Harvard Business Review series. Featuring HBR's smartest thinking on fast-moving issues—blockchain, cybersecurity, AI, and more—each book provides the foundational introduction and practical case studies your organization needs to compete today and collects the best research, interviews, and analysis to get it ready for tomorrow. You can't afford to ignore how these issues will transform the landscape of business and society. The Insights You Need series will help you grasp these critical ideas—and prepare you and your company for the future.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781647824983"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1647824982"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 69,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wep5EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wep5EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=wep5EAAAQBAJ&printsec=frontcover&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=wep5EAAAQBAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Web3_The_Insights_You_Need_from_Harvard.html?hl=&id=wep5EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Web3_The_Insights_You_Need_from_Harvard-sample-epub.acsm?id=wep5EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Web3_The_Insights_You_Need_from_Harvard-sample-pdf.acsm?id=wep5EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wep5EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Web3: The Insights You Need from Harvard Business Review will show you how today&#39;s most innovative organizations are choosing Web3, experimenting with their brands, evaluating their risks, and preparing to win in the newer, better internet ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "byDEXqnCpNIC",
+      "etag": "CKwEEP/6MEA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/byDEXqnCpNIC",
+      "volumeInfo": {
+        "title": "Harvard Business Review on Rebuilding Your Business Model",
+        "authors": [
+          "Harvard Business Review"
+        ],
+        "publisher": "Harvard Business Press",
+        "publishedDate": "2011-05-10",
+        "description": "Revise your game plan--and profit from the change. If you need the best practices and ideas for creating business models that drive growth--but don't have time to find them--this book is for you. Here are 10 inspiring and useful perspectives, all in one place. This collection of HBR articles will help you: - Reinvent your business profitably - Set your model up for success with a winning competitive strategy - Test and change your assumptions about customers - Spot trends that could transform your business - Exploit disruptive technologies - Give traditional offerings a shot in the arm - Produce game changers for your industry or market - Build a new business in an established organization",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781422172148"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1422172147"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 290,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.6.8.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=byDEXqnCpNIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=byDEXqnCpNIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=byDEXqnCpNIC&printsec=frontcover&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=byDEXqnCpNIC&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harvard_Business_Review_on_Rebuilding_Yo.html?hl=&id=byDEXqnCpNIC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Harvard_Business_Review_on_Rebuilding_Yo-sample-epub.acsm?id=byDEXqnCpNIC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Harvard_Business_Review_on_Rebuilding_Yo-sample-pdf.acsm?id=byDEXqnCpNIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=byDEXqnCpNIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "If you need the best practices and ideas for creating business models that drive growth--but don&#39;t have time to find them--this book is for you. Here are 10 inspiring and useful perspectives, all in one place."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BytEAAAAIAAJ",
+      "etag": "BAD4UlXSkEs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BytEAAAAIAAJ",
+      "volumeInfo": {
+        "title": "Harvard Business Review",
+        "publishedDate": "1925",
+        "description": "Includes sections \"Review of business literature\" and \"Book notices.\"",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:20503475176"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 538,
+        "printType": "BOOK",
+        "categories": [
+          "Business"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.10.10.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BytEAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BytEAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=BytEAAAAIAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=BytEAAAAIAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harvard_Business_Review.html?hl=&id=BytEAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BytEAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Includes sections &quot;Review of business literature&quot; and &quot;Book notices.&quot;"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VR44aFA84AkC",
+      "etag": "3IGsLqLtl8M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VR44aFA84AkC",
+      "volumeInfo": {
+        "title": "Harvard Business Review on Finding & Keeping the Best People",
+        "authors": [
+          "Harvard Business Review"
+        ],
+        "publisher": "Harvard Business Press",
+        "publishedDate": "2011",
+        "description": "Is your company's top talent jumping ship as good replacements become harder to get? If you need the best practices and ideas for winning the race for talent--but don't have time to find them--this book is for you. Here are 11 inspiring and useful perspectives, all in one place. This collection of HBR articles will help you: - Look for good people in all the right places - Interview more effectively - Make--and keep--compelling promises to candidates and employees - Mitigate the risks of hiring stars from other companies - Coach and mentor to shore up commitment - Stretch promising employees' responsibilities - Rotate high performers into a variety of teams - Reverse the female brain drain",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781422162545"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1422162540"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VR44aFA84AkC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VR44aFA84AkC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=VR44aFA84AkC&printsec=frontcover&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=VR44aFA84AkC&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harvard_Business_Review_on_Finding_Keepi.html?hl=&id=VR44aFA84AkC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Harvard_Business_Review_on_Finding_Keepi-sample-pdf.acsm?id=VR44aFA84AkC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VR44aFA84AkC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "If you need the best practices and ideas for winning the race for talent--but don&#39;t have time to find them--this book is for you. Here are 11 inspiring and useful perspectives, all in one place."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RilergEACAAJ",
+      "etag": "yZ/6GXNM6es",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RilergEACAAJ",
+      "volumeInfo": {
+        "title": "Leadership Series",
+        "subtitle": "Reprints from Harvard Business Review",
+        "publishedDate": "1968",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:61344155"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Industrial management"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=RilergEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=RilergEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leadership_Series.html?hl=&id=RilergEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RilergEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vearEAAAQBAJ",
+      "etag": "+t6Q/2ytKg0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vearEAAAQBAJ",
+      "volumeInfo": {
+        "title": "HBR's 10 Must Reads for Business Students (with bonus article \"The Authenticity Paradox\" by Herminia Ibarra)",
+        "authors": [
+          "Harvard Business Review",
+          "Herminia Ibarra",
+          "Marcus Buckingham",
+          "Laura Morgan Roberts",
+          "Chris Anderson"
+        ],
+        "publisher": "Harvard Business Press",
+        "publishedDate": "2023-12-12",
+        "description": "Take your business education to the next level—and drive your career forward. If you read nothing else to stand out in class and prepare for what's next, read these 10 articles. We've combed through hundreds of Harvard Business Review articles and selected the best ones to help you learn the most important ideas in leadership and management, feel confident in your business classes, and be ready to thrive in any role you take on. This book will inspire you to: Succeed by playing to your strengths Learn to be more persuasive Give killer presentations Perfect your business-writing skills Find your authentic voice and leadership style Build a purposeful career This collection of articles includes \"Manage Your Work, Manage Your Life,\" by Boris Groysberg and Robin Abrahams, \"Harnessing the Science of Persuasion,\" by Robert B. Cialdini, \"How to Give a Killer Presentation,\" by Chris Anderson, \"The Science of Strong Business Writing,\" by Bill Birchard, \"How High Achievers Overcome Their Anxiety,\" by Morra Aarons-Mele, \"How to Play to Your Strengths,\" by Laura Morgan Roberts, Gretchen Spreitzer, Jane Dutton, Robert Quinn, Emily Heaphy, and Brianna Barker Caza, \"You're Not Powerless in the Face of Imposter Syndrome,\" by Keith D. Dorsey, \"The Feedback Fallacy,\" by Marcus Buckingham and Ashley Goodall, \"The Authenticity Paradox,\" by Herminia Ibarra, \"The C-Suite Skills That Matter Most,\" by Raffaella Sadun, Joseph Fuller, Stephen Hansen, and PJ Neal, \"Building an Ethical Career,\" by Maryam Kouchaki and Isaac Smith, and \"From Purpose to Impact,\" by Nick Craig and Scott Snook. HBR's 10 Must Reads paperback series is the definitive collection of books for new and experienced leaders alike. Leaders looking for the inspiration that big ideas provide, both to accelerate their own growth and that of their companies, should look no further. HBR's 10 Must Reads series focuses on the core topics that every ambitious manager needs to know: leadership, strategy, change, managing people, and managing yourself. Harvard Business Review has sorted through hundreds of articles and selected only the most essential reading on each topic. Each title includes timeless advice that will be relevant regardless of an ever‐changing business environment.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781647825881"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1647825881"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 254,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vearEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vearEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=vearEAAAQBAJ&printsec=frontcover&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=vearEAAAQBAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22III%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/HBR_s_10_Must_Reads_for_Business_Student.html?hl=&id=vearEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/HBR_s_10_Must_Reads_for_Business_Student-sample-epub.acsm?id=vearEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/HBR_s_10_Must_Reads_for_Business_Student-sample-pdf.acsm?id=vearEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vearEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book will inspire you to: Succeed by playing to your strengths Learn to be more persuasive Give killer presentations Perfect your business-writing skills Find your authentic voice and leadership style Build a purposeful career This ..."
+      }
+    }
+  ]
+}

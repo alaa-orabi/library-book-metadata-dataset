@@ -1,0 +1,244 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "wKrhBwAAQBAJ",
+      "etag": "ESTI+ekqaOY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wKrhBwAAQBAJ",
+      "volumeInfo": {
+        "title": "Elementary Probability Theory with Stochastic Processes",
+        "authors": [
+          "K. L. Chung"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2012-12-06",
+        "description": "A new feature of this edition consists of photogra phs of eight masters in the contemporary development of probability theory. All of them appear in the body of the book, though the few references there merely serve to give a glimpse of their manifold contributions. It is hoped that these vivid pictures will inspire in the reader a feeling that our science is a live endeavor created and pursued by real personalities. I have had the privilege of meeting and knowing most of them after studying their works and now take pleasure in introducing them to a younger generation. In collecting the photographs I had the kind assistance of Drs Marie-Helene Schwartz, Joanne Elliot, Milo Keynes and Yu. A. Rozanov, to whom warm thanks are due. A German edition of the book has just been published. I am most grateful to Dr. Herbert Vogt for his careful translation which resulted also in a consid erable number of improvements on the text of this edition. Other readers who were kind enough to send their comments include Marvin Greenberg, Louise Hay, Nora Holmquist, H. -E. Lahmann, and Fred Wolock. Springer-Verlag is to be complimented once again for its willingness to make its books \"immer besser. \" K. L. C. September 19, 1978 Preface to the Second Edition A determined effort was made to correct the errors in the first edition. This task was assisted by: Chao Hung-po, J. L. Doob, R. M. Exner, W. H.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781468493467"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1468493469"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 338,
+        "printType": "BOOK",
+        "categories": [
+          "Mathematics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wKrhBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wKrhBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=wKrhBwAAQBAJ&printsec=frontcover&dq=intitle:%22Elementary+Probability+Theory+with+Stochastic+Processes%22+inauthor:%22Chung%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wKrhBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wKrhBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5185.66,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 5185.66,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=wKrhBwAAQBAJ&rdid=book-wKrhBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5185660000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 5185660000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Elementary_Probability_Theory_with_Stoch-sample-pdf.acsm?id=wKrhBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wKrhBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A German edition of the book has just been published. I am most grateful to Dr. Herbert Vogt for his careful translation which resulted also in a consid erable number of improvements on the text of this edition."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jnMZAQAAIAAJ",
+      "etag": "ztWT8MuFu1o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jnMZAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Elementary Probability Theory with Stochastic Processes",
+        "authors": [
+          "Kai Lai Chung"
+        ],
+        "publishedDate": "1975",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105031832228"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 344,
+        "printType": "BOOK",
+        "categories": [
+          "Probabilities"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jnMZAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jnMZAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=jnMZAQAAIAAJ&dq=intitle:%22Elementary+Probability+Theory+with+Stochastic+Processes%22+inauthor:%22Chung%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=jnMZAQAAIAAJ&dq=intitle:%22Elementary+Probability+Theory+with+Stochastic+Processes%22+inauthor:%22Chung%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Elementary_Probability_Theory_with_Stoch.html?hl=&id=jnMZAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jnMZAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "safNnEOICL8C",
+      "etag": "z0c3lc59Ii8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/safNnEOICL8C",
+      "volumeInfo": {
+        "title": "Elementary Probability Theory",
+        "subtitle": "With Stochastic Processes and an Introduction to Mathematical Finance",
+        "authors": [
+          "K. L. Chung",
+          "Farid AitSahlia"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2006-07-14",
+        "description": "This book provides an introduction to probability theory and its applications. The emphasis is on essential probabilistic reasoning, which is illustrated with a large number of samples. The fourth edition adds material related to mathematical finance as well as expansions on stable laws and martingales. From the reviews: \"Almost thirty years after its first edition, this charming book continues to be an excellent text for teaching and for self study.\" -- STATISTICAL PAPERS",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "038795578X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780387955780"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 432,
+        "printType": "BOOK",
+        "categories": [
+          "Mathematics"
+        ],
+        "averageRating": 2.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.6.6.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=safNnEOICL8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=safNnEOICL8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=safNnEOICL8C&printsec=frontcover&dq=intitle:%22Elementary+Probability+Theory+with+Stochastic+Processes%22+inauthor:%22Chung%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=safNnEOICL8C&dq=intitle:%22Elementary+Probability+Theory+with+Stochastic+Processes%22+inauthor:%22Chung%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Elementary_Probability_Theory.html?hl=&id=safNnEOICL8C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Elementary_Probability_Theory-sample-pdf.acsm?id=safNnEOICL8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=safNnEOICL8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book provides an introduction to probability theory and its applications."
+      }
+    }
+  ]
+}

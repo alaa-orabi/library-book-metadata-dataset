@@ -1,0 +1,77 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "OqlpAAAAMAAJ",
+      "etag": "0f+eocR/bQs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OqlpAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Visual Explanations",
+        "subtitle": "Images and Quantities, Evidence and Narrative",
+        "authors": [
+          "Edward R. Tufte"
+        ],
+        "publishedDate": "1997",
+        "description": "Considers the effective presentation of information by graphic means.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015046492156"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 168,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=OqlpAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=OqlpAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=OqlpAAAAMAAJ&dq=isbn:9780961392123&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=OqlpAAAAMAAJ&dq=isbn:9780961392123&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Visual_Explanations.html?hl=&id=OqlpAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OqlpAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Considers the effective presentation of information by graphic means."
+      }
+    }
+  ]
+}

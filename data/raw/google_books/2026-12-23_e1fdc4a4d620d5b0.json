@@ -1,0 +1,82 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Kh3T3XFUfPQC",
+      "etag": "6MyONVNWl3M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Kh3T3XFUfPQC",
+      "volumeInfo": {
+        "title": "Notes on the Synthesis of Form",
+        "authors": [
+          "Christopher Alexander"
+        ],
+        "publisher": "Harvard University Press",
+        "publishedDate": "1964",
+        "description": "1. Introduction: The Need for Rationality. Part One. 2. Goodness of Fit. 3. The Source of Good Fit. 4. The Unselfconscious Process. 5. The Self-conscious Process. Part Two. 6. The Program. 7. The Realization of the Program. 8. Definitions. 9. Solution. Epilogue. Appendix 1. A Worked Example. Appendix. 2. Mathematical Treatment of Decomposition. Notes.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0674627512"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780674627512"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 228,
+        "printType": "BOOK",
+        "categories": [
+          "Architecture"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 4,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.9.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Kh3T3XFUfPQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Kh3T3XFUfPQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Kh3T3XFUfPQC&printsec=frontcover&dq=isbn:9780674627512&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Kh3T3XFUfPQC&dq=isbn:9780674627512&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Notes_on_the_Synthesis_of_Form.html?hl=&id=Kh3T3XFUfPQC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Notes_on_the_Synthesis_of_Form-sample-pdf.acsm?id=Kh3T3XFUfPQC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Kh3T3XFUfPQC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "1. Introduction: The Need for Rationality."
+      }
+    }
+  ]
+}

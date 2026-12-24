@@ -1,0 +1,82 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nHZslSr1gJAC",
+      "etag": "OBW8E+eK3qg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nHZslSr1gJAC",
+      "volumeInfo": {
+        "title": "UML Distilled",
+        "subtitle": "A Brief Guide to the Standard Object Modeling Language",
+        "authors": [
+          "Martin Fowler"
+        ],
+        "publisher": "Addison-Wesley Professional",
+        "publishedDate": "2004",
+        "description": "A guidebook to UML computer programming language, covering version 2.0 OMG UML Standard.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0321193687"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780321193681"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 26,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "7.11.11.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nHZslSr1gJAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nHZslSr1gJAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=nHZslSr1gJAC&printsec=frontcover&dq=isbn:9780321193681&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=nHZslSr1gJAC&dq=isbn:9780321193681&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/UML_Distilled.html?hl=&id=nHZslSr1gJAC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nHZslSr1gJAC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A guidebook to UML computer programming language, covering version 2.0 OMG UML Standard."
+      }
+    }
+  ]
+}

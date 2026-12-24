@@ -1,0 +1,604 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 8,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "CTm2jgEACAAJ",
+      "etag": "PBwRV43pFu0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CTm2jgEACAAJ",
+      "volumeInfo": {
+        "title": "Tim Berners-Lee",
+        "subtitle": "Inventor of the World Wide Web",
+        "authors": [
+          "Heather Moore Niver"
+        ],
+        "publisher": "PowerKids Press",
+        "publishedDate": "2016-08",
+        "description": "Presents the life of the man who invented the World Wide Web, including his childhood, his early career, and how he came up with the idea of hyperlinks.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1508147728"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781508147725"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 32,
+        "printType": "BOOK",
+        "categories": [
+          "Computer scientists"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CTm2jgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CTm2jgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=CTm2jgEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=CTm2jgEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tim_Berners_Lee.html?hl=&id=CTm2jgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CTm2jgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Presents the life of the man who invented the World Wide Web, including his childhood, his early career, and how he came up with the idea of hyperlinks."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dTQ3EgAAQBAJ",
+      "etag": "QMd91mRNcto",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dTQ3EgAAQBAJ",
+      "volumeInfo": {
+        "title": "معاني القرآن للنحاس",
+        "subtitle": "الجزء الرابع",
+        "authors": [
+          "أبو جعفر النحاس"
+        ],
+        "publisher": "نيوكور",
+        "publishedDate": "2026-11-26",
+        "description": "تفسير لآي التنزيل صنفه أبو جعفر النحاس المتوفى سنة 338 هـ، في علوم القرآن والبيان اللغوي. رتب المؤلف مادته على ترتيب سور المصحف، مبتدئا بتفسير سورة الفاتحة ثم البقرة وآل عمران، متتبعا السور والآيات حتى سورة الفتح وما بعدها، حيث يعنى فيه ببيان المعاني ودلالات الألفاظ وتوجيهها. ويضم هذا الجزء: «تفسير سورة الأعراف»، و«تفسير سورة الأنفال»، و«تفسير سورة التوبة»، و«تفسير سورة يونس»، و«تفسير سورة هود».",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786781071293"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6781071297"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 124,
+        "printType": "BOOK",
+        "categories": [
+          "Religion"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dTQ3EgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dTQ3EgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=dTQ3EgAAQBAJ&printsec=frontcover&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=dTQ3EgAAQBAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%D9%85%D8%B9%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86_%D9%84%D9%84%D9%86%D8%AD%D8%A7%D8%B3.html?hl=&id=dTQ3EgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/%D9%85%D8%B9%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86_%D9%84%D9%84%D9%86%D8%AD%D8%A7%D8%B3-sample-epub.acsm?id=dTQ3EgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/%D9%85%D8%B9%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86_%D9%84%D9%84%D9%86%D8%AD%D8%A7%D8%B3-sample-pdf.acsm?id=dTQ3EgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dTQ3EgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "تفسير لآي التنزيل صنفه أبو جعفر النحاس المتوفى سنة 338 هـ، في علوم القرآن والبيان اللغوي. رتب المؤلف مادته على ترتيب سور المصحف، ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UhOC0gEACAAJ",
+      "etag": "leWE7qjvbo8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UhOC0gEACAAJ",
+      "volumeInfo": {
+        "title": "World Wide Web",
+        "subtitle": "The Man Who Invented the Internet",
+        "authors": [
+          "Elisabeth Liley",
+          "Kevian Liley"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2026-09-03",
+        "description": "Synopsis: Timothy John Berners-Lee was born in London on 8 June 1955 to Conway Berners-Lee and Mary Lee Woods, two mathematicians who had met while programming the Ferranti Mark 1, the first commercially sold computer. Growing up in a household where punched cards and circuit diagrams were part of daily life, Tim developed early passions for model railways and electronics, teaching himself to solder and build control systems in a garden shed in southwest London. These childhood experiments with systems and connections laid the groundwork for a lifetime spent thinking about how information moves from one point to another. After attending Emanuel School in Wandsworth, where his practical skills in electronics and mathematics set him apart, Tim won a place at The Queen's College, Oxford. There he studied physics, achieving a first-class degree, but his most formative educational experience was building his own computer from a salvaged television set and a Motorola microprocessor. After three years back in England at Image Computer Systems, Tim returned to CERN in 1984 as a fellow. The information chaos had grown worse. The laboratory was building the Large Electron-Positron Collider, generating vast quantities of documentation, and the arrival of the Internet at CERN meant data was flowing in from across the world with no system to organise it. Tim spent years observing the problem, refining an idea that had begun with Enquire. On 12 March 1989, he submitted a proposal titled \"Information Management: A Proposal\" to his superiors. His boss, Mike Sendall, scribbled \"Vague but exciting\" across the top and gave him permission to proceed, along with a NeXT computer. Between 1990 and 1991, Tim wrote the foundational technologies of the World Wide Web. He created HTML, a simple markup language derived from SGML. He designed HTTP, a lightweight protocol for requesting documents across a network. He devised the URL, a universal addressing scheme that could identify any resource on any computer. He wrote the first browser, called WorldWideWeb, which ran on his NeXT machine and doubled as an editor. He wrote the first server software, httpd, and installed it on the same NeXT computer, which he labelled with a handwritten warning: \"This machine is a server. DO NOT POWER IT DOWN!!\" The first website, http: //info.cern.ch, went live in 1991, initially hosting only a handful of pages about the project itself. The critical decision came on 30 April 1993, when CERN released the web software into the public domain, renouncing all intellectual property rights. Tim had argued forcefully for this, understanding that a proprietary web would be a dead web. The gates opened. Mosaic, Netscape, and eventually Internet Explorer brought graphical browsing to the masses. Amazon, eBay, Google, and the entire edifice of modern e-commerce were built on protocols that Tim had given away for nothing. This book traces that journey from a post-war London childhood to the creation of the single most consequential information system in human history. It describes the technical craft, the institutional resistance, the quiet persistence, and the moral choice to keep the web open. It also reckons with the fortune that never was. Had Tim Berners-Lee chosen to patent his invention, to charge a license fee per user, per server, or per transaction, he would have become the wealthiest individual in history. Instead, he became a civil servant with a salary, a knight with no castle, and the man who gave away the internet so that everyone else could use it for free.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798171548087"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UhOC0gEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UhOC0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=UhOC0gEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=UhOC0gEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/World_Wide_Web.html?hl=&id=UhOC0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UhOC0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book traces that journey from a post-war London childhood to the creation of the single most consequential information system in human history."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GrAS0gEACAAJ",
+      "etag": "9rQUGzn17xU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GrAS0gEACAAJ",
+      "volumeInfo": {
+        "title": "كتاب الكبائر",
+        "authors": [
+          "ذهبي، محمد بن أحمد"
+        ],
+        "publishedDate": "2020",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1591619899"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Sin"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "ar",
+        "previewLink": "http://books.google.com.eg/books?id=GrAS0gEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=GrAS0gEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%A6%D8%B1.html?hl=&id=GrAS0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GrAS0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4d6T0gEACAAJ",
+      "etag": "ibpwrQZJ95o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4d6T0gEACAAJ",
+      "volumeInfo": {
+        "title": "Tim Berners-Lee",
+        "subtitle": "The Man Who Gave Us the Web: From the Birth of the World Wide Web to the Fight for Our Data, Digital Freedom, and the Future of AI",
+        "authors": [
+          "Daniel S Haynes"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2026-09-23",
+        "description": "What if the person who changed the way the world connects is now fighting to change what the Internet has become? In 1989, a relatively unknown computer scientist at CERN wrote a proposal that would transform modern life. His name was Tim Berners-Lee. Within a few years, his idea would become the World Wide Web-a technology that reshaped communication, business, education, entertainment, and everyday life. But Berners-Lee never intended to build a digital empire. He envisioned an open Web where information could move freely, people could connect across borders, and no single company would control the foundations of the system. Decades later, that vision faces challenges he could scarcely have imagined: powerful technology platforms, massive data collection, misinformation, algorithmic manipulation, and the rapidly expanding influence of artificial intelligence. Tim Berners-Lee: The Man Who Gave Us the Web follows the remarkable journey from a curious boy fascinated by computers to the inventor whose creation became part of everyday human life-and then into his continuing campaign to protect the principles that made the Web possible. Inside, discover: - The childhood and Oxford experiences that shaped Berners-Lee's unusual approach to technology - The problem at CERN that inspired his revolutionary 1989 proposal - How HTML, HTTP, URLs, the first browser, and the first web server came together - Why giving the Web away without licensing fees became one of his most consequential decisions - The creation of the World Wide Web Consortium and his fight for open standards - The growing concerns over privacy, surveillance, misinformation, and centralized platforms - His Solid project and the vision of putting personal data back under individual control - His evolving perspective on artificial intelligence and the emerging AI-powered Web - The enduring question of whether technology can remain powerful without taking power away from the people who use it This is more than the story of an invention. It is the story of a man confronting the consequences of his own creation-and asking whether the Web can still become what he originally imagined. For anyone who has ever used a website, searched for information, shared a photo, sent a message, or wondered what happens to their personal data online, Berners-Lee's story is surprisingly personal. The Web changed the world. Now, as artificial intelligence begins changing the Web itself, Tim Berners-Lee is once again asking what comes next. Step inside the extraordinary journey of the man who gave us the Web-and discover why his greatest contribution may not yet be finished. Get your copy today and explore the invention, the man, and the fight for the future of our digital world.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798176559491"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4d6T0gEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4d6T0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=4d6T0gEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=4d6T0gEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tim_Berners_Lee.html?hl=&id=4d6T0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4d6T0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Inside, discover: - The childhood and Oxford experiences that shaped Berners-Lee&#39;s unusual approach to technology - The problem at CERN that inspired his revolutionary 1989 proposal - How HTML, HTTP, URLs, the first browser, and the first ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5CU4EQAAQBAJ",
+      "etag": "iPiwQeyHCjg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5CU4EQAAQBAJ",
+      "volumeInfo": {
+        "title": "This Is for Everyone",
+        "subtitle": "The Unfinished Story of the World Wide Web",
+        "authors": [
+          "Tim Berners-Lee"
+        ],
+        "publisher": "Farrar, Straus and Giroux",
+        "publishedDate": "2025-09-09",
+        "description": "A Sunday Times Bestseller The inventor of the World Wide Web explores his vision’s promise—and how it can be redeemed for the future. Since its invention in 1989, the World Wide Web has changed everything—transforming humanity into the first digital species. Through the web, we live, work, dream, quarrel, and connect. It has launched a new era of creativity and collaboration while unleashing powerful forces that imperil truth and privacy and polarize public debate. As artificial intelligence supercharges the online experience, the stakes of understanding the web’s origins and evolution, and guiding its future, have never been greater. In This Is for Everyone, the web’s inventor, Sir Tim Berners-Lee, recounts the story of his iconic creation and offers a vital perspective on today’s most urgent technological questions. With his trademark humor and candor, he recounts how he arrived at CERN, the European Council for Nuclear Research, as a young engineer. At a time when the internet’s use was primarily academic, he foresaw its potential as a tool to connect people, information, and ideas. By inventing the World Wide Web, he realized this vision. Born in the same year as Steve Jobs and Bill Gates, Tim Berners-Lee would become a different kind of technologist, famously distributing his innovation for no commercial reward. As the web rapidly gained users around the world, he oversaw its global governance and developed HTML, HTTP, and other fundamental protocols. His goal was to unleash a wave of creativity and collaboration for the benefit of all—a goal he has pursued to this day. Peppered with rich anecdotes and amusing reflections, This Is for Everyone is a gripping, in-the-room account of the invention of the web, the foundation of our digital world. As the rapid development of artificial intelligence brings new risks and possibilities, Berners-Lee also offers a crucial guide to the decisions ahead—and proposes a new approach to the web that enables users to control their data and put it to rewarding new uses. In so doing, he shows how our digital lives can be reengineered for the sake of human flourishing rather than for profit or power.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780374612474"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0374612471"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 238,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.4.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5CU4EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5CU4EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=5CU4EQAAQBAJ&printsec=frontcover&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=5CU4EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5CU4EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 876.84,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 876.84,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=5CU4EQAAQBAJ&rdid=book-5CU4EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 876840000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 876840000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/This_Is_for_Everyone-sample-epub.acsm?id=5CU4EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5CU4EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In This Is for Everyone, the web’s inventor, Sir Tim Berners-Lee, recounts the story of his iconic creation and offers a vital perspective on today’s most urgent technological questions."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wK0xBWfL9GkC",
+      "etag": "xyfV3GMsyf4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wK0xBWfL9GkC",
+      "volumeInfo": {
+        "title": "Tim Berners-Lee",
+        "subtitle": "Inventor of the World Wide Web",
+        "authors": [
+          "Stephanie Sammartino McPherson"
+        ],
+        "publisher": "Twenty-First Century Books",
+        "publishedDate": "2009-09-01",
+        "description": "Chronicles the life and accomplishments of Tim Berners-Lee, inventor of the World Wide Web.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780822572732"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0822572737"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 116,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Nonfiction"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wK0xBWfL9GkC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wK0xBWfL9GkC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=wK0xBWfL9GkC&printsec=frontcover&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=wK0xBWfL9GkC&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Tim_Berners_Lee.html?hl=&id=wK0xBWfL9GkC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Tim_Berners_Lee-sample-epub.acsm?id=wK0xBWfL9GkC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Tim_Berners_Lee-sample-pdf.acsm?id=wK0xBWfL9GkC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wK0xBWfL9GkC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Chronicles the life and accomplishments of Tim Berners-Lee, inventor of the World Wide Web."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ie3h0QEACAAJ",
+      "etag": "dkvY3NOoWKM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ie3h0QEACAAJ",
+      "volumeInfo": {
+        "title": "This Is for Everyone",
+        "authors": [
+          "TIM. BERNERS-LEE"
+        ],
+        "publisher": "Pan Publishing",
+        "publishedDate": "2026-09-03",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1035023695"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781035023691"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Biography & Autobiography"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ie3h0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ie3h0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Ie3h0QEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Ie3h0QEACAAJ&dq=intitle:%22The+Man+Who+Invented+the+Web%22+inauthor:%22Wright%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/This_Is_for_Everyone.html?hl=&id=Ie3h0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ie3h0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this intimate memoir, Berners-Lee tells the story of his iconic invention, exploring how it launched a new era of creativity and collaboration while unleashing a commercial race that today imperils democracies and polarizes public debate ..."
+      }
+    }
+  ]
+}

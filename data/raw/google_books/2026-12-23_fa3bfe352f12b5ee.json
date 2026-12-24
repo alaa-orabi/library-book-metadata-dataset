@@ -1,0 +1,76 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "MPYJAQAAMAAJ",
+      "etag": "FjbrZ4/6o/M",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MPYJAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Electronic Commerce 2004",
+        "subtitle": "A Managerial Perspective",
+        "authors": [
+          "Efraim Turban"
+        ],
+        "publisher": "Prentice Hall",
+        "publishedDate": "2004",
+        "description": "Electronic Commerce 2004describes the essentials of electronic commercehow it is being conducted and managed as well as assessing its major opportunities, limitations, issues, and risks. It is a clear, simple, well-organized book, and provides all the basic definitions as well as logical support. Using extensive, vivid examples from large corporations, small businesses, government and not-for-profit agencies from all over the world, it makes the concepts presented come alive for readers.Beginning with a comprehensive introduction to E-commerce, the book explores internet marketing, B2B and C-commerce, E-marketplaces and internet consumerism, E-government, mobile commerce, auctions, security, electronic payment systems, and strategy and implementation to launch a successful E-commerce business.Written by experienced authors who are well-versed in real-world practices, this book will prove invaluable for managers and professional people in any functional area of business; as well as those in government, education, health services, and other areas that can benefit from a knowledge of e-commerce.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000116088430"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 758,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MPYJAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MPYJAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=MPYJAQAAMAAJ&dq=isbn:9780130094933&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=MPYJAQAAMAAJ&dq=isbn:9780130094933&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Electronic_Commerce_2004.html?hl=&id=MPYJAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MPYJAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Using extensive, vivid examples from large corporations, small businesses, government and not-for-profit agencies from all over the world, it makes the concepts presented come alive for readers.Beginning with a comprehensive introduction to ..."
+      }
+    }
+  ]
+}

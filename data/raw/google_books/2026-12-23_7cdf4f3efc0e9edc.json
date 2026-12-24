@@ -1,0 +1,687 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 91,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "cwZDDwAAQBAJ",
+      "etag": "NA82EJkPtxM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cwZDDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Enterprise System Architectures",
+        "subtitle": "Building Client Server and Web Based Systems",
+        "authors": [
+          "Mark Goodyear"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2017-12-14",
+        "description": "Experts from Andersen Consulting show you how to combine computing, communications, and knowledge to deliver a uniquely new-and entirely indispensable-competitive advantage. Lead, Follow, or get out of the way Your company's ability to sustain a competitive advantage is in jeopardy. Your competitors can imitate and improve faster than ever. You need to find ways to help your company discover and deliver and astounding solution, control its costs, and move on the next astounding solution. Web-based computing is the vital technology enabler for today's most important business opportunities, like E-Commerce. It is also the flexible foundation for future solutions. However, because of the complexities and difficulties it represents, it can be critical hurdle for IT shops and for an entire business. Enterprise Systems Architecture: Building Client/Server and Web-Based Systems is your guide through these complexities as you integrate your technology capabilities with your strategy, people, and processes to deliver astounding solutions. It Introduces you to basic principles and concepts, provides an overview of state-of-the-art in client/server and Web-based computing models, and develops a solid business case for implementation. Acquaints you with various technologies involved and describes a comprehensive network computing architecture. Details crucial analysis, design, and implementation issues, including design specifics for architectures, applications, and network; rollout strategies; and ongoing management of distributed operations. Explores emerging technologies and their likely impact on the future of netcentric computing. Here you'll find detailed information on the architectures and frameworks for network-based computing strategies for designing and implementing solutions strategies and methods for security. It also provides a full framework for testing applications, and in-depth dis",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781351450799"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1351450794"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 990,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cwZDDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cwZDDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=cwZDDwAAQBAJ&printsec=frontcover&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cwZDDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cwZDDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 8707.18,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 8707.18,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=cwZDDwAAQBAJ&rdid=book-cwZDDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 8707180000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 8707180000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Enterprise_System_Architectures-sample-epub.acsm?id=cwZDDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Enterprise_System_Architectures-sample-pdf.acsm?id=cwZDDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cwZDDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Lead, Follow, or get out of the way Your company&#39;s ability to sustain a competitive advantage is in jeopardy. Your competitors can imitate and improve faster than ever."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mgyeAAAACAAJ",
+      "etag": "PR3QAFiE/uU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mgyeAAAACAAJ",
+      "volumeInfo": {
+        "title": "Improving Application Development Productivity",
+        "subtitle": "Client-server Architecture and Database Servers",
+        "authors": [
+          "James Buzzard"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "089435342X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780894353420"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 49,
+        "printType": "BOOK",
+        "categories": [
+          "Client/server computing"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=mgyeAAAACAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=mgyeAAAACAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Improving_Application_Development_Produc.html?hl=&id=mgyeAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mgyeAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "umncYgEACAAJ",
+      "etag": "BvbjvvIRq8s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/umncYgEACAAJ",
+      "volumeInfo": {
+        "title": "Improving Application Development Productivity",
+        "subtitle": "Client-server Architecture and Database Server",
+        "authors": [
+          "James Buzzard",
+          "Chantico Pub. Co"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:24047325"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 53,
+        "printType": "BOOK",
+        "categories": [
+          "Application software"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=umncYgEACAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=umncYgEACAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Improving_Application_Development_Produc.html?hl=&id=umncYgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=umncYgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DaQZAQAAIAAJ",
+      "etag": "1Rhu+SmkU7c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DaQZAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Client-server Architecture",
+        "authors": [
+          "Alex Berson"
+        ],
+        "publisher": "McGraw-Hill Companies",
+        "publishedDate": "1992",
+        "description": "Describes in detail the much discussed but little understood client-server model--its architecture, components, benefits, and functions--as well as existing products and industry trends and standards. It's filled with practical examples and recommendations and emphasizes open systems and standards.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105002350408"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 488,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=DaQZAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=DaQZAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=DaQZAQAAIAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=DaQZAQAAIAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_server_Architecture.html?hl=&id=DaQZAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DaQZAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Describes in detail the much discussed but little understood client-server model--its architecture, components, benefits, and functions--as well as existing products and industry trends and standards."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hddQAAAAMAAJ",
+      "etag": "lyo3y+uUYg8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hddQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Developing Client/server Applications",
+        "authors": [
+          "William H. Inmon"
+        ],
+        "publisher": "Boston, Mass. : QED Technical Publishing Group",
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015022361557"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 242,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hddQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hddQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=hddQAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=hddQAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Developing_Client_server_Applications.html?hl=&id=hddQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hddQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "u8faAAAAMAAJ",
+      "etag": "yQ+kw77gSVs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/u8faAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Client/server System Design and Implementation",
+        "authors": [
+          "Larry T. Vaughn"
+        ],
+        "publisher": "McGraw-Hill Companies",
+        "publishedDate": "1994",
+        "description": "Client/Server System Design and Implementation provides you with a step-by-step plan for building a client/server environment, and fully explains open, semi-open, and closed architectures. It also analyzes major technological and market trends that impact client/server computing efforts.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015032476379"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=u8faAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=u8faAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=u8faAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=u8faAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_server_System_Design_and_Implemen.html?hl=&id=u8faAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=u8faAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Client/Server System Design and Implementation provides you with a step-by-step plan for building a client/server environment, and fully explains open, semi-open, and closed architectures."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3NBQAAAAMAAJ",
+      "etag": "xrFMHmsbjgg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3NBQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Implementing Production-Quality Client/Server Systems",
+        "authors": [
+          "Barbara Bochenski"
+        ],
+        "publishedDate": "1994",
+        "description": "Explains some of the more important developments happening in this field and does so in a manner that even the newest practitioner can understand. Ties together all the diverse elements of client/server (C/S) computing. Discusses which applications can be downsized and how to go about it. Describes numerous software products available for implementing C/S architecture including front-end tools, back-end servers, networking software, application development environments, security and systems management tools. Contains a significant amount of case histories which illustrate exactly how C/S systems are implemented.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015029110932"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 472,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3NBQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3NBQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=3NBQAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=3NBQAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Implementing_Production_Quality_Client_S.html?hl=&id=3NBQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3NBQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Explains some of the more important developments happening in this field and does so in a manner that even the newest practitioner can understand."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RtNQAAAAMAAJ",
+      "etag": "/HkvnIQ+4sE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RtNQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Client/server Computing",
+        "authors": [
+          "Dawna Travis Dewire"
+        ],
+        "publisher": "McGraw-Hill Companies",
+        "publishedDate": "1993",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015029933879"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 378,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.8.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RtNQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RtNQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=RtNQAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=RtNQAAAAMAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_server_Computing.html?hl=&id=RtNQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RtNQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CTWpPAAACAAJ",
+      "etag": "Oq78jb7YUFA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CTWpPAAACAAJ",
+      "volumeInfo": {
+        "title": "Develop Client/Server Architecture",
+        "authors": [
+          "Inmon"
+        ],
+        "publishedDate": "1993-09",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0471523755"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780471523758"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=CTWpPAAACAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=CTWpPAAACAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Develop_Client_Server_Architecture.html?hl=&id=CTWpPAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CTWpPAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AsJaAAAAYAAJ",
+      "etag": "hUfGkI4coF4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AsJaAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Client/Server Information Systems",
+        "subtitle": "A Business-Oriented Approach",
+        "authors": [
+          "James E. Goldman",
+          "Phillip T. Rawles",
+          "Julie R. Mariga"
+        ],
+        "publisher": "Wiley-Interscience",
+        "publishedDate": "1999",
+        "description": "This book is for the new courses on client server architecture and client server applications which are emerging in many MIS programs, particularly those with telecommunications concentrations. Because of its flexible organization and practical orientation it is appropriate for a wide variety of levels, including community college, undergraduate, and graduate. It incorporates the same pedagogical models and hands-on, business oriented emphasis which has been successful in Goldman's previous books.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PSU:000044415860"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 698,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=AsJaAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=AsJaAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=AsJaAAAAYAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=AsJaAAAAYAAJ&dq=intitle:%22Client/Server+Software+Architectures%E2%80%93An+Overview%22+inauthor:%22Sadoski%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_Server_Information_Systems.html?hl=&id=AsJaAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AsJaAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book is for the new courses on client server architecture and client server applications which are emerging in many MIS programs, particularly those with telecommunications concentrations."
+      }
+    }
+  ]
+}

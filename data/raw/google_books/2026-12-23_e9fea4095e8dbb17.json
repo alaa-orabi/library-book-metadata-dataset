@@ -1,0 +1,75 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "fOtSAAAAMAAJ",
+      "etag": "oSfcuIloenw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fOtSAAAAMAAJ",
+      "volumeInfo": {
+        "title": "The Irwin Handbook of Telecommunications, 5E",
+        "authors": [
+          "James Harry Green"
+        ],
+        "publisher": "McGraw Hill Professional",
+        "publishedDate": "2006",
+        "description": "\"Since the fourth edition of The Irwin Handbook of Telecommunications was published in 2000, wireless communications, high-profile mergers, broadband, Ethernet, and more have transformed the telecom industry. In this comprehensively revised and updated fifth edition, veteran telecom authority James Harry Green helps you understand the new concerns regarding wireless networks and security, covers new wiring standards and changes to the National Electric Code, evolving Ethernet and Local Area Network (LAN) standards, the transition toward converged voice and data, and much more.\"--Thomson Gale description",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015063242104"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 824,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fOtSAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fOtSAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=fOtSAAAAMAAJ&dq=isbn:9780071452229&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=fOtSAAAAMAAJ&dq=isbn:9780071452229&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Irwin_Handbook_of_Telecommunications.html?hl=&id=fOtSAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fOtSAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Since the fourth edition of The Irwin Handbook of Telecommunications was published in 2000, wireless communications, high-profile mergers, broadband, Ethernet, and more have transformed the telecom industry."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "QssKNAAACAAJ",
+      "etag": "cEWV+8Rt29Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QssKNAAACAAJ",
+      "volumeInfo": {
+        "title": "Murach's SQL for SQL Server",
+        "authors": [
+          "Bryan Syverson"
+        ],
+        "publisher": "Mike Murach & Associates",
+        "publishedDate": "2002",
+        "description": "Unlike most SQL books, this one starts by showing how to use SQL queries to get the data from an existing database because that is what every reader needs to know. Once that is established, the book presents the design and backend skills that database administrators need to know. The result is a great book for anyone who works with Microsoft SQL Server. The included CD has everything you need: Microsoft SQL Server 2000 Desktop Engine; Client tools for SQL Server; Database that is used for the book examples; Selected book examples so you can run them on your own PC.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1890774162"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781890774165"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Client/server computing"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QssKNAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QssKNAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=QssKNAAACAAJ&dq=isbn:9781890774165&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=QssKNAAACAAJ&dq=isbn:9781890774165&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Murach_s_SQL_for_SQL_Server.html?hl=&id=QssKNAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QssKNAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Once that is established, the book presents the design and backend skills that database administrators need to know. The result is a great book for anyone who works with Microsoft SQL Server."
+      }
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "z96iDwAAQBAJ",
+      "etag": "4zLCSsOmQrQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/z96iDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Strategic Analytics: The Insights You Need from Harvard Business Review",
+        "authors": [
+          "Harvard Business Review",
+          "Eric Siegel",
+          "Edward L. Glaeser",
+          "Cassie Kozyrkov",
+          "Thomas H. Davenport"
+        ],
+        "publisher": "Harvard Business Press",
+        "publishedDate": "2020-04-21",
+        "description": "Is your company ready for the next wave of analytics? Data analytics offer the opportunity to predict the future, use advanced technologies, and gain valuable insights about your business. But unless you're staying on top of the latest developments, your company is wasting that potential--and your competitors will be gaining speed while you fall behind. Strategic Analytics: The Insights You Need from Harvard Business Review will provide you with today's essential thinking about what data analytics are capable of, what critical talents your company needs to reap their benefits, and how to adopt analytics throughout your organization--before it's too late. Business is changing. Will you adapt or be left behind? Get up to speed and deepen your understanding of the topics that are shaping your company's future with the Insights You Need from Harvard Business Review series. Featuring HBR's smartest thinking on fast-moving issues--blockchain, cybersecurity, AI, and more--each book provides the foundational introduction and practical case studies your organization needs to compete today and collects the best research, interviews, and analysis to get it ready for tomorrow. You can't afford to ignore how these issues will transform the landscape of business and society. The Insights You Need series will help you grasp these critical ideas--and prepare you and your company for the future.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781633698994"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1633698998"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 92,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=z96iDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=z96iDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=z96iDwAAQBAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=z96iDwAAQBAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Strategic_Analytics_The_Insights_You_Nee.html?hl=&id=z96iDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=z96iDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Strategic Analytics: The Insights You Need from Harvard Business Review will provide you with today&#39;s essential thinking about what data analytics are capable of, what critical talents your company needs to reap their benefits, and how to ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RitXwQEACAAJ",
+      "etag": "IrU62+OzJkk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RitXwQEACAAJ",
+      "volumeInfo": {
+        "title": "Artificial Intelligence",
+        "subtitle": "The Insights You Need from Harvard Business Review",
+        "authors": [
+          "Harvard Business Review"
+        ],
+        "publisher": "HBR Insights",
+        "publishedDate": "2019",
+        "description": "Companies that don't use AI to their advantage will soon be left behind. Artificial intelligence and machine learning will drive a massive reshaping of the economy and society. What should you and your company be doing right now to ensure that your business is poised for success? These articles by AI experts and consultants will help you understand today's essential thinking on what AI is capable of now, how to adopt it in your organization, and how the technology is likely to evolve in the near future. Artificial Intelligence: The Insights You Need from Harvard Business Review will help you spearhead important conversations, get going on the right AI initiatives for your company, and capitalize on the opportunity of the machine intelligence revolution. Catch up on current topics and deepen your understanding of them with the Insights You Need series from Harvard Business Review. Featuring some of HBR's best and most recent thinking, Insights You Need titles are both a primer on today's most pressing issues and an extension of the conversation, with interesting research, interviews, case studies, and practical ideas to help you explore how a particular issue will impact your company and what it will mean for you and your business.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1633697894"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781633697898"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 160,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RitXwQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RitXwQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=RitXwQEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=RitXwQEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Artificial_Intelligence.html?hl=&id=RitXwQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RitXwQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Companies that don&#39;t use AI will soon be obsolete. Harvard Business Review brings today&#39;s most essential thinking on AI, and explains how companies can capitalize on the opportunity of the machine intelligence revolution."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xUV2wQEACAAJ",
+      "etag": "cmflfeFeY/0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xUV2wQEACAAJ",
+      "volumeInfo": {
+        "title": "Artificial Intelligence",
+        "subtitle": "The Insights You Need from Harvard Business Review",
+        "authors": [
+          "Harvard Business Review",
+          "Thomas H. Davenport",
+          "Erik Brynjolfsson",
+          "Andrew McAfee",
+          "H. James Wilson"
+        ],
+        "publisher": "HBR Insights",
+        "publishedDate": "2019-12-17",
+        "description": "Companies that don't use AI will soon be obsolete. From making faster, better decisions to automating rote work to enabling robots to respond to emotions, AI and machine learning are already reshaping business and society. What should you and your company be doing today to ensure that you're poised for success and keeping up with your competitors in the age of AI? Artificial Intelligence: The Insights You Need from Harvard Business Review brings you today's most essential thinking on AI and explains how to launch the right initiatives at your company to capitalize on the opportunity of the machine intelligence revolution. Business is changing. Will you adapt or be left behind? Get up to speed and deepen your understanding of the topics that are shaping your company's future with the Insights You Need from Harvard Business Review series. Featuring HBR's smartest thinking on fast-moving issues--blockchain, cybersecurity, AI, and more--each book provides the foundational introduction and practical case studies your organization needs to compete today and collects the best research, interviews, and analysis to get it ready for tomorrow. You can't afford to ignore how these issues will transform the landscape of business and society. The Insights You Need series will help you grasp these critical ideas--and prepare you and your company for the future.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1633698270"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781633698277"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 192,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xUV2wQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xUV2wQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=xUV2wQEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=xUV2wQEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Artificial_Intelligence.html?hl=&id=xUV2wQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xUV2wQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "What should you and your company be doing today to ensure that you&#39;re poised for success and keeping up with your competitors in the age of AI? Artificial Intelligence: The Insights You Need from Harvard Business Review brings you today&#39;s ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vvr6wAEACAAJ",
+      "etag": "34s5qM8Y4HM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vvr6wAEACAAJ",
+      "volumeInfo": {
+        "title": "Harvard Business Review on what Makes a Leader",
+        "authors": [
+          "Daniel Goleman",
+          "Michael MacCoby",
+          "John C. Beck",
+          "Thomas H. Davenport",
+          "Dan Ciampa"
+        ],
+        "publisher": "Harvard Business Press",
+        "publishedDate": "2001",
+        "description": "Originally published in the Harvard Business Review between 1998 and 2001, these eight articles present the thinking of management professionals and academics on the successful qualities of top management in business organizations. Annotation c. Book News, Inc., Portland, OR (booknews.com)",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1578516374"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781578516377"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 210,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vvr6wAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vvr6wAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=vvr6wAEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=vvr6wAEACAAJ&dq=intitle:%22Harvard+Business+Review%22+inauthor:%22Davenport%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Harvard_Business_Review_on_what_Makes_a.html?hl=&id=vvr6wAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vvr6wAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Originally published in the Harvard Business Review between 1998 and 2001, these eight articles present the thinking of management professionals and academics on the successful qualities of top management in business organizations."
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "vpHgAQAACAAJ",
+      "etag": "0cppjpBGXm8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vpHgAQAACAAJ",
+      "volumeInfo": {
+        "title": "Data Mining Techniques",
+        "subtitle": "For Marketing, Sales, and Customer Support",
+        "authors": [
+          "Michael J. A. Berry",
+          "Gordon S. Linoff"
+        ],
+        "publisher": "Wiley",
+        "publishedDate": "1997-06-10",
+        "description": "Who will remain a loyal customer and who won't? What kind of marketing approach is most likely to increase sales? What can customer buying patterns tell us about improving our inventory control? What type of credit approval process will work best for us and our customers? The answers to these and all your crucial business questions lie buried in your company's information systems. This book supplies you with powerful tools for mining them. Data Mining Techniques thoroughly acquaints you with the new generation of data mining tools and techniques and shows you how to use them to make better business decisions. One of the first practical guides to mining business data, it describes techniques for detecting customer behavior patterns useful in formulating marketing, sales, and customer support strategies. While database analysts will find more than enough technical information to satisfy their curiosity, technically savvy business and marketing managers will find the coverage eminently accessible. Here's your chance to learn all about: * How leading companies across North America are using data mining to beat the competition * How each tool works, and how to pick the right one for the job * Seven powerful techniques -cluster detection, memory-based reasoning, market basket analysis, genetic algorithms, link analysis, decision trees, and neural nets * How to prepare data sources for data mining, and how to evaluate and use the results you get Data Mining Techniques shows you how to quickly and easily tap the gold mine of business solutions lying dormant in your information systems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0471179809"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780471179801"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 464,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vpHgAQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vpHgAQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=vpHgAQAACAAJ&dq=isbn:9780471179801&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=vpHgAQAACAAJ&dq=isbn:9780471179801&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Data_Mining_Techniques.html?hl=&id=vpHgAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vpHgAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book supplies you with powerful tools for mining them. Data Mining Techniques thoroughly acquaints you with the new generation of data mining tools and techniques and shows you how to use them to make better business decisions."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "aA0yswEACAAJ",
+      "etag": "pkm7fEf2gSI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/aA0yswEACAAJ",
+      "volumeInfo": {
+        "title": "Data Mining Techniques",
+        "subtitle": "For Marketing, Sales, and Customer Support",
+        "authors": [
+          "Michael J. A. Berry",
+          "Gordon S. Linoff"
+        ],
+        "publisher": "Wiley",
+        "publishedDate": "1997-06-10",
+        "description": "Who will remain a loyal customer and who won't? What kind of marketing approach is most likely to increase sales? What can customer buying patterns tell us about improving our inventory control? What type of credit approval process will work best for us and our customers? The answers to these and all your crucial business questions lie buried in your company's information systems. This book supplies you with powerful tools for mining them. Data Mining Techniques thoroughly acquaints you with the new generation of data mining tools and techniques and shows you how to use them to make better business decisions. One of the first practical guides to mining business data, it describes techniques for detecting customer behavior patterns useful in formulating marketing, sales, and customer support strategies. While database analysts will find more than enough technical information to satisfy their curiosity, technically savvy business and marketing managers will find the coverage eminently accessible. Here's your chance to learn all about: * How leading companies across North America are using data mining to beat the competition * How each tool works, and how to pick the right one for the job * Seven powerful techniques -cluster detection, memory-based reasoning, market basket analysis, genetic algorithms, link analysis, decision trees, and neural nets * How to prepare data sources for data mining, and how to evaluate and use the results you get Data Mining Techniques shows you how to quickly and easily tap the gold mine of business solutions lying dormant in your information systems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0471179809"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780471179801"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 464,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=aA0yswEACAAJ&dq=isbn:9780471179801&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=aA0yswEACAAJ&dq=isbn:9780471179801&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Data_Mining_Techniques.html?hl=&id=aA0yswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=aA0yswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book supplies you with powerful tools for mining them. Data Mining Techniques thoroughly acquaints you with the new generation of data mining tools and techniques and shows you how to use them to make better business decisions."
+      }
+    }
+  ]
+}

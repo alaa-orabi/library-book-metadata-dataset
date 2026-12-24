@@ -1,0 +1,686 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 15,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "q95QAAAAMAAJ",
+      "etag": "U1JCdE36eww",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q95QAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems",
+        "authors": [
+          "Ramez Elmasri",
+          "Sham Navathe"
+        ],
+        "publisher": "Addison Wesley",
+        "publishedDate": "2000",
+        "description": "Fundamentals of Database Systems combines clear explanations of theory and design, broad coverage of models and real systems, and excellent examples with up-to-date introductions to modern database technologies. This edition is completely revised and updated, and reflects the latest trends in technological and application development. Professors Elmasri and Navathe focus on the relational model and include coverage of recent object-oriented developments. They also address advanced modeling and system enhancements in the areas of active databases, temporal and spatial databases, and multimedia information systems. This edition also surveys the latest application areas of data warehousing, data mining, web databases, digital libraries, GIS, and genome databases. New to the Third Edition *Reorganized material on data modeling to clearly separate entity relationship modeling, extended entity relationship modeling, and object-oriented modeling *Expanded coverage of the object-oriented and object/relational approach to data management, including ODMG and SQL3 * Uses examples from real database systems including OracleTM and Microsoft AccessAE * Includes discussion of decision support app",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015058888069"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1050,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 5,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=q95QAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=q95QAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=q95QAAAAMAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=q95QAAAAMAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems.html?hl=&id=q95QAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q95QAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This edition is completely revised and updated, and reflects the latest trends in technological and application development."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xdCuDAAAQBAJ",
+      "etag": "KHX5YH/HIUI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xdCuDAAAQBAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems, Global Edition",
+        "authors": [
+          "Ramez Elmasri",
+          "Shamkant B. Navathe"
+        ],
+        "publisher": "Pearson Higher Ed",
+        "publishedDate": "2016-07-26",
+        "description": "The full text downloaded to your computer With eBooks you can: search for key concepts, words and phrases make highlights and notes as you study share your notes with friends eBooks are downloaded to your computer and accessible either offline through the Bookshelf (available as a free download), available online and also via the iPad and Android apps. Upon purchase, you'll gain instant access to this eBook. Time limit The eBooks products do not have an expiry date. You will continue to access your digital ebook products whilst you have your Bookshelf installed. For database systems courses in Computer Science This book introduces the fundamental concepts necessary for designing, using, and implementing database systems and database applications. Our presentation stresses the fundamentals of database modeling and design, the languages and models provided by the database management systems, and database system implementation techniques. The book is meant to be used as a textbook for a one- or two-semester course in database systems at the junior, senior, or graduate level, and as a reference book. The goal is to provide an in-depth and up-to-date presentation of the most important aspects of database systems and applications, and related technologies. It is assumed that readers are familiar with elementary programming and data-structuring concepts and that they have had some exposure to the basics of computer organisation.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781292097626"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1292097620"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1273,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xdCuDAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xdCuDAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=xdCuDAAAQBAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=xdCuDAAAQBAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_Global.html?hl=&id=xdCuDAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xdCuDAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "For database systems courses in Computer Science This book introduces the fundamental concepts necessary for designing, using, and implementing database systems and database applications."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5QowoAEACAAJ",
+      "etag": "sa63ywgquRM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5QowoAEACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals Of Database Systems,1/e",
+        "authors": [
+          "Ramez Elmasri"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8177584766"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788177584769"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 955,
+        "printType": "BOOK",
+        "categories": [
+          "Database management"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=5QowoAEACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=5QowoAEACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_Of_Database_Systems_1_e.html?hl=&id=5QowoAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5QowoAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FLBcPwAACAAJ",
+      "etag": "wznY0nKI2g8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FLBcPwAACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems",
+        "authors": [
+          "Ramez Elmasri",
+          "Shamkant B. Navathe"
+        ],
+        "publisher": "Addison-Wesley",
+        "publishedDate": "2002-12-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "032118095X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780321180957"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=FLBcPwAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=FLBcPwAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems.html?hl=&id=FLBcPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FLBcPwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KPqaYgEACAAJ",
+      "etag": "7bjpJp4BJQo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KPqaYgEACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems",
+        "authors": [
+          "Navathe Shamkant B"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201352257"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201352252"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 873,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=KPqaYgEACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=KPqaYgEACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems.html?hl=&id=KPqaYgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KPqaYgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uq-FjVEBxtgC",
+      "etag": "VUUVdX1hU7w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uq-FjVEBxtgC",
+      "volumeInfo": {
+        "title": "Database Systems",
+        "subtitle": "Models, Languages, Design, and Application Programming",
+        "authors": [
+          "Ramez Elmasri",
+          "Shamkant B. Navathe"
+        ],
+        "publisher": "Pearson Education India",
+        "publishedDate": "2006-03",
+        "description": "\"Fundamentals of \"\"DATABASE SYSTEMS,\" Fifth Edition Ramez Elmasri, \"University of Texas at Arlington\" Shamkant B. Navathe, \"Georgia Institute of Technology\" ISBN 0-321-36957-2 \"Fundamentals of Database Systems \"is a leading example of a database text that approaches the subject from the technical, rather than the business perspective. It offers instructors more than enough material to choose from as they seek to balance coverage of theoretical with practical material, design with programming, application concerns with implementation issues, and items of historical interest with a view of cutting edge topics.\"\" \"-Henry A. Etlinger, Rochester Institute of Technology\" \" \" \"\"This is an outstanding, up-to-date database book, appropriate for both undergraduate and graduate courses. It contains good examples, and clearly describes how to design good, operable databases as well as retrieve and manipulate data from an existing database.\"\" \"-Peter Ng, The University of Texas - Pan American\" \" \" With clear explanations of theory and design, broad coverage of models and real systems, and an up-to-date introduction to modern database technologies, Elmasri and Navathe's text continues to be the leading introduction to database systems. Current, practical examples keep readers engaged while new end-of-chapter exercises and a new lab manual provide hands-on experience building database applications with modern technologies like Oracle(R), MySQL(R), and SQLServer(R). This Fifth Edition stays fresh with coverage of the latest, most popular database topics, including: Mobile databases, GIS and Genome Databases under emerging applications Database Security A new chapter on Web script programming for databases using PHP",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8131758982"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788131758984"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1196,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.10.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uq-FjVEBxtgC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uq-FjVEBxtgC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=uq-FjVEBxtgC&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=uq-FjVEBxtgC&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Database_Systems.html?hl=&id=uq-FjVEBxtgC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uq-FjVEBxtgC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "W2D3PgAACAAJ",
+      "etag": "3me6O0OmmUQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W2D3PgAACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems",
+        "authors": [
+          "Ramez A. Elmasri",
+          "Shamkrant Navathe",
+          "Rajshekhar Sunderraman"
+        ],
+        "publisher": "Addison Wesley Longman",
+        "publishedDate": "1998-05",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201385945"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201385946"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Database design"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=W2D3PgAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=W2D3PgAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems.html?hl=&id=W2D3PgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W2D3PgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Ol-GAAAACAAJ",
+      "etag": "jsU7GsRuVIc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ol-GAAAACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems/Oracle 9i Programming",
+        "authors": [
+          "Ramez Elmasri",
+          "Shamkant B. Navathe",
+          "Rajshekhar Sunderraman"
+        ],
+        "publisher": "Addison Wesley Longman",
+        "publishedDate": "2003-07",
+        "description": "Gain braids together two stories on very different scales. In one, Laura Body, divorced mother of two and a real-estate agent in the small town of Lacewood, Illinois, plunges into a new existence when she learns that she has ovarian cancer. In the other, Clare & Company, a soap manufacturer begun by three brothers in nineteenth-century Boston, grows over the course of a century and a half into an international consumer products conglomerate based in Laura's hometown. Clare's stunning growth reflects the kaleidoscopic history of America; Laura Body's life is changed forever by Clare. The novel's stunning conclusion reveals the countless invisible connections between the largest enterprises and the smallest lives.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0321206746"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780321206749"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Ol-GAAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Ol-GAAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Ol-GAAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Ol-GAAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_Oracle.html?hl=&id=Ol-GAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ol-GAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The novel&#39;s stunning conclusion reveals the countless invisible connections between the largest enterprises and the smallest lives."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xPC0DwAAQBAJ",
+      "etag": "x6oUT2yOjR0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xPC0DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems (Old Edition)",
+        "authors": [
+          "Elmasri",
+          "Navathe"
+        ],
+        "publisher": "Pearson Education India",
+        "publishedDate": "2008",
+        "description": "Fundamentals of Database Systems",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789332526501"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9332526508"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1176,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xPC0DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xPC0DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=xPC0DwAAQBAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=xPC0DwAAQBAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_Old_Edi.html?hl=&id=xPC0DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xPC0DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fundamentals of Database Systems"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SAKqBwAAQBAJ",
+      "etag": "76ItdtwPUmk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SAKqBwAAQBAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems: Pearson New International Edition",
+        "authors": [
+          "Ramez Elmasri",
+          "Shamkant Navathe"
+        ],
+        "publisher": "Pearson Higher Ed",
+        "publishedDate": "2013-08-29",
+        "description": "Clear explanations of theory and design, broad coverage of models and real systems, and an up-to-date introduction to modern database technologies result in a leading introduction to database systems. Intended for computer science majors, this text emphasizes math models, design issues, relational algebra, and relational calculus. A lab manual and problems give students opportunities to practice the fundamentals of design and implementation. Real-world examples serve as engaging, practical illustrations of database concepts. The Sixth Edition maintains its coverage of the most popular database topics, including SQL, security, and data mining, and features increased emphasis on XML and semi-structured data.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781292038032"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1292038039"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1088,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SAKqBwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SAKqBwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=SAKqBwAAQBAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=SAKqBwAAQBAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_Pearson.html?hl=&id=SAKqBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SAKqBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Intended for computer science majors, this text emphasizes math models, design issues, relational algebra, and relational calculus."
+      }
+    }
+  ]
+}

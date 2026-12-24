@@ -1,0 +1,469 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "GdTSP4NMdp4C",
+      "etag": "vft1rj2pjPk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GdTSP4NMdp4C",
+      "volumeInfo": {
+        "title": "Monster Under The Bed",
+        "authors": [
+          "Stan Davis"
+        ],
+        "publisher": "Simon and Schuster",
+        "publishedDate": "2011-01-18",
+        "description": "Companies in the business of providing knowledge -- for profit -- will dominate the 21st-century global marketplace. Can your business compete? In today's fast-paced world, knowledge is doubling nearly every seven years, while the life cycle of a business grows increasingly shorter. The best way -- and perhaps the only way -- to succeed is to become a \"knowledge-based\" business. In The Monster Under the Bed, Stan Davis and Jim Botkin show how: * Every business can become a knowledge business * Every employee can become a knowledge worker * Every customer can become a lifelong learner The Monster Under the Bed explains why it's necessary for businesses to educate employees and consumers. Consider the fact that the vast majority of 60 million PC owners, for example, learned to use their computers not at school but at work or at home. Davis and Botkin explain how any high-tech, low-tech, or no-tech company can discover new markets and create new sources of income by building future business on a knowledge-for-profit basis -- and how, once it does, its competitors must follow or fail. Filled with examples of high-profile companies that are riding the crest of this powerful wave, The Monster Under the Bed is an insightful exploration of the many ways that the knowledge-for-profit revolution will profoundly affect our businesses, our educational processes, and our everyday lives.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781439143773"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1439143773"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 196,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.5.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GdTSP4NMdp4C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GdTSP4NMdp4C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=GdTSP4NMdp4C&printsec=frontcover&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=GdTSP4NMdp4C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=GdTSP4NMdp4C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 678.36,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 678.36,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=GdTSP4NMdp4C&rdid=book-GdTSP4NMdp4C&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 678360000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 678360000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Monster_Under_The_Bed-sample-epub.acsm?id=GdTSP4NMdp4C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GdTSP4NMdp4C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In The Monster Under the Bed, Stan Davis and Jim Botkin show how: * Every business can become a knowledge business * Every employee can become a knowledge worker * Every customer can become a lifelong learner The Monster Under the Bed ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "riGf0QEACAAJ",
+      "etag": "RAYKDUoC5pw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/riGf0QEACAAJ",
+      "volumeInfo": {
+        "title": "Ziff Davis Smart Business",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:688353401"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=riGf0QEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=riGf0QEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ziff_Davis_Smart_Business.html?hl=&id=riGf0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=riGf0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "EtRHvwEACAAJ",
+      "etag": "sCKw2+yfDF4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/EtRHvwEACAAJ",
+      "volumeInfo": {
+        "title": "˜Theœ Business 2.0",
+        "authors": [
+          "John Allison",
+          "Jeremy Townend",
+          "Paul Emmerson"
+        ],
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1074860491"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=EtRHvwEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=EtRHvwEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The%C5%93_Business_2_0.html?hl=&id=EtRHvwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=EtRHvwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "c1oRJwAACAAJ",
+      "etag": "Z1ZZSgef50w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c1oRJwAACAAJ",
+      "volumeInfo": {
+        "title": "Blur",
+        "subtitle": "The Speed of Change in the Connected Economy",
+        "authors": [
+          "Stan Davis",
+          "Christopher Meyer"
+        ],
+        "publisher": "Capstone Publishing",
+        "publishedDate": "1999",
+        "description": "Get ready for a whole new world--a world of blur in which traditional boundaries between product and service, capital and people, buyer and seller, and real and virtual no longer apply. Stan Davis and Christopher Meyer have a front row seat to these tectonic changes and, in this groundbreaking book, they not only define the phenomenon but show businesses large and small how to thrive.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1841120820"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781841120829"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Information economy"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c1oRJwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c1oRJwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=c1oRJwAACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=c1oRJwAACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Blur.html?hl=&id=c1oRJwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c1oRJwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Get ready for a whole new world - a world of Blur in which traditional boundaries between product and service, capital and people, buyer and seller, and real and virtual no longer exist."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OpOizgEACAAJ",
+      "etag": "Q2KmEPEwnMo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OpOizgEACAAJ",
+      "volumeInfo": {
+        "title": "Journey to Success with Devin M. Davis",
+        "authors": [
+          "Devin M. Davis"
+        ],
+        "publishedDate": "2021-09-07",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1955176795"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781955176798"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=OpOizgEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=OpOizgEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Journey_to_Success_with_Devin_M_Davis.html?hl=&id=OpOizgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OpOizgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "XYHm0AEACAAJ",
+      "etag": "m1rt9ZN2qqE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/XYHm0AEACAAJ",
+      "volumeInfo": {
+        "title": "Digital Skills for Small Business Success",
+        "publishedDate": "2024",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8196913958"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788196913953"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=XYHm0AEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=XYHm0AEACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Digital_Skills_for_Small_Business_Succes.html?hl=&id=XYHm0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=XYHm0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5hNQPgAACAAJ",
+      "etag": "TlJEHqxGfag",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5hNQPgAACAAJ",
+      "volumeInfo": {
+        "title": "2020 Vision",
+        "subtitle": "Transform Your Business Today to Succeed in Tomorrow's Economy",
+        "authors": [
+          "Stanley Michael Davis",
+          "William Harley Davidson"
+        ],
+        "publisher": "Random House Business Books",
+        "publishedDate": "1991-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "071265089X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780712650892"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 223,
+        "printType": "BOOK",
+        "categories": [
+          "Business forecasting"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=5hNQPgAACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=5hNQPgAACAAJ&dq=intitle:%22How+it+Works.+Business+2.0%22+inauthor:%22Davis%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/2020_Vision.html?hl=&id=5hNQPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5hNQPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

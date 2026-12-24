@@ -1,0 +1,83 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "JJsM3Sedy0IC",
+      "etag": "lvS2tu0UXTU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JJsM3Sedy0IC",
+      "volumeInfo": {
+        "title": "Resonate",
+        "subtitle": "Present Visual Stories that Transform Audiences",
+        "authors": [
+          "Nancy Duarte"
+        ],
+        "publisher": "John Wiley & Sons",
+        "publishedDate": "2010-09-28",
+        "description": "Reveals the underlying story form of all great presentations that will not only create impact, but will move people to action Presentations are meant to inform, inspire, and persuade audiences. So why then do so many audiences leave feeling like they've wasted their time? All too often, presentations don't resonate with the audience and move them to transformative action. Just as the author's first book helped presenters become visual communicators, Resonate helps you make a strong connection with your audience and lead them to purposeful action. The author's approach is simple: building a presentation today is a bit like writing a documentary. Using this approach, you'll convey your content with passion, persuasion, and impact. Author has a proven track record, including having created the slides in Al Gore's Oscar-winning An Inconvenient Truth Focuses on content development methodologies that are not only fundamental but will move people to action Upends the usual paradigm by making the audience the hero and the presenter the mentor Shows how to use story techniques of conflict and resolution Presentations don't have to be boring ordeals. You can make them fun, exciting, and full of meaning. Leave your audiences energized and ready to take action with Resonate.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780470632017"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0470632011"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JJsM3Sedy0IC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JJsM3Sedy0IC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=JJsM3Sedy0IC&printsec=frontcover&dq=isbn:9780470632017&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=JJsM3Sedy0IC&dq=isbn:9780470632017&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Resonate.html?hl=&id=JJsM3Sedy0IC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Resonate-sample-pdf.acsm?id=JJsM3Sedy0IC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JJsM3Sedy0IC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Read this book, absorb this book, practice what it preaches, and you&#39;ll be on your way to being a great communicator. Thanks, Nancy.&quot; —Ken Blanchard, Co-author of The One Minute Manager, Recipient of Golden Gavel Award"
+      }
+    }
+  ]
+}

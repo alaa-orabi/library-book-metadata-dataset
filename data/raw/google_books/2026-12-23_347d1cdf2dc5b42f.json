@@ -1,0 +1,76 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "pJ5QAAAAMAAJ",
+      "etag": "qVmfIZmJN0c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pJ5QAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Software Requirements & Specifications",
+        "subtitle": "A Lexicon of Practice, Principles, and Prejudices",
+        "authors": [
+          "Michael James Jackson"
+        ],
+        "publisher": "Addison-Wesley Professional",
+        "publishedDate": "1995",
+        "description": "With a spice of wit and illuminating illustration, this collection of 75 short pieces deals with topics in the field of software requirements analysis, specifications and design. The author emphasizes the need to structure and analyze problems, not just specify a solution.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015034860646"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 256,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pJ5QAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pJ5QAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=pJ5QAAAAMAAJ&dq=isbn:9780201877120&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=pJ5QAAAAMAAJ&dq=isbn:9780201877120&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Software_Requirements_Specifications.html?hl=&id=pJ5QAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pJ5QAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "With a spice of wit and illuminating illustration, this collection of 75 short pieces deals with topics in the field of software requirements analysis, specifications and design."
+      }
+    }
+  ]
+}

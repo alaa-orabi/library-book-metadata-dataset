@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ZM5l8XBXYfwC",
+      "etag": "1QNSluFT430",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ZM5l8XBXYfwC",
+      "volumeInfo": {
+        "title": "Beginning ASP.NET 4.5: in C# and VB",
+        "authors": [
+          "Imar Spaanjaars"
+        ],
+        "publisher": "John Wiley & Sons",
+        "publishedDate": "2012-11-06",
+        "description": "The ultimate programming guide to ASP.NET 4.5, by popular author and Microsoft MVP Imar Spaanjaars Updated for ASP.NET 4.5, this introductory book is filled with helpful examples and contains a user-friendly, step-by-step format. Written by popular author and Microsoft ASP.NET MVP Imar Spaanjaars, this book walks you through ASP.NET, Microsoft's technology for building dynamically generated web pages. This edition retains the highly accessible approach to building the Planet Wrox website example, an online community site featuring product reviews, picture sharing, bonus content for registered users, and more. Contains the comprehensive guide to the latest technology additions to ASP.NET 4.5 Shows how to build basic ASP.NET web pages and configure their server Includes information on how to add features with pre-built server controls Reveals how to design pages and make them consistent Contains the information needed for getting user input and displaying data Beginning ASP.NET 4.5 in C# and VB uses Spaanjaars's distinct writing style to put you at ease with learning ASP.NET 4.5.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781118311806"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1118311809"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 888,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ZM5l8XBXYfwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ZM5l8XBXYfwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ZM5l8XBXYfwC&printsec=frontcover&dq=isbn:9781118311806&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ZM5l8XBXYfwC&dq=isbn:9781118311806&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Beginning_ASP_NET_4_5_in_C_and_VB.html?hl=&id=ZM5l8XBXYfwC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Beginning_ASP_NET_4_5_in_C_and_VB-sample-pdf.acsm?id=ZM5l8XBXYfwC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ZM5l8XBXYfwC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Beginning ASP.NET 4.5 in C# and VB: Highlights the latest features of ASP.NET 4.5 and Visual Studio® 2012 Details how to work with ASP.NET 4.5 controls Explains what the ASP.NET state engine is and why it is important Shares advice for ..."
+      }
+    }
+  ]
+}

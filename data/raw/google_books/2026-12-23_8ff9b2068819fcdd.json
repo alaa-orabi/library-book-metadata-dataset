@@ -1,0 +1,59 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Ono_QwAACAAJ",
+      "etag": "2q/wss7n6Pk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Ono_QwAACAAJ",
+      "volumeInfo": {
+        "title": "Software's Chronic Crisis",
+        "authors": [
+          "W. Wayt Gibbs"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:437073168"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 10,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Ono_QwAACAAJ&dq=intitle:%22Software%E2%80%99s+Chronic+Crisis%22+inauthor:%22Gibbs%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Ono_QwAACAAJ&dq=intitle:%22Software%E2%80%99s+Chronic+Crisis%22+inauthor:%22Gibbs%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Software_s_Chronic_Crisis.html?hl=&id=Ono_QwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Ono_QwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

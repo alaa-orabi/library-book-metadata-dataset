@@ -1,0 +1,586 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 102,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "5eevoAEACAAJ",
+      "etag": "Q46jv/aV+lA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5eevoAEACAAJ",
+      "volumeInfo": {
+        "title": "Scientific American",
+        "publishedDate": "1849",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:184845235"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 296,
+        "printType": "BOOK",
+        "categories": [
+          "Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=5eevoAEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=5eevoAEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scientific_American.html?hl=&id=5eevoAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5eevoAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_pCc0QEACAAJ",
+      "etag": "skXArIxKC6U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_pCc0QEACAAJ",
+      "volumeInfo": {
+        "title": "Scientific American Reader",
+        "authors": [
+          "Scientific American Editors"
+        ],
+        "publishedDate": "1953",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "067163710X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780671637101"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=_pCc0QEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=_pCc0QEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scientific_American_Reader.html?hl=&id=_pCc0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_pCc0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "DjSq0QEACAAJ",
+      "etag": "WupX9jylsJQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/DjSq0QEACAAJ",
+      "volumeInfo": {
+        "title": "Scientific American Reference Book",
+        "authors": [
+          "Albert Allis Hopkins",
+          "Alexander Russell Bond"
+        ],
+        "publishedDate": "1915",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:841619590"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Encyclopedias and dictionaries"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=DjSq0QEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=DjSq0QEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scientific_American_Reference_Book.html?hl=&id=DjSq0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=DjSq0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "8w0cnwEACAAJ",
+      "etag": "/CJXNXBw544",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/8w0cnwEACAAJ",
+      "volumeInfo": {
+        "title": "A Scientific American book",
+        "authors": [
+          "Scientific American",
+          "Dennis Flanagan"
+        ],
+        "publishedDate": "1958",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:852124030"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 206,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=8w0cnwEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=8w0cnwEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Scientific_American_book.html?hl=&id=8w0cnwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=8w0cnwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dE1ZxgEACAAJ",
+      "etag": "XMCSMYsCrsc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dE1ZxgEACAAJ",
+      "volumeInfo": {
+        "title": "Scientific American",
+        "authors": [
+          "Scientific American, Inc. (New York, NY)"
+        ],
+        "publishedDate": "1976",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:934733033"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=dE1ZxgEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=dE1ZxgEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scientific_American.html?hl=&id=dE1ZxgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dE1ZxgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3pORswEACAAJ",
+      "etag": "dsGY7h4DuSc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3pORswEACAAJ",
+      "volumeInfo": {
+        "title": "Free Enterprise Forever!",
+        "subtitle": "Scientific American in the 19th Century",
+        "authors": [
+          "James P. Shenton"
+        ],
+        "publishedDate": "1977",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0895450089"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780895450081"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Language Arts & Disciplines"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3pORswEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3pORswEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=3pORswEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=3pORswEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Free_Enterprise_Forever.html?hl=&id=3pORswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3pORswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "u0qRzgEACAAJ",
+      "etag": "ad/rPrGz9vI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/u0qRzgEACAAJ",
+      "volumeInfo": {
+        "title": "Scientific American",
+        "subtitle": "The Big Idea",
+        "publishedDate": "2001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1591763142"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781591763147"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 281,
+        "printType": "BOOK",
+        "categories": [
+          "Discoveries in science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=u0qRzgEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=u0qRzgEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scientific_American.html?hl=&id=u0qRzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=u0qRzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "riYFwQEACAAJ",
+      "etag": "Kh7A0rRGKgQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/riYFwQEACAAJ",
+      "volumeInfo": {
+        "title": "Scientific American",
+        "subtitle": "Special edition",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:808737977"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=riYFwQEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=riYFwQEACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scientific_American.html?hl=&id=riYFwQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=riYFwQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0CkEMgAACAAJ",
+      "etag": "Nb/4YGNoVWY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0CkEMgAACAAJ",
+      "volumeInfo": {
+        "title": "Readings from Scientific American",
+        "subtitle": "Animal Behavior",
+        "authors": [
+          "Thomas Eisner"
+        ],
+        "publishedDate": "1975",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:180687428"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 339,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=0CkEMgAACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=0CkEMgAACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Readings_from_Scientific_American.html?hl=&id=0CkEMgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0CkEMgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "c_iuQwAACAAJ",
+      "etag": "Bv06tkSwQos",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c_iuQwAACAAJ",
+      "volumeInfo": {
+        "title": "Scientific American Library series",
+        "authors": [
+          "Scientific American Library"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:256900597"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=c_iuQwAACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=c_iuQwAACAAJ&dq=intitle:%22Scientific+American%22+inauthor:%22Berners-Lee%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Scientific_American_Library_series.html?hl=&id=c_iuQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c_iuQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

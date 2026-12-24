@@ -1,0 +1,3 @@
+step,column,rule,rows_affected,example_before,example_after
+clean_api,pub_date_utc,partial date to UTC with precision,13,2016-08-12,2016-08-12T00:00:00Z (day)
+clean_api,languages,language code standardized,5,eng,en

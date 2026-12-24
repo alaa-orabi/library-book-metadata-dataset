@@ -1,0 +1,613 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 91,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "lRqIIWURnMcC",
+      "etag": "loLtvTOBrXo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lRqIIWURnMcC",
+      "volumeInfo": {
+        "title": "United States of America V. Ranum",
+        "publishedDate": "1995",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UILAW:0000000003863"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 112,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lRqIIWURnMcC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lRqIIWURnMcC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=lRqIIWURnMcC&dq=intitle:%22Ranum%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=lRqIIWURnMcC&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/United_States_of_America_V_Ranum.html?hl=&id=lRqIIWURnMcC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lRqIIWURnMcC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "gAhMEAAAQBAJ",
+      "etag": "Bksq0zPHy6E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gAhMEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Kejujuran Membuahkan Cinta yang Ranum Series Dua",
+        "authors": [
+          "Alimato Rumbia"
+        ],
+        "publisher": "Guepedia",
+        "description": "Kejujuran Membuahkan Cinta yang Ranum Series Dua PENULIS: Alimato Rumbia ISBN : 978-623-7913-14-6 Terbit : Juni 2020 Sinopsis: Cinta dan rindu adalah pupuk penyubur kasih sayang. Keduanya selalu menuntut pertemuan demi melanggengkan rasa yang tertanam di dasar hati. Orang yang dalam hatinya tertanam cinta, pasti ada selaksa rindu yang sewaktu-waktu menuntut hadirnya temu. Sementara jiwa orang-orang yang merindu, tidak pernah lepas dari perasaan cinta yang tertancap di relung hati dan terkadang menggelayut dalam benaknya. Hamdan dan Aisyah adalah sepasang insan yang menikah di usia muda. Namun usia tidak menjadi penghalang bagi mereka untuk mendesain rumahku adalah surgaku. Bahtera rumah tangga mereka berjalan harmonis menaklukan gelombang kehidupan yang kerap mendera. Walau Aisyah divonis mengidap penyakit kangker, namun itu tidak menjadi penyebab dirinya pesimis menjalani hidup. Hamdan yang sudah menyelesaikan S1 turut membantu Aisyah merampungkan tugas akhirnya. Kolaborasi keduanya berbuah manis. Aisyah berhasil melangsungkan ujian skripsi dengan usia studi tiga tahun delapan bulan. Seiring berjalannya waktu, Hamdan mencoba mendaftar beasiswa LPDP. Universitas Gajah Mada adalah kampus pilihan utamanya. Alhamdulillah, ia dinyatakan lulus oleh panitia LPDP setelah mengikuti seleksi yang panjang dan berliku. Walhasil, Long distance relationship menjadi pilihan Hamdan dan Aisyah. Aisyah tetap di Padang demi menunggu waktu wisuda. Gelombang besar nan dahsyat menerpa bahhtera rumah tangga yang dikemudi secara terpisah oleh ruang dan waktu. Tiga hari sebelum pelaksaan tes masuk Perguruan Tinggi Negeri Univeristas Gajah Mada, Hamdan mendengar kabar bahwa Aisyah masuk rumah sakit. Kanker yang ia derita telah memasuki stadium empat. Tidak lama lagi ia akan menjalani operasi. Hamdan benar-benar terpukul dengan kabar itu. Apa pilihan Hamdan? Apakah ia tetap mengikuti tes? Dan membiarkan Aisyah menjalani operasi seorang diri tanpa kehadiran suami di sisinya? Lalu, bagaimana pula harapan Aisyah tatkala menjalani hari-hari di ranjang rumah sakit? Apakah ia meminta Hamdan kembali? Ataukah ia ingin Hamdan tetap di sana melanjutkan mimpi besarnya? Happy shopping & reading Enjoy your day, guys",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 166,
+        "printType": "BOOK",
+        "categories": [
+          "Antiques & Collectibles"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gAhMEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gAhMEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "id",
+        "previewLink": "http://books.google.com.eg/books?id=gAhMEAAAQBAJ&printsec=frontcover&dq=intitle:%22Ranum%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=gAhMEAAAQBAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kejujuran_Membuahkan_Cinta_yang_Ranum_Se.html?hl=&id=gAhMEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Kejujuran_Membuahkan_Cinta_yang_Ranum_Se-sample-pdf.acsm?id=gAhMEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gAhMEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Kejujuran Membuahkan Cinta yang Ranum Series Dua PENULIS: Alimato Rumbia ISBN : 978-623-7913-14-6 Terbit : Juni 2020 Sinopsis: Cinta dan rindu adalah pupuk penyubur kasih sayang."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Vlc4AwEACAAJ",
+      "etag": "NlTRUBifWvk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Vlc4AwEACAAJ",
+      "volumeInfo": {
+        "title": "Anum ranum",
+        "subtitle": "kumpulan cerpen",
+        "authors": [
+          "Razali Endun"
+        ],
+        "publishedDate": "2010",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9834111851"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789834111854"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 246,
+        "printType": "BOOK",
+        "categories": [
+          "Short stories, Malay"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "ms",
+        "previewLink": "http://books.google.com.eg/books?id=Vlc4AwEACAAJ&dq=intitle:%22Ranum%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Vlc4AwEACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Anum_ranum.html?hl=&id=Vlc4AwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Vlc4AwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "noRmDwAAQBAJ",
+      "etag": "kFASXU1YbWs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/noRmDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Senja Ranum",
+        "authors": [
+          "Nur Ummiati"
+        ],
+        "publisher": "Yayasan Cahaya Bintang Kecil",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786025044229"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6025044228"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 294,
+        "printType": "BOOK",
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=noRmDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=noRmDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "id",
+        "previewLink": "http://books.google.com.eg/books?id=noRmDwAAQBAJ&printsec=frontcover&dq=intitle:%22Ranum%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=noRmDwAAQBAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Senja_Ranum.html?hl=&id=noRmDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Senja_Ranum-sample-pdf.acsm?id=noRmDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=noRmDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VAhMEAAAQBAJ",
+      "etag": "cVWsE+kgKjA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VAhMEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Kejujuran Membuahkan Cinta yang Ranum",
+        "authors": [
+          "Alimato Rumbia"
+        ],
+        "publisher": "Guepedia",
+        "description": "Kejujuran Membuahkan Cinta yang Ranum PENULIS: Alimato Rumbia ISBN : 978-623-7913-14-6 Terbit : Maret 2020 Sinopsis: Hamdan dikenal sebagai mahasiswa yang cukup terkenal di kampusnya. Tak dapat dipungkiri, karena ia merupakan mahasiswa yang cukup berprestasi. Terlebih lagi ia menjabat sebagai Ketua Lembaga Dakwah Kampus FKI Rabbani Universitas Andalas, Padang. Dan pada salah satu kegiatan ‘kuliah dhuha’ yang diselenggarakan oleh organisasinya, Hamdan dipertemukan dengan seoarng wanita yang merupakan salah satu peserta kuliah dhuha yang ia bawakan. Setelah dua mata terpaut tatap yang tak disengaja, membuka perasaan mereka, yang tanpa sengaja pula saling menginginkan dalam doa, namun mereka tetap memilih diam dan menjaga kesucian hati dari fitnah. Selang berapa hari, Hamdan dikejutkan oleh permintan Ustadz Khalid, selaku guru ngajinya untuk menikahi anak dari sahabatnya, yang katanya adalah putri tunggal di keluarga itu. Setelah cukup untuk berpikir, Hamdan menyetujui pernikahan tersebut walaupun ia belum mengenalnya, sambil mengikhlaskan perasaan yang baru saja tunas beberapa hari ini untuk seorang wanita yang telah mengetuk hatinya. Lalu bagaimanakah kelanjutan pernikahan Hamdan? Dan bagaimanakah dengan wanita yang telah mengetuk hatinya? Sanggupkah ia mengiklaskan hatinya untuk menikahi wanita yang bahkan belum pernah dilihatnya? Happy shopping & reading Enjoy your day, guys",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786237913146"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6237913149"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 167,
+        "printType": "BOOK",
+        "categories": [
+          "Antiques & Collectibles"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VAhMEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VAhMEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "id",
+        "previewLink": "http://books.google.com.eg/books?id=VAhMEAAAQBAJ&printsec=frontcover&dq=intitle:%22Ranum%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=VAhMEAAAQBAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Kejujuran_Membuahkan_Cinta_yang_Ranum.html?hl=&id=VAhMEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Kejujuran_Membuahkan_Cinta_yang_Ranum-sample-pdf.acsm?id=VAhMEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VAhMEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Kejujuran Membuahkan Cinta yang Ranum PENULIS: Alimato Rumbia ISBN : 978-623-7913-14-6 Terbit : Maret 2020 Sinopsis: Hamdan dikenal sebagai mahasiswa yang cukup terkenal di kampusnya."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9RdNEAAAQBAJ",
+      "etag": "wq+45C3pz2k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9RdNEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Panca Ranum",
+        "authors": [
+          "Mila.r.sari"
+        ],
+        "publisher": "Guepedia",
+        "description": "Panca Ranum PENULIS: Mila.r.sari ISBN : 978-623-7701-65-1 Terbit : Januari 2020 Sinopsis: Kurang apa gue? Ganteng iya, hits iya, keren juga iya. Tapi kenapa ranum gak suka sama gue? Dalam hidup gue hanya mencintai dua wanita. Pertama emak gue dan yang kedua ranum. Tapi kenapa salah satu wanita yang gue cinta tak membalas cinta dari gue? -panca aji Pangestu- Happy shopping & reading Enjoy your day, guys",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786237701651"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6237701656"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 256,
+        "printType": "BOOK",
+        "categories": [
+          "Antiques & Collectibles"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9RdNEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9RdNEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "id",
+        "previewLink": "http://books.google.com.eg/books?id=9RdNEAAAQBAJ&printsec=frontcover&dq=intitle:%22Ranum%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=9RdNEAAAQBAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Panca_Ranum.html?hl=&id=9RdNEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Panca_Ranum-sample-pdf.acsm?id=9RdNEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9RdNEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Panca Ranum PENULIS: Mila.r.sari ISBN : 978-623-7701-65-1 Terbit : Januari 2020 Sinopsis: Kurang apa gue?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pYExNQEACAAJ",
+      "etag": "A1f9qs57ifI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pYExNQEACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Avis",
+        "subtitle": "tema nr",
+        "publishedDate": "1987",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:463923767"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 4,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=pYExNQEACAAJ&dq=intitle:%22Ranum%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=pYExNQEACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Avis.html?hl=&id=pYExNQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pYExNQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Qs8lrgEACAAJ",
+      "etag": "8uiXbLIseBs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Qs8lrgEACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Seminarium 1948-1972",
+        "subtitle": "Årsskrift 1974",
+        "authors": [
+          "Ranum Staten"
+        ],
+        "publishedDate": "1974",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:900741872"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 190,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=Qs8lrgEACAAJ&dq=intitle:%22Ranum%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Qs8lrgEACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Seminarium_1948_1972.html?hl=&id=Qs8lrgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Qs8lrgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vqpctwAACAAJ",
+      "etag": "sCNTua3UrsY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vqpctwAACAAJ",
+      "volumeInfo": {
+        "title": "Ranum Seminarium 1848-2011",
+        "subtitle": "en beretning fra en udkant midt i verden",
+        "authors": [
+          "Hans Støttrup Jensen",
+          "Ranum Seminarium"
+        ],
+        "publishedDate": "2011",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:768813973"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 100,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=vqpctwAACAAJ&dq=intitle:%22Ranum%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=vqpctwAACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ranum_Seminarium_1848_2011.html?hl=&id=vqpctwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vqpctwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "v0pgNQEACAAJ",
+      "etag": "fB9KNQCHFtw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v0pgNQEACAAJ",
+      "volumeInfo": {
+        "title": "Love for Hesteavlsforeningen for Ranum og Omegn",
+        "subtitle": "vedt. d. 20. Marts 1891",
+        "publishedDate": "1891",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:474617302"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 8,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "da",
+        "previewLink": "http://books.google.com.eg/books?id=v0pgNQEACAAJ&dq=intitle:%22Ranum%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=v0pgNQEACAAJ&dq=intitle:%22Ranum%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Love_for_Hesteavlsforeningen_for_Ranum_o.html?hl=&id=v0pgNQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v0pgNQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "-hmeAQAACAAJ",
+      "etag": "6ya8AWbk0p4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-hmeAQAACAAJ",
+      "volumeInfo": {
+        "title": "The Rails 3 Way",
+        "authors": [
+          "Obie Fernandez"
+        ],
+        "publisher": "Addison-Wesley Professional",
+        "publishedDate": "2011",
+        "description": "Rev. ed. of: The Rails way / Obie Fernandez. 2008.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0321601661"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780321601667"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Application software"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-hmeAQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-hmeAQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=-hmeAQAACAAJ&dq=isbn:9780321601667&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=-hmeAQAACAAJ&dq=isbn:9780321601667&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Rails_3_Way.html?hl=&id=-hmeAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-hmeAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rev. ed. of: The Rails way / Obie Fernandez. 2008."
+      }
+    }
+  ]
+}

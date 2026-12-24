@@ -1,0 +1,106 @@
+book_id,author_order,author
+9781556159008,1,Steve McConnell
+9780321193681,1,Martin Fowler
+9780201703092,1,Judith S. Bowman
+9780201703092,2,Sandra L. Emerson
+9780201703092,3,Marcy Darnovsky
+9781890774165,1,Bryan Syverson
+9780596100568,1,David Sawyer McFarland
+9780471389224,1,Ross J. Anderson
+9780471389224,2,Ross Anderson
+9780071452229,1,James Harry Green
+9781118311806,1,Imar Spaanjaars
+9780789730336,1,Ron White
+9780789729736,1,Preston Gralla
+9781572319349,1,John L. Viescas
+9781572319349,2,John L. Viescas
+9780131538412,1,Kenneth C. Laudon
+9780131538412,2,Jane P. Laudon
+9780789725691,1,John Petersen
+9780130308528,1,Douglas E. Comer
+9780130094933,1,Efraim Turban
+9780130094933,2,David King
+9780130094933,3,Jae K. Lee
+9780130094933,4,Dennis Viehland
+9780201760354,1,G. Winfield Treese
+9780471179801,1,"Berry, Michael"
+NOISBN-611b71b23929,1,W. Wayt Gibbs
+9780321180957,1,Ramez Elmasri
+9780321180957,2,Shamkant B. Navathe
+9780201626612,1,Karen L. Watterson
+9780470055755,1,Jerry FitzGerald
+9780470055755,2,Alan Dennis
+9780470055755,3,Alexandra Durcikova
+9780471316152,1,Robert Orfali
+9780471316152,2,Dan Harkey
+9780471316152,3,Jeri Edwards
+9780262529624,1,John V. Guttag
+9780262032933,1,Thomas H. Cormen
+9780262032933,2,Charles E. Leiserson
+9780262032933,3,Ronald L. Rivest
+9780262032933,4,Clifford Stein
+9783540709176,1,Wolfgang Thomas
+9783540709176,2,Pascal Weil
+9780201533774,1,Patrick Henry Winston
+9780137903955,1,Stuart J. Russell
+9780073523408,1,Sanjoy Dasgupta
+9780073523408,2,Christos H. Papadimitriou
+9780073523408,3,Umesh Vazirani
+9780321295354,1,Jon Kleinberg
+9780321295354,2,Éva Tardos
+9780201103311,1,Jon Louis Bentley
+9780201118896,1,Jon Louis Bentley
+9780139702518,1,Jon Louis Bentley
+9780387948607,1,Steven S. Skiena
+9780201142181,1,G. H. Gonnet
+9780914894216,1,Shimon Even
+9780716710455,1,Michael R. Garey
+9780521585194,1,Dan Gusfield
+9780486143668,1,Eugene Lawler
+9780131524620,1,Christos H. Papadimitriou
+9780619217648,1,Michael Sipser
+9780898711875,1,Robert E. Tarjan
+9781468493467,1,Kai Lai Chung
+9780471257080,1,William Feller
+9780070381247,1,Chung L. Liu
+9789971513016,1,Ivan Morton Niven
+9780262033848,1,Thomas H. Cormen
+9780262033848,2,Charles E. Leiserson
+9780262033848,3,Ronald L. Rivest
+9780262033848,4,Clifford Stein
+9780201000290,1,Alfred V. Aho
+9780201000238,1,Alfred V. Aho
+9780201060355,1,Sara Baase
+9780130232434,1,Gilles Brassard
+9780387900964,1,Kai Lai Chung
+9780716710448,1,Michael R. Garey
+9780914894223,1,Ellis Horowitz
+9780201417050,1,Jeffrey H. Kingston
+9780201896831,1,Donald Knuth
+9780030848667,1,Eugene L. Lawler
+9780201120370,1,Udi Manber
+9780387133027,1,Kurt Mehlhorn
+9780471028512,1,Ivan Morton Niven
+9780521354653,1,William H. Press
+9780131524477,1,Edward M. Reingold
+9780201066739,1,Robert Sedgewick
+9780534947286,1,Michael Sipser
+9780262542364,1,John Guttag
+9780596517748,1,Douglas Crockford
+9780321601667,1,Obie Fernandez
+9780672328848,1,Hal Fulton
+9780596806750,1,Stoyan Stefanov
+9780387906522,1,Edsger Wybe Dijkstra
+9780321127426,1,Martin Fowler
+9780470189481,1,Edward Benson
+9780138613372,1,Jeffrey D. Ullman
+9780201877120,1,Michael J. Jackson
+9780674627512,1,Christopher Alexander
+9780201006506,1,Frederick P. Brooks
+9781593273880,1,Michal Zalewski
+9780470632017,1,Nancy Duarte
+9780072227079,1,Kevin Loney
+9780961392123,1,Edward R. Tufte
+9780262693141,1,Michael Stonebraker
+9780072465631,1,Raghu Ramakrishnan
+9780072465631,2,Johannes Gehrke

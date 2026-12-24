@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "-Up3BQAAQBAJ",
+      "etag": "2eMzPVVe7Ow",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-Up3BQAAQBAJ",
+      "volumeInfo": {
+        "title": "Rapid Development",
+        "subtitle": "Taming Wild Software Schedules",
+        "authors": [
+          "Steve McConnell"
+        ],
+        "publisher": "Pearson Education",
+        "publishedDate": "1996",
+        "description": "Project managers, technical leads, and Windows programmers throughout the industry share an important concern--how to get their development schedules under control. Rapid Development addresses that concern head-on with philosophy, techniques, and tools that help shrink and control development schedules and keep projects moving. The style is friendly and conversational--and the content is impressive.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781556159008"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1556159005"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 672,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-Up3BQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-Up3BQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=-Up3BQAAQBAJ&dq=isbn:9781556159008&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=-Up3BQAAQBAJ&dq=isbn:9781556159008&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Rapid_Development.html?hl=&id=-Up3BQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-Up3BQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rapid Development addresses that concern head-on with philosophy, techniques, and tools that help shrink and control development schedules and keep projects moving. The style is friendly and conversational--and the content is impressive."
+      }
+    }
+  ]
+}

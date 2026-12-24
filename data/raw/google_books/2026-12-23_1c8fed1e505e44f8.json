@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "a_BqQgAACAAJ",
+      "etag": "Kl3YiBf8f3A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/a_BqQgAACAAJ",
+      "volumeInfo": {
+        "title": "The Internet Book",
+        "subtitle": "Everything You Need to Know about Computer Networking and how the Internet Works",
+        "authors": [
+          "Douglas Comer"
+        ],
+        "publishedDate": "2000",
+        "description": "The revision of this bestseller is ideal as either an introductory Internet book or as a highly accurate professional overview of Internet/networking technology and applications. \"The Internet\" was written by a leading computer networking teacher, researcher, and Internet architect.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0130308528"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780130308528"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Internet"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=a_BqQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=a_BqQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=a_BqQgAACAAJ&dq=isbn:9780130308528&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=a_BqQgAACAAJ&dq=isbn:9780130308528&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Internet_Book.html?hl=&id=a_BqQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=a_BqQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The INTERNET Book: Provides an overview of Electronic Commerce and how the Internet can be used to conduct business and commercial transactions ."
+      }
+    }
+  ]
+}

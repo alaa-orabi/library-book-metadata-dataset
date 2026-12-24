@@ -1,0 +1,579 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 9,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "iNSzEQAAQBAJ",
+      "etag": "CSX6RYqnDFU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iNSzEQAAQBAJ",
+      "volumeInfo": {
+        "title": "AI for Seniors",
+        "subtitle": "A Simple Guide to Using Artificial Intelligence in Daily Life",
+        "authors": [
+          "Taylor Brooks"
+        ],
+        "publisher": "Trevor Vernon",
+        "publishedDate": "2025-09-20",
+        "description": "AI for Seniors: A Simple Guide to Using Artificial Intelligence in Daily Life is written for older adults who want to explore today's most exciting technology without confusion or technical jargon. This book makes artificial intelligence approachable, practical, and enjoyable, showing seniors how AI can make daily life easier, safer, and more fulfilling. Unlike many tech guides that assume prior knowledge, this book starts from the very beginning. It explains what AI is in plain language, offers real-world examples, and provides clear, step-by-step instructions. Each chapter is designed to be reassuring, friendly, and easy to follow, with examples you can try right away. Inside, you'll learn how to use AI for everyday needs: Communication: Learn how AI can help you write clearer emails, compose letters, or create messages that sound natural and personal. Staying Organized: Use AI to set reminders, manage appointments, or help plan trips so you never miss important moments. Learning and Hobbies: Explore how AI can assist with research, reading recommendations, genealogy, photography, or even creative writing. Health and Wellbeing: Understand how AI can help track habits, encourage exercise, or guide relaxation and mindfulness routines. Safety and Privacy: Gain confidence with tips on protecting your information, spotting scams, and using AI tools responsibly. Lifelong Learning: Discover new ways to learn languages, understand history, or explore topics you've always been curious about. This book is not about programming, coding, or advanced technical detail. Instead, it focuses on showing you how to get practical benefits from AI tools that are already available for free or at low cost. You don't need to be \"tech-savvy\" to follow along — everything is explained in a calm, step-by-step manner. Whether you want to stay in touch with family, make tasks around the house easier, or simply satisfy your curiosity, this guide will help you feel confident using AI. It's designed to show that artificial intelligence isn't something to fear — it's a helpful companion that can support you in living more independently, creatively, and securely. Why this book is different: * Written specifically with seniors and older adults in mind. * Uses plain, non-technical language throughout. * Provides examples that relate directly to everyday life. * Includes clear explanations of safety, privacy, and responsible use. * Encourages confidence through step-by-step guidance. By the end of this book, you'll see how AI can be an empowering tool, not a confusing obstacle. You'll gain both the knowledge and the confidence to use AI for communication, learning, hobbies, and wellbeing. AI for Seniors is more than a manual — it's a trusted companion on your journey to staying connected, creative, and confident in the digital age.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 100,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iNSzEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iNSzEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=iNSzEQAAQBAJ&printsec=frontcover&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=iNSzEQAAQBAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/AI_for_Seniors.html?hl=&id=iNSzEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/AI_for_Seniors-sample-epub.acsm?id=iNSzEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/AI_for_Seniors-sample-pdf.acsm?id=iNSzEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iNSzEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book makes artificial intelligence approachable, practical, and enjoyable, showing seniors how AI can make daily life easier, safer, and more fulfilling."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "C4D1EQAAQBAJ",
+      "etag": "d58y45+3C7o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/C4D1EQAAQBAJ",
+      "volumeInfo": {
+        "title": "AI for Kids",
+        "subtitle": "A Fun and Easy Guide to Artificial Intelligence, Chatbots, Robots, Machine Learning, and the Future of Technology",
+        "authors": [
+          "Julian Brooks"
+        ],
+        "publisher": "Julian Brooks ",
+        "publishedDate": "2026-07-16",
+        "description": "A Fun and Easy Guide to Artificial Intelligence, Chatbots, Robots, Machine Learning, and the Future of Technology What if your child could understand the technology shaping tomorrow—starting today? Artificial Intelligence is no longer just something from science fiction. It's already helping us unlock smartphones, recommend videos, answer questions, power smart homes, improve healthcare, and even assist scientists in exploring space. But how does it actually work? And how can children learn about it in a way that's fun, safe, and easy to understand? AI for Kids is an engaging, illustrated guide that introduces young readers to the exciting world of artificial intelligence through simple explanations, real-life examples, hands-on activities, and colorful characters. Designed for curious minds ages 8–12, this book transforms complex ideas into enjoyable learning adventures that inspire creativity, critical thinking, and responsible technology use. Whether your child dreams of becoming an inventor, engineer, game designer, scientist, or simply wants to understand the world around them, this book provides a strong foundation in one of today's most important technologies. Inside this exciting book, kids will discover: 🤖 What Artificial Intelligence really is—and what it isn't 💬 How chatbots understand and respond to questions 🧠 How computers learn through machine learning 📱 The surprising ways AI is already used every day 🚗 How AI helps power smart cars, robots, and smart homes 🎮 The role of AI in video games, movies, music, and sports 🏥 How AI helps doctors, scientists, and environmental researchers 🌍 How AI is making communication and accessibility easier around the world 🎨 How AI creates art, music, and amazing digital experiences 🔒 How to stay safe, protect personal information, and use AI responsibly 🚀 Future careers and exciting opportunities in the age of AI Packed with interactive learning! This isn't just another technology book—it's an adventure. Inside you'll find: Colorful illustrations Fun AI facts Hands-on activities Thought-provoking challenges Simple experiments Friendly AI characters Easy-to-understand diagrams Real-world examples Kid-friendly explanations A helpful AI glossary Every chapter encourages children to ask questions, solve problems, and think creatively while building confidence in understanding modern technology. Technology is changing the world faster than ever, and today's children will grow up working alongside AI in countless ways. Giving them the knowledge to understand, question, and use these tools responsibly is one of the greatest gifts we can offer. Filled with engaging illustrations, memorable examples, and practical activities, AI for Kids helps young readers become informed, curious, and confident explorers of tomorrow's technology. Get your copy today and start your child's exciting journey into the amazing world of Artificial Intelligence!",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 88,
+        "printType": "BOOK",
+        "categories": [
+          "Juvenile Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=C4D1EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=C4D1EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=C4D1EQAAQBAJ&printsec=frontcover&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=C4D1EQAAQBAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/AI_for_Kids.html?hl=&id=C4D1EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/AI_for_Kids-sample-epub.acsm?id=C4D1EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/AI_for_Kids-sample-pdf.acsm?id=C4D1EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=C4D1EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Inside this exciting book, kids will discover: 🤖 What Artificial Intelligence really is—and what it isn&#39;t 💬 How chatbots understand and respond to questions 🧠 How computers learn through machine learning 📱 The surprising ways ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TrK8EQAAQBAJ",
+      "etag": "GcwFAxJiNbw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TrK8EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Make Money with Artificial Intelligence",
+        "subtitle": "Practical Ways to Build Income Using AI Tools",
+        "authors": [
+          "Daniel Brooks"
+        ],
+        "publisher": "Poseidon",
+        "description": "Make Money with Artificial Intelligence is a practical guide for anyone who wants to turn AI tools into real income opportunities — without needing technical skills or a background in programming. This book is written in simple, everyday language and focuses on realistic ways people are already using artificial intelligence to earn money online. From side hustles to freelance work and digital products, you’ll learn how AI can support your ideas and help you work faster and smarter. Rather than promising overnight success, this guide explains how to use AI as a tool — not a shortcut — to build income step by step. You’ll discover how to choose the right opportunities, avoid common mistakes, and stay consistent in a fast-changing digital world. Inside this book, you’ll learn: What artificial intelligence really is (in simple terms) How people are using AI tools to earn money today Beginner-friendly income ideas that don’t require coding How to turn skills and ideas into AI-powered side hustles Common pitfalls to avoid when trying to monetize AI How to stay adaptable as AI tools continue to evolve This book is not about hype or unrealistic promises. It’s about understanding the tools, taking action, and building sustainable income opportunities at your own pace. Perfect for beginners, freelancers, creators, and anyone curious about using AI to improve their earning potential. This book is for educational and informational purposes only. It does not guarantee income or financial success. Individual results may vary.",
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 9,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TrK8EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TrK8EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=TrK8EQAAQBAJ&printsec=frontcover&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=TrK8EQAAQBAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Make_Money_with_Artificial_Intelligence.html?hl=&id=TrK8EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Make_Money_with_Artificial_Intelligence-sample-pdf.acsm?id=TrK8EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TrK8EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book is written in simple, everyday language and focuses on realistic ways people are already using artificial intelligence to earn money online."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SPOO0QEACAAJ",
+      "etag": "U2xG15fUVsA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SPOO0QEACAAJ",
+      "volumeInfo": {
+        "title": "Artificial Intelligence for Complete Beginners with Tensorflow and Keras",
+        "subtitle": "A Step-by-Step Guide to AI Development",
+        "authors": [
+          "Charles Brooks"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2025-08-20",
+        "description": "Ever wondered how machines learn to see, understand, and even create? Are you curious about the AI revolution but feel intimidated by the complex jargon and mathematics? The world of Artificial Intelligence is no longer just for experts. The truth is, mastering AI is more accessible than you think, but finding a clear, step-by-step guide that takes you from complete beginner to confident builder has been a challenge-until now. \"ARTIFICIAL INTELLIGENCE FOR COMPLETE BEGINNERS\" is your all-access pass to the fascinating world of AI. With a friendly, conversational approach, this book demystifies the concepts behind deep learning and empowers you to build your own AI models from scratch. We'll walk you through every step, from setting up your first project with TensorFlow and Keras to building powerful image classifiers and language models that truly learn. No confusing jargon, just practical, hands-on learning that feels intuitive and rewarding. By the end of this journey, you won't just understand AI-you'll be able to create it. Imagine building a tool that can detect diseases, or a system that writes its own stories, or simply a deep learning model that solves a problem you care about. This book gives you the power to turn that imagination into reality. Ready to unlock your potential and join the creators of the future? Start your AI adventure today and discover the joy of building intelligent machines.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798298683364"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=SPOO0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=SPOO0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=SPOO0QEACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=SPOO0QEACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Artificial_Intelligence_for_Complete_Beg.html?hl=&id=SPOO0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SPOO0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Imagine building a tool that can detect diseases, or a system that writes its own stories, or simply a deep learning model that solves a problem you care about. This book gives you the power to turn that imagination into reality."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "uYp-0QEACAAJ",
+      "etag": "eTLpDMMhPfM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uYp-0QEACAAJ",
+      "volumeInfo": {
+        "title": "Beyond Human Thought",
+        "subtitle": "Evolution and History of Artificial Intelligence",
+        "authors": [
+          "J K. Brooks"
+        ],
+        "publishedDate": "2025",
+        "description": "\"From Pygmalion's statue brought to life by divine intervention to AlphaGo defeating world champions, artificial intelligence has been humanity's most persistent dream - and now its most urgent reality. But how did we get from Leonardo da Vinci's mechanical knights to machines that can write poetry, diagnose disease, and drive cars? Beyond Human Thought traces this extraordinary journey with clarity and insight, revealing how AI evolved from philosophical thought experiments to the algorithms reshaping our world. You'll discover how Ada Lovelace imagined machines that could create music centuries before they existed, why early AI researchers went through devastating \"winters\" of lost funding and broken promises, and how a simple game of Go became the moment machines truly surprised their creators. This isn't just the story of silicon and code - it's the story of human ingenuity, failure, and resilience. J.K. Brooks, drawing on decades in computing, guides readers through the breakthroughs and blunders with the perspective of someone who has watched this transformation unfold firsthand. From the symbolic AI of the 1950s to today's deep learning revolution, he explains complex concepts without the jargon, making the technical human and the historical immediate. Whether you're curious about how Netflix knows what you want to watch or worried about what happens when machines get smarter than us, this book offers both understanding and perspective on the technology that's already changing everything - and what comes next.\"--Amazon.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798316252787"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Artificial intelligence"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=uYp-0QEACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=uYp-0QEACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Beyond_Human_Thought.html?hl=&id=uYp-0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uYp-0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Whether you&#39;re curious about how Netflix knows what you want to watch or worried about what happens when machines get smarter than us, this book offers both understanding and perspective on the technology that&#39;s already changing everything  ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "c9jp0AEACAAJ",
+      "etag": "M3hapN1GX6s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/c9jp0AEACAAJ",
+      "volumeInfo": {
+        "title": "Ethics of Artificial Intelligence and Moral AI",
+        "authors": [
+          "Brooks Hayes"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2024-09-20",
+        "description": "As artificial intelligence continues to reshape our world, how do we ensure it serves humanity responsibly? Ethics of Artificial Intelligence and Moral AI delves into the profound questions surrounding the ethical implications of AI technologies. This thought-provoking guide navigates the complex landscape of machine morality, exploring topics like bias in algorithms, ethical decision-making in autonomous systems, and the challenges of aligning AI behavior with human values. Whether you're a tech enthusiast, policy maker, or philosopher, this book provides a compelling look at the moral dilemmas of our time. Packed with expert analysis and real-world examples, it invites you to join the conversation on creating a future where AI and ethics go hand-in-hand. Ready to explore the frontier of moral AI? Let's dive in!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798339805076"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=c9jp0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=c9jp0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=c9jp0AEACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=c9jp0AEACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Ethics_of_Artificial_Intelligence_and_Mo.html?hl=&id=c9jp0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=c9jp0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This thought-provoking guide navigates the complex landscape of machine morality, exploring topics like bias in algorithms, ethical decision-making in autonomous systems, and the challenges of aligning AI behavior with human values."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "v3IjGwAACAAJ",
+      "etag": "pxnl59DwAmE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v3IjGwAACAAJ",
+      "volumeInfo": {
+        "title": "Applying Artificial Intelligence Techniques to Generative Process Planning Systems",
+        "authors": [
+          "Steven L. Brooks",
+          "Computer Aided Manufacturing-International, inc"
+        ],
+        "publishedDate": "1986",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:14769897"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 312,
+        "printType": "BOOK",
+        "categories": [
+          "Artificial intelligence"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=v3IjGwAACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=v3IjGwAACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Applying_Artificial_Intelligence_Techniq.html?hl=&id=v3IjGwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v3IjGwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VVe-QAAACAAJ",
+      "etag": "M0rG/lPvoLk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VVe-QAAACAAJ",
+      "volumeInfo": {
+        "title": "Achieving Artificial Intelligence Through Building Robots",
+        "authors": [
+          "Rodney Allen Brooks",
+          "Massachusetts Institute of Technology. Artificial Intelligence Laboratory",
+          "MASSACHUSETTS INST OF TECH CAMBRIDGE ARTIFICIAL INTELLIGENCE LAB.",
+          "Massachusetts Institute of Technology"
+        ],
+        "publishedDate": "1986",
+        "description": "We argue that generally accepted methodologies of Artificial Intelligence research are limited in the proportion of human level intelligence they can be expected to emulate. We argue that the currently accepted decomposition and static representations used in such research are wrong. We argure for a shift to a process based model, with a decompositioin based on task achieving behaviors as the organizational principle. In particular we advocate building robotic insects.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:123321786"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 11,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=VVe-QAAACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=VVe-QAAACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Achieving_Artificial_Intelligence_Throug.html?hl=&id=VVe-QAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VVe-QAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "We argue that generally accepted methodologies of Artificial Intelligence research are limited in the proportion of human level intelligence they can be expected to emulate."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vTZGcgAACAAJ",
+      "etag": "Dhn91W4hgXE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vTZGcgAACAAJ",
+      "volumeInfo": {
+        "title": "Al '88",
+        "subtitle": "2nd Australian Joint Artificial Intelligence Conference, Adelaide, Australia, November 15-18, 1988 : Proceedings",
+        "authors": [
+          "Australian Joint Artificial Intelligence Conference",
+          "C. J. Barter",
+          "Michael J. Brooks"
+        ],
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:641119344"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 462,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=vTZGcgAACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=vTZGcgAACAAJ&dq=intitle:%22Artificial+Intelligence%22+inauthor:%22Brooks%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Al_88.html?hl=&id=vTZGcgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vTZGcgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

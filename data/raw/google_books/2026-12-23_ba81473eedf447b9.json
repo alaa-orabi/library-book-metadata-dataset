@@ -1,0 +1,485 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 7,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "N6ZAAQAAIAAJ",
+      "etag": "YlTWbjxey74",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/N6ZAAQAAIAAJ",
+      "volumeInfo": {
+        "title": "The Essential Client/Server Survival Guide",
+        "authors": [
+          "Robert Orfali",
+          "Dan Harkey",
+          "Jeri Edwards"
+        ],
+        "publishedDate": "1996-07-23",
+        "description": "Join a cast of Martians on this witty, comprehensive, and now completely updated tour of the client/server world. From operating systems and communication to applications architectures that incorporate database, transaction processing, groupware, and objects, this ultimate survival guide is the reader's best source for the big picture view of the world of client/server.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105061798331"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 708,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=N6ZAAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=N6ZAAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=N6ZAAQAAIAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=N6ZAAQAAIAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Essential_Client_Server_Survival_Gui.html?hl=&id=N6ZAAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=N6ZAAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "From operating systems and communications, to application architectures that incorporate database, transaction processing, groupware and objects, to the Internet and the World Wide Web and their role in the new generation of client/server ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fBteTDjMwScC",
+      "etag": "WDYSxizd8DA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fBteTDjMwScC",
+      "volumeInfo": {
+        "title": "Client/Server Survival Guide",
+        "authors": [
+          "Robert Orfali",
+          "Dan Harkey",
+          "Jeri Edwards"
+        ],
+        "publisher": "Wiley",
+        "publishedDate": "1999-02-08",
+        "description": "Die komplett überarbeitete Neuauflage dieses preisgekrönten Buchs von Bestseller-Autor Orfali wird zweifellos zum neuen Standardwerk der Client/Server-Technologie. Zahlreiche Neuentwicklungen der letzten beiden Jahre - JavaBeans, XML, Dynamic HTML, Middleware wie COM/DCOM, Betriebs- und Netzwerksysteme wie Windows 98, Data Warehouses, Groupware wie Microsoft Exchange 5.5 wurden berücksichtigt. Ein unverzichtbares Hilfsmittel für jedes Unternehmen, das seine Client/Server-Umgebung konsequent pflegen und ausbauen will. (12/98)",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0471316156"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780471316152"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 804,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 3,
+        "ratingsCount": 2,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "6.10.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fBteTDjMwScC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fBteTDjMwScC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=fBteTDjMwScC&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=fBteTDjMwScC&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_Server_Survival_Guide.html?hl=&id=fBteTDjMwScC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fBteTDjMwScC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this Third Edition of their award-winning book, authors Orfali, Harkey, and Edwards combine detailed technical explanations with their unique brand of offbeat humor, clever cartoons, controversial soapboxes, and witty quotes to inform, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T-z6Wx6QVF4C",
+      "etag": "JCmiUX/qnNc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T-z6Wx6QVF4C",
+      "volumeInfo": {
+        "title": "Client/server Survival Guide with OS/2",
+        "authors": [
+          "Robert Orfali",
+          "Dan Harkey"
+        ],
+        "publisher": "Van Nostrand Reinhold Company",
+        "publishedDate": "1994",
+        "description": "The ultimate guide into the mystical world of client/server computing and its explosion of technology. The book covers network operating systems, SQL database servers, image and multimedia servers, transaction monitors, distributed objects, and workflow servers. Also covered are the tools used to create applications and manage them in distributed environments.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0442017987"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780442017989"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1012,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=T-z6Wx6QVF4C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=T-z6Wx6QVF4C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=T-z6Wx6QVF4C&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=T-z6Wx6QVF4C&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_server_Survival_Guide_with_OS_2.html?hl=&id=T-z6Wx6QVF4C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T-z6Wx6QVF4C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The ultimate guide into the mystical world of client/server computing and its explosion of technology."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "--T1jwEACAAJ",
+      "etag": "bJS/qejylvs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/--T1jwEACAAJ",
+      "volumeInfo": {
+        "title": "Client Server Survival Guide",
+        "authors": [
+          "Robert Orfali"
+        ],
+        "publishedDate": "1999",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9971513714"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789971513719"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Client/server computing"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=--T1jwEACAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=--T1jwEACAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_Server_Survival_Guide.html?hl=&id=--T1jwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=--T1jwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_Y0-AwEACAAJ",
+      "etag": "FS7d2oR65rA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_Y0-AwEACAAJ",
+      "volumeInfo": {
+        "title": "The Essential Client/server Survival Guide",
+        "authors": [
+          "Robert Orfali"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8175151293"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788175151291"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 676,
+        "printType": "BOOK",
+        "categories": [
+          "Client/server computing"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=_Y0-AwEACAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=_Y0-AwEACAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Essential_Client_server_Survival_Gui.html?hl=&id=_Y0-AwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_Y0-AwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5jeIvl5H8DQC",
+      "etag": "8UWJCeyzjzo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5jeIvl5H8DQC",
+      "volumeInfo": {
+        "title": "Client / Server Survival Guide, 3rd Ed",
+        "authors": [
+          "Robert Orfali",
+          "Dan Harkey",
+          "Jeri Edwards"
+        ],
+        "publisher": "John Wiley & Sons",
+        "publishedDate": "2007",
+        "description": "Market_Desc: · Programmers· Developers· Managers· Students in Senior and Graduate-level Computer Science Courses Special Features: · Absolutely the finest book on client/server on the market today. It's got great advice, and is well-written and fun to read. -Richard Finkelstein, Performance Computing, on the first edition Features new chapters on JavaBeans, XML, Dynamic HTML, CORBA 3.0, COM+, Windows 98, NetWare 5.0, data warehouses and mining, and much more· Explores groupware in depth, including Lotus Notes 5.0 and Microsoft Exchange 5.5 About The Book: In Client/Server Survival Guide, Third Edition, one of the industry's most popular author teams reunites for a timely and total update of their classic guide, providing all the information you need on the many new technologies that have emerged in the last two years and entirely changed the face of client/server computing. This new edition includes in-depth coverage of JavaBeans, Dynamic HTML, XML, Windows NT 5.0, Object Transaction Monitors, and more. Featuring the Orfali team's signature writing style, the book offers controversial comparisons of different products, wish lists, suggested improvements, and honest advice on whether it's best to just wait for the next version. CD-ROM contains over 50 Design Patterns in Java.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8126510870"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788126510870"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 794,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.7.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5jeIvl5H8DQC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5jeIvl5H8DQC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=5jeIvl5H8DQC&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=5jeIvl5H8DQC&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Client_Server_Survival_Guide_3rd_Ed.html?hl=&id=5jeIvl5H8DQC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5jeIvl5H8DQC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This new edition includes in-depth coverage of JavaBeans, Dynamic HTML, XML, Windows NT 5.0, Object Transaction Monitors, and more."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-gZStAEACAAJ",
+      "etag": "y1J2G7wACik",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-gZStAEACAAJ",
+      "volumeInfo": {
+        "title": "Distributed Objects and Client-Server Survival Guide Book Set",
+        "authors": [
+          "Orfali"
+        ],
+        "publishedDate": "1995-10",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0471149764"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780471149767"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Canada"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=-gZStAEACAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=-gZStAEACAAJ&dq=intitle:%22Client/Server+Survival+Guide%22+inauthor:%22Orfali%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Distributed_Objects_and_Client_Server_Su.html?hl=&id=-gZStAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-gZStAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

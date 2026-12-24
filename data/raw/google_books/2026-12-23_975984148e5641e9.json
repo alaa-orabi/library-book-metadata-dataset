@@ -1,0 +1,128 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "dmd0QgAACAAJ",
+      "etag": "WDkhJP/QoZ8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dmd0QgAACAAJ",
+      "volumeInfo": {
+        "title": "Visual Basic Database Programming",
+        "authors": [
+          "Karen L. Watterson"
+        ],
+        "publisher": "Addison Wesley Longman",
+        "publishedDate": "1994",
+        "description": "Database expert Karen Watterson shows how to harness the power of Visual Basic to develop database front ends, by far the most common chore for database programmers. A value-added disk provides a report writer, an open database API for writing add-ons, and a ready-to-run OLE 2.0 library.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201626616"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201626612"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=dmd0QgAACAAJ&dq=intitle:%22Visual+Basic+Database+Programming%22+inauthor:%22Watterson%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=dmd0QgAACAAJ&dq=intitle:%22Visual+Basic+Database+Programming%22+inauthor:%22Watterson%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Visual_Basic_Database_Programming.html?hl=&id=dmd0QgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dmd0QgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Written by client/server expert Karen Watterson, Visual Basic Database Programming shows you how to write database applications quickly and efficiently. The first part of the book is a database survival guide."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dJwbzQEACAAJ",
+      "etag": "8KVDrzS/lAo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dJwbzQEACAAJ",
+      "volumeInfo": {
+        "title": "Visual Basic Database Programming",
+        "subtitle": "Hauptbd",
+        "authors": [
+          "Karen L. Watterson"
+        ],
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:832244184"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=dJwbzQEACAAJ&dq=intitle:%22Visual+Basic+Database+Programming%22+inauthor:%22Watterson%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=dJwbzQEACAAJ&dq=intitle:%22Visual+Basic+Database+Programming%22+inauthor:%22Watterson%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Visual_Basic_Database_Programming.html?hl=&id=dJwbzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dJwbzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 15,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gNp6AAAACAAJ",
+      "etag": "wSj/TnWOR5g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gNp6AAAACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems, with E-Book with Learning Sql",
+        "subtitle": "Step-by-Step Guide Using Access",
+        "authors": [
+          "Elmasri"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0582831431"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780582831438"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=gNp6AAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=gNp6AAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_with_E.html?hl=&id=gNp6AAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gNp6AAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WbZELgEACAAJ",
+      "etag": "ciTYhPD7icE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WbZELgEACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems with Oracle 10g Programming: A Primer",
+        "authors": [
+          "Ramez Elmasri",
+          "Shamkant Navathe"
+        ],
+        "publisher": "Addison-Wesley",
+        "publishedDate": "2010-03",
+        "description": "This package contains the following components: -0321463048: Oracle 10g Programming: A Primer -0136086209: Fundamentals of Database Systems",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0132165902"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780132165907"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1172,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WbZELgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WbZELgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=WbZELgEACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=WbZELgEACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_with_Or.html?hl=&id=WbZELgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WbZELgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This package contains the following components: -0321463048: Oracle 10g Programming: A Primer -0136086209: Fundamentals of Database Systems"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FCvTAQAACAAJ",
+      "etag": "6wZCkTbNUSs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FCvTAQAACAAJ",
+      "volumeInfo": {
+        "title": "Instructor's Guide for Fundamentals of Database Systems",
+        "authors": [
+          "Ramez Elmasri",
+          "Sham Navathe"
+        ],
+        "publisher": "Benjamin-Cummings Publishing Company",
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0805301461"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780805301465"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 141,
+        "printType": "BOOK",
+        "categories": [
+          "Database design"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=FCvTAQAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=FCvTAQAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Instructor_s_Guide_for_Fundamentals_of_D.html?hl=&id=FCvTAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FCvTAQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TaTGAAAACAAJ",
+      "etag": "a/0Ot5XJu/A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TaTGAAAACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems, with E-Book with Oracle 9i Package",
+        "authors": [
+          "Elmasri"
+        ],
+        "publishedDate": "2003-07-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0582833299"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780582833296"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=TaTGAAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=TaTGAAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_with_E.html?hl=&id=TaTGAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TaTGAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "f9p6AAAACAAJ",
+      "etag": "WICQ1bfJy9o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/f9p6AAAACAAJ",
+      "volumeInfo": {
+        "title": "Fundamentals of Database Systems, with E-Book with Learning Sql:A Step-by-Step Guide Using Oracle",
+        "authors": [
+          "Elmasri",
+          "Earp"
+        ],
+        "publishedDate": "2002-11-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0582820960"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780582820968"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=f9p6AAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=f9p6AAAACAAJ&dq=intitle:%22Fundamentals+of+Database+Systems%22+inauthor:%22Elmasri%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Database_Systems_with_E.html?hl=&id=f9p6AAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=f9p6AAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

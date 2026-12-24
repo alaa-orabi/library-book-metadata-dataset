@@ -1,0 +1,134 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Wuue7G1NGFkC",
+      "etag": "0AoBBCjvsjQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Wuue7G1NGFkC",
+      "volumeInfo": {
+        "title": "Running Microsoft Access 2000",
+        "authors": [
+          "John L. Viescas"
+        ],
+        "publishedDate": "1999",
+        "description": "The complete reference--made by Microsoft--to help you be more productive with this bestselling relational database. This authoritative handbook has the answers you need for learning how to use Access 2000 for everything from personal desktop applications and workgroup systems to scalable back-end enterprise databases. Comprehensive Take advantage of enhanced integration with the Web for seamless data-sharing across platforms and user levels Publish live data to the Web with new data access pages Use the built-in programming language, Microsoft Visual Basic for Applications, to automate tasks, customize menus and toolbars, connect applications to the Internet, and more Gain insight into using Microsoft Access 2000 as a component within Microsoft Office 2000 Easy Access to Information \"Chapters at a Glance\" for quick reference Master table of contents Extensive cross-referenced index Two-color interior for easier navigation Everything Is Clear Step-by-step instructions Hundreds of screen illustrations Real-world examples Tips and advice from the experts The CD contains all sample databases from the book, which you can study and reuse. For customers who purchase an ebook version of this title, instructions for downloading the CD files can be found in the ebook.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1572319348"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781572319349"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Wuue7G1NGFkC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Wuue7G1NGFkC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Wuue7G1NGFkC&dq=intitle:%22Running+Microsoft+Access+2000%22+inauthor:%22Viescas%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Wuue7G1NGFkC&dq=intitle:%22Running+Microsoft+Access+2000%22+inauthor:%22Viescas%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Running_Microsoft_Access_2000.html?hl=&id=Wuue7G1NGFkC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Wuue7G1NGFkC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This authoritative handbook has the answers you need for learning how to use Access 2000 for everything from personal desktop applications and workgroup systems to scalable back-end enterprise databases."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "posbQwAACAAJ",
+      "etag": "xbGkOENFYww",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/posbQwAACAAJ",
+      "volumeInfo": {
+        "title": "Running Microsoft Access 2000",
+        "authors": [
+          "John L. Viescas",
+          "Acento 22"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9727730604"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789727730605"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=posbQwAACAAJ&dq=intitle:%22Running+Microsoft+Access+2000%22+inauthor:%22Viescas%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=posbQwAACAAJ&dq=intitle:%22Running+Microsoft+Access+2000%22+inauthor:%22Viescas%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Running_Microsoft_Access_2000.html?hl=&id=posbQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=posbQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

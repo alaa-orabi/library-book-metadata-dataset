@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e2dcc5">
+    <link rel="canonical" href="https://openlibrary.org/isbn/9780262529624.json" />
+        <link rel="preconnect" href="https://athena.archive.org">
+        <link rel="preconnect" href="https://apollo.archive.org">
+    <link rel="search"
+          type="application/opensearchdescription+xml"
+          title="Open Library"
+          href="/static/opensearch.xml">
+    <link rel="manifest" href="/static/manifest.json?v=fbf2b3dc370d159ad53f12260ad27c9c">
+    <link href="/static/images/openlibrary-128x128.png" rel="apple-touch-icon" />
+    <link href="/static/images/openlibrary-152x152.png"
+          rel="apple-touch-icon"
+          sizes="152x152" />
+    <link href="/static/images/openlibrary-167x167.png"
+          rel="apple-touch-icon"
+          sizes="167x167" />
+    <link href="/static/images/openlibrary-180x180.png"
+          rel="apple-touch-icon"
+          sizes="180x180" />
+        <link href="/static/images/openlibrary-192x192.png"
+              rel="icon"
+              sizes="192x192" />
+        <link href="/static/images/openlibrary-128x128.png"
+              rel="icon"
+              sizes="128x128" />
+    <meta name="ol-icon-sprite" content="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964">
+    <script src="/static/build/js/clientJs.js?v=bba864dacf0c10c154406ad03808f51a"></script>
+    <link href="/static/build/css/tokens.css?v=b8b1b28a85aa9d1c6ee3476f8a7d7a42"
+          rel="stylesheet"
+          type="text/css" />
+    <link href="/static/build/css/ol-components.css?v=7a392818d3a9e8db5247fb69acda8043"
+          rel="stylesheet"
+          type="text/css" />
+    <link href="/static/build/css/page-user.css?v=5e3d2d55467dd81877cf2fd5bfb2a10f"
+          rel="stylesheet"
+          type="text/css" />
+    <noscript>
+        <style>
+        /* Don't hide content with clamp if no js to show more/less */
+        .clamp {
+          -webkit-line-clamp: unset !important;
+        }
+
+        /* @width-breakpoint-tablet media query: */
+        @media only screen and (min-width: 768px) {
+          /* Sticky navbar to top of screen if compact title cannot be stickied */
+          .work-menu {
+            top: 0 !important;
+          }
+        }
+        </style>
+    </noscript>
+    <script type="application/json" id="ol-experiments">{}</script>
+        <script src="/static/build/js/matomoSetup.js?v=116afb8a926ac1c267a76194bceb2335"
+                data-days-registered="visitor"></script>
+    <meta name="google-site-verification"
+          content="KrqcZD4l5BLNVyjzSi2sjZBiwgmkJ1W7n6w7ThD7A74" />
+    <meta name="google-site-verification"
+          content="vtXGm8q3UgP-f6qXTvQBo85uh3nmIYIotVqqdJDpyz4" />
+    <meta name="google-site-verification"
+          content="XYOJ9Uj0MBr6wk7kj1IkttXrqY-bbRstFMADTfEt354" />
+    <meta name="msvalidate.01" content="8BEBECBEF537077737975A49D55B857D" />
+        <meta name="description"
+              content="Open Library is an open, editable library catalog, building towards a web page for every book ever published. Read, borrow, and discover more than 3M books for free." />
+    <title>/isbn/9780262529624.json is not found | Open Library</title>
+        <meta name="sentry-trace" content="9f123c54b058446f9c7f9615fa1aad66-b66225c67b6077c0">
+        <meta name="baggage" content="sentry-trace_id=9f123c54b058446f9c7f9615fa1aad66,sentry-environment=production,sentry-release=8407278346397a9c10ec7cb6fc4bcbe7d43b2bf1,sentry-public_key=a27de9a317a64432866ac301a855f04e,sentry-sample_rate=0.02">
+        <script type="application/json" id="ol-sentry-config">{"dsn": "https://8470b9d8af98fa200a09162f2e30ac87@sink.archive.org/82", "environment": "production", "tracesSampleRate": 0.02, "sampleRate": 0.001, "release": "8407278346397a9c10ec7cb6fc4bcbe7d43b2bf1", "transactionName": "/(?:isbn|ISBN)/(.{10,}).json"}</script>
+</head>    <body class=""
+>
+            <a class="skip-link" href="#test-body-mobile">Skip to main content</a>
+        <span id="top"></span>
+        <div class="shift" id="offline-status" role="status"></div>
+        <div class="offline-banner" id="offline-info">
+            <div class="offline-banner__body">
+                <p class="offline-banner__text">It looks like you're offline.</p>
+            </div>
+        </div>
+    <div id="donato"></div>
+    <script src="/cdn/archive.org/donate.js" data-platform="ol" async></script>
+<div id="topNotice">
+    <div class="page-banner page-banner-black page-banner-center">
+        <div class="iaBar">
+            <a class="iaLogo" href="https://archive.org">
+                <img alt="Internet Archive logo"
+                     src="/static/images/ia-logo.svg?v=a01876b378eb260334ee915282df715b"
+                     width="160">
+            </a>
+            <a class="ghost-btn iabar-mobile"
+               href="https://archive.org/donate/?platform=ol&amp;origin=olwww-TopNavDonateButton"
+               data-ol-link-track="IABar|DonateButton">Donate <span class="heart" aria-hidden="true">♥</span></a>
+            <ol-popover class="language-popover iabar-mobile" placement="bottom-end" aria-label="Change Website Language">
+                <button type="button"
+                        slot="trigger"
+                        class="language-popover__trigger"
+                        data-ol-link-track="IABar|LanguageMenu">
+                    <svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ role="img" aria-label="Change Website Language">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-globe"></use>
+    </svg>
+                    <span lang="en">English</span>
+                    <svg class="ol-icon ol-icon--sm language-popover__chevron"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-chevron-down"></use>
+    </svg>
+                </button>
+                <div class="language-popover__panel">
+                    <p class="language-popover__heading" aria-hidden="true">Change Website Language</p>
+<ul class="locale-options language-popover__list">
+        <li><a href="#"
+   lang="az"
+   data-lang-id="az"
+data-ol-link-track="IABar|Language|az"   title="Azerbaijani">Azərbaycanca</a></li>
+        <li><a href="#"
+   lang="id"
+   data-lang-id="id"
+data-ol-link-track="IABar|Language|id"   title="Indonesian">Bahasa Indonesia</a></li>
+        <li><a href="#"
+   lang="ca"
+   data-lang-id="ca"
+data-ol-link-track="IABar|Language|ca"   title="Catalan">Català</a></li>
+        <li><a href="#"
+   lang="cs"
+   data-lang-id="cs"
+data-ol-link-track="IABar|Language|cs"   title="Czech">Čeština</a></li>
+        <li><a href="#"
+   lang="da"
+   data-lang-id="da"
+data-ol-link-track="IABar|Language|da"   title="Danish">Dansk</a></li>
+        <li><a href="#"
+   lang="de"
+   data-lang-id="de"
+data-ol-link-track="IABar|Language|de"   title="German">Deutsch</a></li>
+        <li><a href="#"
+   lang="en"
+   data-lang-id="en"
+data-ol-link-track="IABar|Language|en"aria-current="true"   title="English">English</a></li>
+        <li><a href="#"
+   lang="es"
+   data-lang-id="es"
+data-ol-link-track="IABar|Language|es"   title="Spanish">Español</a></li>
+        <li><a href="#"
+   lang="tl"
+   data-lang-id="tl"
+data-ol-link-track="IABar|Language|tl"   title="Filipino">Filipino</a></li>
+        <li><a href="#"
+   lang="fr"
+   data-lang-id="fr"
+data-ol-link-track="IABar|Language|fr"   title="French">Français</a></li>
+        <li><a href="#"
+   lang="hr"
+   data-lang-id="hr"
+data-ol-link-track="IABar|Language|hr"   title="Croatian">Hrvatski</a></li>
+        <li><a href="#"
+   lang="it"
+   data-lang-id="it"
+data-ol-link-track="IABar|Language|it"   title="Italian">Italiano</a></li>
+        <li><a href="#"
+   lang="nl"
+   data-lang-id="nl"
+data-ol-link-track="IABar|Language|nl"   title="Dutch">Nederlands</a></li>
+        <li><a href="#"
+   lang="pl"
+   data-lang-id="pl"
+data-ol-link-track="IABar|Language|pl"   title="Polish">Polski</a></li>
+        <li><a href="#"
+   lang="pt"
+   data-lang-id="pt"
+data-ol-link-track="IABar|Language|pt"   title="Portuguese">Português</a></li>
+        <li><a href="#"
+   lang="ro"
+   data-lang-id="ro"
+data-ol-link-track="IABar|Language|ro"   title="Romanian">Română</a></li>
+        <li><a href="#"
+   lang="sc"
+   data-lang-id="sc"
+data-ol-link-track="IABar|Language|sc"   title="Sardinian">Sardu</a></li>
+        <li><a href="#"
+   lang="sq"
+   data-lang-id="sq"
+data-ol-link-track="IABar|Language|sq"   title="Albanian">Shqip</a></li>
+        <li><a href="#"
+   lang="sl"
+   data-lang-id="sl"
+data-ol-link-track="IABar|Language|sl"   title="Slovenian">Slovenščina</a></li>
+        <li><a href="#"
+   lang="sv"
+   data-lang-id="sv"
+data-ol-link-track="IABar|Language|sv"   title="Swedish">Svenska</a></li>
+        <li><a href="#"
+   lang="vi"
+   data-lang-id="vi"
+data-ol-link-track="IABar|Language|vi"   title="Vietnamese">Tiếng Việt</a></li>
+        <li><a href="#"
+   lang="tr"
+   data-lang-id="tr"
+data-ol-link-track="IABar|Language|tr"   title="Turkish">Türkçe</a></li>
+        <li><a href="#"
+   lang="ru"
+   data-lang-id="ru"
+data-ol-link-track="IABar|Language|ru"   title="Russian">Русский</a></li>
+        <li><a href="#"
+   lang="uk"
+   data-lang-id="uk"
+data-ol-link-track="IABar|Language|uk"   title="Ukrainian">Українська</a></li>
+        <li><a href="#"
+   lang="ar"
+   data-lang-id="ar"
+data-ol-link-track="IABar|Language|ar"   title="Arabic">العربية</a></li>
+        <li><a href="#"
+   lang="hi"
+   data-lang-id="hi"
+data-ol-link-track="IABar|Language|hi"   title="Hindi">हिंदी</a></li>
+        <li><a href="#"
+   lang="mr"
+   data-lang-id="mr"
+data-ol-link-track="IABar|Language|mr"   title="Marathi">मराठी</a></li>
+        <li><a href="#"
+   lang="ne"
+   data-lang-id="ne"
+data-ol-link-track="IABar|Language|ne"   title="Nepali">नेपाली</a></li>
+        <li><a href="#"
+   lang="bn"
+   data-lang-id="bn"
+data-ol-link-track="IABar|Language|bn"   title="Bengali">বাংলা</a></li>
+        <li><a href="#"
+   lang="as"
+   data-lang-id="as"
+data-ol-link-track="IABar|Language|as"   title="Assamese">অসমীয়া</a></li>
+        <li><a href="#"
+   lang="te"
+   data-lang-id="te"
+data-ol-link-track="IABar|Language|te"   title="Telugu">తెలుగు</a></li>
+        <li><a href="#"
+   lang="kn"
+   data-lang-id="kn"
+data-ol-link-track="IABar|Language|kn"   title="Kannada">ಕನ್ನಡ</a></li>
+        <li><a href="#"
+   lang="my"
+   data-lang-id="my"
+data-ol-link-track="IABar|Language|my"   title="Burmese">မြန်မာ</a></li>
+        <li><a href="#"
+   lang="zh"
+   data-lang-id="zh"
+data-ol-link-track="IABar|Language|zh"   title="Chinese">中文</a></li>
+        <li><a href="#"
+   lang="ja"
+   data-lang-id="ja"
+data-ol-link-track="IABar|Language|ja"   title="Japanese">日本語</a></li>
+        <li><a href="#"
+   lang="ko"
+   data-lang-id="ko"
+data-ol-link-track="IABar|Language|ko"   title="Korean">한국어</a></li>
+</ul>
+                </div>
+            </ol-popover>
+        </div>
+    </div>
+</div><header id="header-bar" class="header-bar">
+    <div class="logo-component">
+        <a href="/"
+           title="The Internet Archive's Open Library: One page for every book">
+            <div class="logo-txt">
+                <img class="logo-icon"
+                     src="/static/images/openlibrary-logo-tighter.svg?v=cdd1b35cfbe357c697b12664033062a3"
+                     width="189"
+                     height="47"
+                     alt="Open Library logo">
+            </div>
+        </a>
+            <a href="/isbn/9780262529624.json?show_page_status=1"
+               style="color:transparent;
+                      position:absolute;
+                      pointer-events:none"
+               tabindex="-1"
+               aria-hidden="true">Page Status</a>
+    </div>
+    <ul class="navigation-component">
+        <li>    <div class="mybooks-component header-dropdown">
+            <a href="/account/books" class="ol-button-static ol-button-static--ghost" data-ol-link-track="MainNav|MyBooks">
+                    <svg class="ol-icon ol-icon--sm ol-button-static__icon"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-bookmark"></use>
+    </svg>
+                My Books
+            </a>
+    </div>
+</li>
+        <li>    <div class="browse-component header-dropdown">
+        <ol-popover class="browse-popover" placement="bottom-center" aria-label="Browse" data-ol-open-track="MainNav|BrowseOpen">
+            <button type="button"
+                    slot="trigger"
+                    class="ol-button-static ol-button-static--ghost browse-popover__trigger">
+                <svg class="ol-icon ol-icon--sm ol-button-static__icon"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-book-open-text"></use>
+    </svg>
+                Browse
+                <svg class="ol-icon ol-icon--sm down-arrow"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-chevron-down"></use>
+    </svg>
+            </button>
+            <div class="browse-popover__panel">
+                <div class="browse-popover__featured">
+                        <a class="browse-feature"
+                           href="/subjects"
+                           data-ol-link-track="MainNav|Subjects|1">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-wand"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Subjects</span>
+                                    <span class="browse-feature__desc">Browse books by topic</span>
+                            </span>
+                        </a>
+                        <a class="browse-feature"
+                           href="/trending"
+                           data-ol-link-track="MainNav|Trending|2">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-trending-up"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Trending</span>
+                                    <span class="browse-feature__desc">Most popular right now</span>
+                            </span>
+                        </a>
+                        <a class="browse-feature"
+                           href="/explore"
+                           data-ol-link-track="MainNav|Explore|3">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-compass"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Library Explorer</span>
+                                    <span class="browse-feature__desc">Browse the virtual shelves</span>
+                            </span>
+                        </a>
+                        <a class="browse-feature"
+                           href="/lists"
+                           data-ol-link-track="MainNav|Lists|4">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-list"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Lists</span>
+                                    <span class="browse-feature__desc">Reader-curated collections</span>
+                            </span>
+                        </a>
+                </div>
+                <hr class="browse-popover__divider">
+                <ul class="browse-popover__links">
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/collections"
+                               data-ol-link-track="MainNav|Collections|5"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-library-big"></use>
+    </svg>Collections
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/k-12"
+                               data-ol-link-track="MainNav|K12Library|6"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-graduation-cap"></use>
+    </svg>K-12 Student Library
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/booktalks"
+                               data-ol-link-track="MainNav|BookTalks|7"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-mic"></use>
+    </svg>Book Talks
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/random"
+                               data-ol-link-track="MainNav|RandomBook|8"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-dices"></use>
+    </svg>Random Book
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/advancedsearch"
+                               data-ol-link-track="MainNav|AdvancedSearch|9"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-search"></use>
+    </svg>Advanced Search
+                            </a>
+                        </li>
+                </ul>
+            </div>
+        </ol-popover>
+    </div>
+</li>
+    </ul>
+    <div class="search-component">
+        <div class="search-bar-component">
+            <button type="button"
+                    class="search-bar-trigger"
+                    aria-haspopup="dialog"
+                    aria-label="Search"
+                    data-search-lang="en"
+                    data-print-disabled="false">
+                <span class="search-bar-trigger__label">Search</span>
+                <svg class="ol-icon ol-icon--md search-bar-trigger__icon"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-search"></use>
+    </svg>
+            </button>
+        </div>
+        <a id="barcode_scanner_link"
+           class="search-by-barcode"
+           aria-label="Search by barcode"
+           title="Search by barcode"
+           href="/barcodescanner?returnTo=/isbn/$$$">
+            <svg class="ol-icon ol-icon--lg"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-scan-barcode"></use>
+    </svg>
+        </a>
+    </div>
+        <ul class="auth-component">
+            <li class="hide-me">
+                <a class="ol-button-static ol-button-static--ghost"
+                   href="/account/login">Log In</a>
+            </li>
+            <li>
+                <a class="ol-button-static ol-button-static--primary"
+                   href="/account/create">Sign Up</a>
+            </li>
+        </ul>
+    <div class="hamburger-component" data-ol-link-track="HeaderBar|Hamburger">
+        <button class="hamburger-trigger"
+                aria-label="Menu"
+                aria-expanded="false">
+            <svg class="ol-icon ol-icon--lg hamburger__icon"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-menu"></use>
+    </svg>
+        </button>
+    </div>
+</header>
+<ol-drawer id="hamburger-drawer" label="Menu">
+    <ul class="drawer-menu hamburger-drawer-menu">
+        <li class="drawer-menu__subsection">My Open Library</li>
+            <li class="drawer-menu__login-links">
+                <a class="drawer-menu__login-secondary" href="/account/login">Log In</a>
+                <a class="drawer-menu__login-primary" href="/account/create">Sign Up</a>
+            </li>
+        <li class="drawer-menu__subsection">Browse</li>
+            <li class="drawer-menu__item">
+                <a href="/subjects"
+                   data-ol-link-track="Hamburger|Subjects">Subjects</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/trending"
+                   data-ol-link-track="Hamburger|Trending">Trending</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/explore"
+                   data-ol-link-track="Hamburger|Explore">Library Explorer</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/lists"
+                   data-ol-link-track="Hamburger|Lists">Lists</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/collections"
+                   data-ol-link-track="Hamburger|Collections">Collections</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/k-12"
+                   data-ol-link-track="Hamburger|K12Library">K-12 Student Library</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/booktalks"
+                   data-ol-link-track="Hamburger|BookTalks">Book Talks</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/random"
+                   data-ol-link-track="Hamburger|RandomBook">Random Book</a>
+            </li>
+            <li class="drawer-menu__item">
+                <a href="/advancedsearch"
+                   data-ol-link-track="Hamburger|AdvancedSearch">Advanced Search</a>
+            </li>
+        <li class="drawer-menu__subsection">Contribute</li>
+        <li class="drawer-menu__item">
+            <a href="/tasks" data-ol-link-track="Hamburger|Tasks">Improve the Catalog</a>
+        </li>
+        <li class="drawer-menu__item">
+            <a href="/books/add" data-ol-link-track="Hamburger|AddBook">Add a Book</a>
+        </li>
+        <li class="drawer-menu__item">
+            <a href="/recentchanges" data-ol-link-track="Hamburger|RecentEdits">Recent Community Edits</a>
+        </li>
+        <li class="drawer-menu__subsection">Resources</li>
+        <li class="drawer-menu__item">
+            <a href="/help" data-ol-link-track="Hamburger|Help">Help & Support</a>
+        </li>
+        <li class="drawer-menu__item">
+            <a href="/developers" data-ol-link-track="Hamburger|DevelopersHelp">Developer Center</a>
+        </li>
+        <li class="drawer-menu__item">
+            <a href="/librarians" data-ol-link-track="Hamburger|LibrariansHelp">Librarians Portal</a>
+        </li>
+    </ul>
+</ol-drawer>
+<header class="header-bar mobile">
+    <ul class="navigation-component mobile">
+        <li>    <div class="mybooks-component header-dropdown">
+            <a href="/account/books" class="ol-button-static ol-button-static--ghost" data-ol-link-track="MainNav|MyBooks">
+                    <svg class="ol-icon ol-icon--sm ol-button-static__icon"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-bookmark"></use>
+    </svg>
+                My Books
+            </a>
+    </div>
+</li>
+        <li>    <div class="browse-component header-dropdown">
+        <ol-popover class="browse-popover" placement="bottom-center" aria-label="Browse" data-ol-open-track="MainNavMobile|BrowseOpen">
+            <button type="button"
+                    slot="trigger"
+                    class="ol-button-static ol-button-static--ghost browse-popover__trigger">
+                <svg class="ol-icon ol-icon--sm ol-button-static__icon"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-book-open-text"></use>
+    </svg>
+                Browse
+                <svg class="ol-icon ol-icon--sm down-arrow"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-chevron-down"></use>
+    </svg>
+            </button>
+            <div class="browse-popover__panel">
+                <div class="browse-popover__featured">
+                        <a class="browse-feature"
+                           href="/subjects"
+                           data-ol-link-track="MainNavMobile|Subjects|1">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-wand"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Subjects</span>
+                                    <span class="browse-feature__desc">Browse books by topic</span>
+                            </span>
+                        </a>
+                        <a class="browse-feature"
+                           href="/trending"
+                           data-ol-link-track="MainNavMobile|Trending|2">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-trending-up"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Trending</span>
+                                    <span class="browse-feature__desc">Most popular right now</span>
+                            </span>
+                        </a>
+                        <a class="browse-feature"
+                           href="/explore"
+                           data-ol-link-track="MainNavMobile|Explore|3">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-compass"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Library Explorer</span>
+                                    <span class="browse-feature__desc">Browse the virtual shelves</span>
+                            </span>
+                        </a>
+                        <a class="browse-feature"
+                           href="/lists"
+                           data-ol-link-track="MainNavMobile|Lists|4">
+                            <span class="browse-feature__icon"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-list"></use>
+    </svg></span>
+                            <span class="browse-feature__body">
+                                <span class="browse-feature__title">Lists</span>
+                                    <span class="browse-feature__desc">Reader-curated collections</span>
+                            </span>
+                        </a>
+                </div>
+                <hr class="browse-popover__divider">
+                <ul class="browse-popover__links">
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/collections"
+                               data-ol-link-track="MainNavMobile|Collections|5"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-library-big"></use>
+    </svg>Collections
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/k-12"
+                               data-ol-link-track="MainNavMobile|K12Library|6"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-graduation-cap"></use>
+    </svg>K-12 Student Library
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/booktalks"
+                               data-ol-link-track="MainNavMobile|BookTalks|7"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-mic"></use>
+    </svg>Book Talks
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/random"
+                               data-ol-link-track="MainNavMobile|RandomBook|8"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-dices"></use>
+    </svg>Random Book
+                            </a>
+                        </li>
+                        <li>
+                            <a class="browse-popover__link"
+                               href="/advancedsearch"
+                               data-ol-link-track="MainNavMobile|AdvancedSearch|9"><svg class="ol-icon ol-icon--sm"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-search"></use>
+    </svg>Advanced Search
+                            </a>
+                        </li>
+                </ul>
+            </div>
+        </ol-popover>
+    </div>
+</li>
+    </ul>
+</header>        <main  id="test-body-mobile" tabindex="-1">
+                
+
+<div id="contentHead">
+    <h1>404 - Page Not Found</h1>
+</div>
+
+<div id="contentBody">
+    <p>/isbn/9780262529624.json does not exist.</p>
+
+    
+    <div>
+    </div>
+</div>
+
+        </main>
+            <div class="clearfix"></div>
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <div class="site-footer__top">
+            <div class="site-footer__brand">
+                <p class="site-footer__name">Open Library</p>
+                <p class="site-footer__about">A catalog of every book ever published, that anyone can edit.</p>
+                <a class="ol-button-static ol-button-static--small site-footer__donate"
+                   href="https://archive.org/donate/?platform=ol&origin=olwww-FooterDonateButton"
+                   data-ol-link-track="Footer|Donate">
+                    <svg class="ol-icon ol-icon--sm ol-button-static__icon"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-heart"></use>
+    </svg>
+                    Donate
+                </a>
+                <ul class="site-footer__social">
+                        <li>
+        <ol-tooltip content="Bluesky">
+            <a class="site-footer__social-link"
+               href="https://bsky.app/profile/openlibrary.org"
+               data-ol-link-track="Footer|Bluesky"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ role="img" aria-label="Open Library on Bluesky">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-brand-bluesky"></use>
+    </svg></a>
+        </ol-tooltip>
+    </li>
+
+                        <li>
+        <ol-tooltip content="X (Twitter)">
+            <a class="site-footer__social-link"
+               href="https://twitter.com/OpenLibrary"
+               data-ol-link-track="Footer|Twitter"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ role="img" aria-label="Open Library on X">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-brand-x"></use>
+    </svg></a>
+        </ol-tooltip>
+    </li>
+
+                        <li>
+        <ol-tooltip content="GitHub">
+            <a class="site-footer__social-link"
+               href="https://github.com/internetarchive/openlibrary"
+               data-ol-link-track="Footer|GitHub"><svg class="ol-icon ol-icon--md"
+         focusable="false"
+ role="img" aria-label="Open Library on GitHub">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-brand-github"></use>
+    </svg></a>
+        </ol-tooltip>
+    </li>
+
+                </ul>
+            </div>
+            <nav class="site-footer__groups" aria-label="Footer">
+                <div>
+                    <h2 class="site-footer__heading">Discover</h2>
+                    <ul class="site-footer__list">
+                                <li>
+        <a class="site-footer__link"
+           href="/subjects"
+           data-ol-link-track="Footer|Subjects">Subjects</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/trending"
+           data-ol-link-track="Footer|Trending">Trending</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/explore"
+           data-ol-link-track="Footer|Explore">Library Explorer</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/lists"
+           data-ol-link-track="Footer|Lists">Lists</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/collections"
+           data-ol-link-track="Footer|Collections">Collections</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/k-12"
+           data-ol-link-track="Footer|K12Library">K-12 Student Library</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/booktalks"
+           data-ol-link-track="Footer|BookTalks">Book Talks</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/random"
+           data-ol-link-track="Footer|RandomBook">Random Book</a>
+    </li>
+
+                                <li>
+        <a class="site-footer__link"
+           href="/advancedsearch"
+           data-ol-link-track="Footer|AdvancedSearch">Advanced Search</a>
+    </li>
+
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="site-footer__heading">Contribute</h2>
+                    <ul class="site-footer__list">
+                            <li>
+        <a class="site-footer__link"
+           href="/tasks"
+           data-ol-link-track="Footer|Tasks">Tasks</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/books/add"
+           data-ol-link-track="Footer|AddBook">Add a Book</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/recentchanges"
+           data-ol-link-track="Footer|RecentEdits">Recent Edits</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/librarians"
+           data-ol-link-track="Footer|LibrariansPortal">Librarians Portal</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/volunteer"
+           data-ol-link-track="Footer|Volunteer">Volunteer</a>
+    </li>
+
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="site-footer__heading">Develop</h2>
+                    <ul class="site-footer__list">
+                            <li>
+        <a class="site-footer__link"
+           href="/developers"
+           data-ol-link-track="Footer|DeveloperCenter">Developer Center</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/developers/api"
+           data-ol-link-track="Footer|API">API Documentation</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/developers/dumps"
+           data-ol-link-track="Footer|Dumps">Bulk Data Dumps</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="https://docs.openlibrary.org/developers/backend/writing-bots.html"
+           data-ol-link-track="Footer|WritingBots">Writing Bots</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="https://github.com/internetarchive/openlibrary/releases"
+           data-ol-link-track="Footer|ReleaseNotes">Release Notes</a>
+    </li>
+
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="site-footer__heading">Support</h2>
+                    <ul class="site-footer__list">
+                            <li>
+        <a class="site-footer__link"
+           href="/help"
+           data-ol-link-track="Footer|HelpCenter">Help Center</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/help/faq/editing"
+           data-ol-link-track="Footer|EditingGuide">Editing Guide</a>
+    </li>
+
+                        <li>
+                            <a class="site-footer__link"
+                               href="mailto:openlibrary@archive.org?subject=Support%20Case"
+                               data-ol-link-track="Footer|Contact"
+                               data-contact-link
+                               data-contact-username="">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="site-footer__heading">About</h2>
+                    <ul class="site-footer__list">
+                            <li>
+        <a class="site-footer__link"
+           href="/about/vision"
+           data-ol-link-track="Footer|Vision">Vision</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="/partner-with-us"
+           data-ol-link-track="Footer|Partner">Partner With Us</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="https://archive.org/about/jobs.php"
+           data-ol-link-track="Footer|Careers">Careers</a>
+    </li>
+
+                            <li>
+        <a class="site-footer__link"
+           href="https://blog.openlibrary.org/"
+           data-ol-link-track="Footer|Blog">Blog</a>
+    </li>
+
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <div class="site-footer__base">
+            <div class="site-footer__legal">
+                <p>An initiative of the <a href="https://archive.org/">Internet Archive</a>, a 501(c)(3) non-profit.</p>
+                <p>
+                    <a href="https://archive.org/about/terms.php"
+                       data-ol-link-track="Footer|Terms">Terms of Service</a>
+                </p>
+            </div>
+            <div class="site-footer__settings">
+                    <p>
+                        version <a href="https://github.com/internetarchive/openlibrary/commit/8407278">8407278</a>
+                    </p>
+                <ol-popover class="language-popover" placement="top-end" aria-label="Change Website Language">
+                    <button type="button"
+                            slot="trigger"
+                            class="ol-button-static ol-button-static--small"
+                            data-ol-link-track="Footer|LanguageMenu">
+                        <svg class="ol-icon ol-icon--sm ol-button-static__icon"
+         focusable="false"
+ role="img" aria-label="Change Website Language">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-globe"></use>
+    </svg>
+                        <span lang="en">English</span>
+                        <svg class="ol-icon ol-icon--sm language-popover__chevron"
+         focusable="false"
+ aria-hidden="true">
+        <use href="/static/icons/sprite.svg?v=30b9934e07bb65cbe702b6d836920964#icon-chevron-down"></use>
+    </svg>
+                    </button>
+                    <div class="language-popover__panel">
+                        <p class="language-popover__heading" aria-hidden="true">Change Website Language</p>
+<ul class="locale-options language-popover__list">
+        <li><a href="#"
+   lang="az"
+   data-lang-id="az"
+data-ol-link-track="Footer|Language|az"   title="Azerbaijani">Azərbaycanca</a></li>
+        <li><a href="#"
+   lang="id"
+   data-lang-id="id"
+data-ol-link-track="Footer|Language|id"   title="Indonesian">Bahasa Indonesia</a></li>
+        <li><a href="#"
+   lang="ca"
+   data-lang-id="ca"
+data-ol-link-track="Footer|Language|ca"   title="Catalan">Català</a></li>
+        <li><a href="#"
+   lang="cs"
+   data-lang-id="cs"
+data-ol-link-track="Footer|Language|cs"   title="Czech">Čeština</a></li>
+        <li><a href="#"
+   lang="da"
+   data-lang-id="da"
+data-ol-link-track="Footer|Language|da"   title="Danish">Dansk</a></li>
+        <li><a href="#"
+   lang="de"
+   data-lang-id="de"
+data-ol-link-track="Footer|Language|de"   title="German">Deutsch</a></li>
+        <li><a href="#"
+   lang="en"
+   data-lang-id="en"
+data-ol-link-track="Footer|Language|en"aria-current="true"   title="English">English</a></li>
+        <li><a href="#"
+   lang="es"
+   data-lang-id="es"
+data-ol-link-track="Footer|Language|es"   title="Spanish">Español</a></li>
+        <li><a href="#"
+   lang="tl"
+   data-lang-id="tl"
+data-ol-link-track="Footer|Language|tl"   title="Filipino">Filipino</a></li>
+        <li><a href="#"
+   lang="fr"
+   data-lang-id="fr"
+data-ol-link-track="Footer|Language|fr"   title="French">Français</a></li>
+        <li><a href="#"
+   lang="hr"
+   data-lang-id="hr"
+data-ol-link-track="Footer|Language|hr"   title="Croatian">Hrvatski</a></li>
+        <li><a href="#"
+   lang="it"
+   data-lang-id="it"
+data-ol-link-track="Footer|Language|it"   title="Italian">Italiano</a></li>
+        <li><a href="#"
+   lang="nl"
+   data-lang-id="nl"
+data-ol-link-track="Footer|Language|nl"   title="Dutch">Nederlands</a></li>
+        <li><a href="#"
+   lang="pl"
+   data-lang-id="pl"
+data-ol-link-track="Footer|Language|pl"   title="Polish">Polski</a></li>
+        <li><a href="#"
+   lang="pt"
+   data-lang-id="pt"
+data-ol-link-track="Footer|Language|pt"   title="Portuguese">Português</a></li>
+        <li><a href="#"
+   lang="ro"
+   data-lang-id="ro"
+data-ol-link-track="Footer|Language|ro"   title="Romanian">Română</a></li>
+        <li><a href="#"
+   lang="sc"
+   data-lang-id="sc"
+data-ol-link-track="Footer|Language|sc"   title="Sardinian">Sardu</a></li>
+        <li><a href="#"
+   lang="sq"
+   data-lang-id="sq"
+data-ol-link-track="Footer|Language|sq"   title="Albanian">Shqip</a></li>
+        <li><a href="#"
+   lang="sl"
+   data-lang-id="sl"
+data-ol-link-track="Footer|Language|sl"   title="Slovenian">Slovenščina</a></li>
+        <li><a href="#"
+   lang="sv"
+   data-lang-id="sv"
+data-ol-link-track="Footer|Language|sv"   title="Swedish">Svenska</a></li>
+        <li><a href="#"
+   lang="vi"
+   data-lang-id="vi"
+data-ol-link-track="Footer|Language|vi"   title="Vietnamese">Tiếng Việt</a></li>
+        <li><a href="#"
+   lang="tr"
+   data-lang-id="tr"
+data-ol-link-track="Footer|Language|tr"   title="Turkish">Türkçe</a></li>
+        <li><a href="#"
+   lang="ru"
+   data-lang-id="ru"
+data-ol-link-track="Footer|Language|ru"   title="Russian">Русский</a></li>
+        <li><a href="#"
+   lang="uk"
+   data-lang-id="uk"
+data-ol-link-track="Footer|Language|uk"   title="Ukrainian">Українська</a></li>
+        <li><a href="#"
+   lang="ar"
+   data-lang-id="ar"
+data-ol-link-track="Footer|Language|ar"   title="Arabic">العربية</a></li>
+        <li><a href="#"
+   lang="hi"
+   data-lang-id="hi"
+data-ol-link-track="Footer|Language|hi"   title="Hindi">हिंदी</a></li>
+        <li><a href="#"
+   lang="mr"
+   data-lang-id="mr"
+data-ol-link-track="Footer|Language|mr"   title="Marathi">मराठी</a></li>
+        <li><a href="#"
+   lang="ne"
+   data-lang-id="ne"
+data-ol-link-track="Footer|Language|ne"   title="Nepali">नेपाली</a></li>
+        <li><a href="#"
+   lang="bn"
+   data-lang-id="bn"
+data-ol-link-track="Footer|Language|bn"   title="Bengali">বাংলা</a></li>
+        <li><a href="#"
+   lang="as"
+   data-lang-id="as"
+data-ol-link-track="Footer|Language|as"   title="Assamese">অসমীয়া</a></li>
+        <li><a href="#"
+   lang="te"
+   data-lang-id="te"
+data-ol-link-track="Footer|Language|te"   title="Telugu">తెలుగు</a></li>
+        <li><a href="#"
+   lang="kn"
+   data-lang-id="kn"
+data-ol-link-track="Footer|Language|kn"   title="Kannada">ಕನ್ನಡ</a></li>
+        <li><a href="#"
+   lang="my"
+   data-lang-id="my"
+data-ol-link-track="Footer|Language|my"   title="Burmese">မြန်မာ</a></li>
+        <li><a href="#"
+   lang="zh"
+   data-lang-id="zh"
+data-ol-link-track="Footer|Language|zh"   title="Chinese">中文</a></li>
+        <li><a href="#"
+   lang="ja"
+   data-lang-id="ja"
+data-ol-link-track="Footer|Language|ja"   title="Japanese">日本語</a></li>
+        <li><a href="#"
+   lang="ko"
+   data-lang-id="ko"
+data-ol-link-track="Footer|Language|ko"   title="Korean">한국어</a></li>
+</ul>
+                    </div>
+                </ol-popover>
+            </div>
+        </div>
+    </div>
+</footer>            <script src="/cdn/archive.org/athena.js" async></script>
+        <script src="/static/build/js/all.js?v=eb1f603f8c0941b4adb359b7cdf2a38f" type="module"></script>
+        <script src="/static/build/components/production/ol-components.js?v=4eded4efa1ccf039b3df870a702c3893"
+                type="module"></script>
+        <div class="analytics-stats-time-calculator"
+             data-time="110.19039154052734"></div>
+    </body>
+</html>

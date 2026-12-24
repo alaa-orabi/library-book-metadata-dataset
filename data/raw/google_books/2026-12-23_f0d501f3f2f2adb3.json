@@ -1,0 +1,76 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gWgPAQAAMAAJ",
+      "etag": "NtX1AM5jy3c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gWgPAQAAMAAJ",
+      "volumeInfo": {
+        "title": "The Mythical Man-month",
+        "subtitle": "Essays on Software Engineering",
+        "authors": [
+          "Frederick P. Brooks (Jr.)"
+        ],
+        "publisher": "Reading, Mass. ; Don Mills, Ont. : Addison-Wesley Publishing Company",
+        "publishedDate": "1975",
+        "description": "The orderly Sweet-Williams are dismayed at their son's fondness for the messy pastime of gardening.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:49015000444993"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gWgPAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gWgPAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=gWgPAQAAMAAJ&dq=isbn:9780201006506&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=gWgPAQAAMAAJ&dq=isbn:9780201006506&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Mythical_Man_month.html?hl=&id=gWgPAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gWgPAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The orderly Sweet-Williams are dismayed at their son&#39;s fondness for the messy pastime of gardening."
+      }
+    }
+  ]
+}

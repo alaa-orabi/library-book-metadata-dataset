@@ -1,0 +1,75 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "qbKtQgAACAAJ",
+      "etag": "YuuWwCqRygg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qbKtQgAACAAJ",
+      "volumeInfo": {
+        "title": "The Ruby Way",
+        "authors": [
+          "Hal Edwin Fulton"
+        ],
+        "publisher": "Addison-Wesley Professional",
+        "publishedDate": "2007",
+        "description": "New edition that comes at a time when Ruby's new applications and frameworks such as Rails gain rapid success.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0672328844"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780672328848"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 839,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qbKtQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qbKtQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=qbKtQgAACAAJ&dq=isbn:9780672328848&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=qbKtQgAACAAJ&dq=isbn:9780672328848&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Ruby_Way.html?hl=&id=qbKtQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qbKtQgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A guide to Ruby programming covers such topics as strings, regular expressions, symbols and ranges, arrays and hashes, I/O and data storage, and OOP."
+      }
+    }
+  ]
+}

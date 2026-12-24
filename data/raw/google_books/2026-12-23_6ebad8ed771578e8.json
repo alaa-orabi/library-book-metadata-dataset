@@ -1,0 +1,889 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 70,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "mnpeizY0btYC",
+      "etag": "0fJAEMXyOfE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mnpeizY0btYC",
+      "volumeInfo": {
+        "title": "A Concise Introduction to Data Compression",
+        "authors": [
+          "David Salomon"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2007-12-18",
+        "description": "This clearly written book offers readers a succinct foundation to the most important topics in the field of data compression. Part I presents the basic approaches to data compression and describes a few popular techniques and methods that are commonly used to compress data. The reader will discover essential concepts. Part II concentrates on advanced techniques, such as arithmetic coding, orthogonal transforms, subband transforms and Burrows-Wheeler transform. This book is the perfect reference for advanced undergraduates in computer science and requires a minimum of mathematics. An author-maintained website provides errata and auxiliary material.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781848000728"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1848000723"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 318,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "4.5.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mnpeizY0btYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mnpeizY0btYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=mnpeizY0btYC&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=mnpeizY0btYC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mnpeizY0btYC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2693.56,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 2693.56,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=mnpeizY0btYC&rdid=book-mnpeizY0btYC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2693560000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 2693560000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/A_Concise_Introduction_to_Data_Compressi-sample-pdf.acsm?id=mnpeizY0btYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mnpeizY0btYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Compression is an option naturally selected when faced with problems of high costs or restricted space. This book offers readers a succinct and reader-friendly foundation to the most important topics in the field of data compression."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ChSOjgiY84YC",
+      "etag": "zpX/c/X4SdQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ChSOjgiY84YC",
+      "volumeInfo": {
+        "title": "Introduction to Data Compression",
+        "authors": [
+          "Khalid Sayood"
+        ],
+        "publisher": "Morgan Kaufmann",
+        "publishedDate": "2000",
+        "description": "And the downloadable software gives you the opportunity to see firsthand how various algorithms work, to choose and implement appropriate techniques in your own applications, and to build your own algorithms.\"--BOOK JACKET.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1558605584"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781558605589"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 660,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 5,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "5.5.6.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ChSOjgiY84YC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ChSOjgiY84YC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ChSOjgiY84YC&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ChSOjgiY84YC&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_Data_Compression.html?hl=&id=ChSOjgiY84YC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Introduction_to_Data_Compression-sample-pdf.acsm?id=ChSOjgiY84YC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ChSOjgiY84YC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "And the downloadable software gives you the opportunity to see firsthand how various algorithms work, to choose and implement appropriate techniques in your own applications, and to build your own algorithms.&quot;--BOOK JACKET."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "LHCY4VbiFqAC",
+      "etag": "ZliGekULNHs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LHCY4VbiFqAC",
+      "volumeInfo": {
+        "title": "Handbook of Data Compression",
+        "authors": [
+          "David Salomon",
+          "Giovanni Motta"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2010-01-18",
+        "description": "Data compression is one of the most important fields and tools in modern computing. From archiving data, to CD-ROMs, and from coding theory to image analysis, many facets of modern computing rely upon data compression. This book provides a comprehensive reference for the many different types and methods of compression. Included are a detailed and helpful taxonomy, analysis of most common methods, and discussions on the use and comparative benefits of methods and description of \"how to\" use them. Detailed descriptions and explanations of the most well-known and frequently used compression methods are covered in a self-contained fashion, with an accessible style and technical level for specialists and non-specialists.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781848829039"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1848829035"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 1370,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 1,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.6.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LHCY4VbiFqAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LHCY4VbiFqAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=LHCY4VbiFqAC&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=LHCY4VbiFqAC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=LHCY4VbiFqAC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12123.1,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 12123.1,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=LHCY4VbiFqAC&rdid=book-LHCY4VbiFqAC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12123100000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 12123100000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Handbook_of_Data_Compression-sample-pdf.acsm?id=LHCY4VbiFqAC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LHCY4VbiFqAC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This comprehensive fifth edition of David Salomon’s highly successful reference, Data Compression, now fully reconceived under its new title, Handbook of Data Compression, is thoroughly updated with the latest progress in the field."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Nyt0HgC81I4C",
+      "etag": "nfd4uxFdk8g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Nyt0HgC81I4C",
+      "volumeInfo": {
+        "title": "Fundamental Data Compression",
+        "authors": [
+          "Ida Mengyi Pu"
+        ],
+        "publisher": "Butterworth-Heinemann",
+        "publishedDate": "2005-11-03",
+        "description": "Fundamental Data Compression provides all the information students need to be able to use this essential technology in their future careers. A huge, active research field, and a part of many people's everyday lives, compression technology is an essential part of today's Computer Science and Electronic Engineering courses. With the help of this book, students can gain a thorough understanding of the underlying theory and algorithms, as well as specific techniques used in a range of scenarios, including the application of compression techniques to text, still images, video and audio. Practical exercises, projects and exam questions reinforce learning, along with suggestions for further reading.* Dedicated data compression textbook for use on undergraduate courses* Provides essential knowledge for today's web/multimedia applications* Accessible, well structured text backed up by extensive exercises and sample exam questions",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780080530260"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0080530265"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 269,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "4.9.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Nyt0HgC81I4C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Nyt0HgC81I4C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Nyt0HgC81I4C&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Nyt0HgC81I4C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Nyt0HgC81I4C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3396.45,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 3396.45,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Nyt0HgC81I4C&rdid=book-Nyt0HgC81I4C&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3396450000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 3396450000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Fundamental_Data_Compression-sample-epub.acsm?id=Nyt0HgC81I4C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Fundamental_Data_Compression-sample-pdf.acsm?id=Nyt0HgC81I4C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Nyt0HgC81I4C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "With the help of this book, students can gain a thorough understanding of the underlying theory and algorithms, as well as specific techniques used in a range of scenarios, including the application of compression techniques to text, still ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CUQOBwAAQBAJ",
+      "etag": "3b4XRpsITCg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CUQOBwAAQBAJ",
+      "volumeInfo": {
+        "title": "A Guide to Data Compression Methods",
+        "authors": [
+          "David Salomon"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2013-03-20",
+        "description": "In 1829, Louis Braille, a young organist in a Paris church, blind since age 3, invented the well-known code for the blind, still in common use today all over the world and named after him. Braille himself modified his code in 1834, and there have been several modifications since. However, the basic design of this code, where each character is represented by a group of 3 x 2 dots, has remained intact. The dots are embossed on thick paper and each can be raised or flat (i. e. , present or absent). Each dot is therefore equivalent to one bit of information. As a result, the Braille code (Figure 1) is a 6-bit code and can therefore represent 64 symbols (the code of six flat dots indicates a blank space). Braille's followers extended the capabilities of his code in several ways. One im portant extension is contractions. These are letters that, when they stand alone, mean words. For example, the letter \"b\" standing alone (or with punctuation) means the word \"but,\" the letter \"e\" standing alone means \"every,\" and \"p\" means \"people. \" Another extension is short-form words. These are combinations of two or more codes that mean an entire word (short-form words may contain contractions). For example, \"ab\" means \"about,\" \"rcv\" means \"receive,\" and \"(the)mvs\" means \"themselves. \" (The \"the\" in parentheses is a contraction, dots 2-3-4-6. ) Figure 2 shows some examples of these special codes.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780387217086"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0387217088"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 304,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CUQOBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CUQOBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=CUQOBwAAQBAJ&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=CUQOBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=CUQOBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=CUQOBwAAQBAJ&rdid=book-CUQOBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/A_Guide_to_Data_Compression_Methods-sample-pdf.acsm?id=CUQOBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CUQOBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Braille&#39;s followers extended the capabilities of his code in several ways. One im portant extension is contractions. These are letters that, when they stand alone, mean words."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P4XjBwAAQBAJ",
+      "etag": "gJRh3ksI3Kc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P4XjBwAAQBAJ",
+      "volumeInfo": {
+        "title": "Data Compression",
+        "subtitle": "The Complete Reference",
+        "authors": [
+          "David Salomon"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2013-03-09",
+        "description": "Data compression is one of the most important techniques in computing engineering. From archiving data to CD-ROMs and from coding theory to image analysis, many facets of computing make use of data compression in one form or another. This book is intended to provide an overview of the many different types of compression: it includes a taxonomy, an analysis of the most common systems of compression, discussion of their relative benefits and disadvantages, and their most common usages. Readers are presupposed to have a basic understanding of computer science: essentially the storage of data in bytes and bits and computing terminology, but otherwise this book is self-contained. The book divides naturally into four main parts based on the main branches of data compression: run length encoding, statistical methods, dictionary-based methods, and lossy image compression (where in contrast to the other techniques, information in the data may be lossed but an acceptable standard of image quality retained). Detailed descriptions of many of the most well-known compression techniques are covered including: Zip, BinHex, Huffman coding, GIF and many others.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781475729399"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1475729391"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 440,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.4.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=P4XjBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=P4XjBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=P4XjBwAAQBAJ&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=P4XjBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=P4XjBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5387.72,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 5387.72,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=P4XjBwAAQBAJ&rdid=book-P4XjBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5387720000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 5387720000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Data_Compression-sample-pdf.acsm?id=P4XjBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P4XjBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book is intended to provide an overview of the many different types of compression: it includes a taxonomy, an analysis of the most common systems of compression, discussion of their relative benefits and disadvantages, and their most ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Oy3nBwAAQBAJ",
+      "etag": "sF6+lBU7pIE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Oy3nBwAAQBAJ",
+      "volumeInfo": {
+        "title": "Adaptive Data Compression",
+        "authors": [
+          "Ross N. Williams"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2012-12-06",
+        "description": "Following an exchange of correspondence, I met Ross in Adelaide in June 1988. I was approached by the University of Adelaide about being an external examiner for this dissertation and willingly agreed. Upon receiving a copy of this work, what struck me most was the scholarship with which Ross approaches and advances this relatively new field of adaptive data compression. This scholarship, coupled with the ability to express himself clearly using figures, tables, and incisive prose, demanded that Ross's dissertation be given a wider audience. And so this thesis was brought to the attention of Kluwer. The modern data compression paradigm furthered by this work is based upon the separation of adaptive context modelling, adaptive statistics, and arithmetic coding. This work offers the most complete bibliography on this subject I am aware of. It provides an excellent and lucid review of the field, and should be equally as beneficial to newcomers as to those of us already in the field.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781461540465"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1461540461"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 403,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Oy3nBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Oy3nBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Oy3nBwAAQBAJ&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Oy3nBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Oy3nBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9428.95,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 9428.95,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Oy3nBwAAQBAJ&rdid=book-Oy3nBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9428950000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 9428950000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Adaptive_Data_Compression-sample-pdf.acsm?id=Oy3nBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Oy3nBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Upon receiving a copy of this work, what struck me most was the scholarship with which Ross approaches and advances this relatively new field of adaptive data compression."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FOfTBwAAQBAJ",
+      "etag": "VOw8sUXcaX4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FOfTBwAAQBAJ",
+      "volumeInfo": {
+        "title": "Data Compression in Digital Systems",
+        "authors": [
+          "Roy Hoffman"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2012-12-06",
+        "description": "Data compression is now indispensable to products and services of many industries including computers, communications, healthcare, publishing and entertainment. This invaluable resource introduces this area to information system managers and others who need to understand how it is changing the world of digital systems. For those who know the technology well, it reveals what happens when data compression is used in real-world applications and provides guidance for future technology development.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781461560319"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1461560314"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 424,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FOfTBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FOfTBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=FOfTBwAAQBAJ&printsec=frontcover&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FOfTBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FOfTBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9428.95,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 9428.95,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=FOfTBwAAQBAJ&rdid=book-FOfTBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9428950000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 9428950000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Data_Compression_in_Digital_Systems-sample-pdf.acsm?id=FOfTBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FOfTBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Data compression is now indispensable to products and services of many industries including computers, communications, healthcare, publishing and entertainment."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "j61tAAAACAAJ",
+      "etag": "iOoq/lGz+8Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/j61tAAAACAAJ",
+      "volumeInfo": {
+        "title": "Introduction to Data Compression Standards",
+        "authors": [
+          "Nicholas Beser"
+        ],
+        "publisher": "Chapman & Hall",
+        "publishedDate": "1996-05-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0442019920"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780442019921"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=j61tAAAACAAJ&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=j61tAAAACAAJ&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_Data_Compression_Standar.html?hl=&id=j61tAAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=j61tAAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ONtQAAAAMAAJ",
+      "etag": "aaC0PIEHiO4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ONtQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Data and Image Compression",
+        "subtitle": "Tools and Techniques",
+        "authors": [
+          "Gilbert Held",
+          "Thomas R. Marshall"
+        ],
+        "publishedDate": "1996-06-04",
+        "description": "Now covering both data and image compression, this edition keeps pace with technology. It includes new coverage of fax and compression methods, as well as a range of compression-related tools to display, print, and convert images from one format to another. Reviews of the four most popular archive creation and compression performing programs are also included. Two disks include the coding in BASIC and C for many of the compression algorithms in the book.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015038149350"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 472,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ONtQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ONtQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ONtQAAAAMAAJ&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ONtQAAAAMAAJ&dq=intitle:%22Introduction+to+Data+Compression%22+inauthor:%22Blelloch%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Data_and_Image_Compression.html?hl=&id=ONtQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ONtQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Now covering both data and image compression, this edition keeps pace with technology."
+      }
+    }
+  ]
+}

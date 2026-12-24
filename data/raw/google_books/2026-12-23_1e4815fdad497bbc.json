@@ -1,0 +1,562 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 19,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "W-58tAEACAAJ",
+      "etag": "xTFlvOa1Lf4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/W-58tAEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, 12e Binder Ready Version with E-Text Reg Card Set",
+        "authors": [
+          "Jerry FitzGerald",
+          "Alan Dennis"
+        ],
+        "publisher": "Wiley",
+        "publishedDate": "2017-05-30",
+        "description": "Updated with the latest advances in the field, Jerry FitzGerald, Alan Dennis, and Alexandra Durcikova's 12th Edition of \"Business Data Communications and Networking,\" continues to provide the fundamental concepts and cutting-edge coverage of applications that students need to succeed in their careers. Authors FitzGerald, Dennis, and Durcikova have developed a foundation and balanced presentation from which new technologies and applications can be easily understood, evaluated, and compared.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1119447240"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781119447245"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=W-58tAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=W-58tAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=W-58tAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=W-58tAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=W-58tAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=W-58tAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Updated with the latest advances in the field, Jerry FitzGerald, Alan Dennis, and Alexandra Durcikova&#39;s 12th Edition of &quot;Business Data Communications and Networking,&quot; continues to provide the fundamental concepts and cutting-edge coverage ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T-W7wAEACAAJ",
+      "etag": "9GDtDAIlcPM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T-W7wAEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, Thirteenth Edition Student Choice Asia Edition",
+        "authors": [
+          "Fitzgerald"
+        ],
+        "publishedDate": "2019-02",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1119587980"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781119587989"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=T-W7wAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=T-W7wAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=T-W7wAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T-W7wAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0luymAEACAAJ",
+      "etag": "yesPQ1OzvH0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0luymAEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, Pod Tenth Edition",
+        "authors": [
+          "Fitzgerald"
+        ],
+        "publishedDate": "2013-02-01",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1118683048"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781118683040"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=0luymAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=0luymAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=0luymAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0luymAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ScuXwgEACAAJ",
+      "etag": "8FDrjdDOMoo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ScuXwgEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, Thirteeth Edition",
+        "authors": [
+          "Jerry Fitzgerald",
+          "Alan Dennis",
+          "Alexandra Durcikova"
+        ],
+        "publishedDate": "2017",
+        "description": "Including hands-on exercises to reinforce critical concepts, this book combines the foundational concepts with practical exercises to provide a well-grounded approach to networking in business today. --",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:1085181216"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 400,
+        "printType": "BOOK",
+        "categories": [
+          "Business networks"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ScuXwgEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ScuXwgEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=ScuXwgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ScuXwgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Includes hands-on exercises to reinforce critical concepts, this book combines the foundational concepts with practical exercises to provide a well-grounded approach to networking in business today. --"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hYw7oAEACAAJ",
+      "etag": "Pzuw770A+oc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hYw7oAEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, Twelth Edition Wiley E-Text Reg Card",
+        "authors": [
+          "Fitzgerald"
+        ],
+        "publishedDate": "2014-10-22",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1118936477"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781118936474"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=hYw7oAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=hYw7oAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=hYw7oAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hYw7oAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "F342nAEACAAJ",
+      "etag": "FyGaEwLw/yI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F342nAEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, Eleventh Edition Wiley E-Text Reg Card",
+        "authors": [
+          "Fitzgerald"
+        ],
+        "publishedDate": "2013-06-26",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1118766857"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781118766859"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=F342nAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=F342nAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=F342nAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F342nAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6Wi9zgEACAAJ",
+      "etag": "78GZHc7RUSA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6Wi9zgEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, 13e Epub Reg Card Set for Metropolitan St University",
+        "authors": [
+          "Alan Dennis",
+          "Jerry FitzGerald",
+          "Alexandra Durcikova"
+        ],
+        "publisher": "Wiley",
+        "publishedDate": "2018-05-02",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1119537215"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781119537212"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=6Wi9zgEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=6Wi9zgEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=6Wi9zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6Wi9zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fTuZPQAACAAJ",
+      "etag": "UdonBYOBi0Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fTuZPQAACAAJ",
+      "volumeInfo": {
+        "title": "Custom Business Data Communications and Networking , 7e Custom for York University End of Chapter Cas Es, Glossary, and Index (047139100x)",
+        "authors": [
+          "J FitzGerald",
+          "Alan Dennis"
+        ],
+        "publisher": "Wiley",
+        "publishedDate": "2003-08-15",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0470834358"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780470834350"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 56,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=fTuZPQAACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=fTuZPQAACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Custom_Business_Data_Communications_and.html?hl=&id=fTuZPQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fTuZPQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kZm9wAEACAAJ",
+      "etag": "oBQ1tp/K6lg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kZm9wAEACAAJ",
+      "volumeInfo": {
+        "title": "Business Data Communications and Networking, Thirteenth Edition Student Choice Australia and New Zealand Edition",
+        "authors": [
+          "Fitzgerald"
+        ],
+        "publishedDate": "2019-02",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1119587948"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781119587941"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=kZm9wAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=kZm9wAEACAAJ&dq=intitle:%22Business+Data+Communications+and+Networking%22+inauthor:%22Fitzgerald%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Business_Data_Communications_and_Network.html?hl=&id=kZm9wAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kZm9wAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

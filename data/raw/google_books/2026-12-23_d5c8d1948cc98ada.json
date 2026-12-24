@@ -1,0 +1,747 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 27,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "TFjNRAAACAAJ",
+      "etag": "EW2SytSR4Ls",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TFjNRAAACAAJ",
+      "volumeInfo": {
+        "title": "The Essential Guide to Telecommunications",
+        "authors": [
+          "Annabel Z. Dodd"
+        ],
+        "publisher": "Prentice Hall",
+        "publishedDate": "2000",
+        "description": "This is the second edition of the best selling Dodd book. This 2nd edition will be revised to bring the technology up-to-date and expand the book.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0130142956"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780130142955"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Telecommunication"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TFjNRAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TFjNRAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=TFjNRAAACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=TFjNRAAACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Essential_Guide_to_Telecommunication.html?hl=&id=TFjNRAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TFjNRAAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This is the second edition of the best selling Dodd book. This 2nd edition will be revised to bring the technology up-to-date and expand the book."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "P8cyPHE2IjMC",
+      "etag": "fJ6zwjlio3Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/P8cyPHE2IjMC",
+      "volumeInfo": {
+        "title": "The Essential Guide to Telecommunications",
+        "authors": [
+          "Dodd"
+        ],
+        "publisher": "Pearson Education India",
+        "publishedDate": "2006-09",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "817758961X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788177589610"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 622,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=P8cyPHE2IjMC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=P8cyPHE2IjMC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=P8cyPHE2IjMC&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=P8cyPHE2IjMC&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Essential_Guide_to_Telecommunication.html?hl=&id=P8cyPHE2IjMC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=P8cyPHE2IjMC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1QohzgEACAAJ",
+      "etag": "HWktD0iaAv4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1QohzgEACAAJ",
+      "volumeInfo": {
+        "title": "The Essential Guide to Telecommunications, Fifth Edition",
+        "authors": [
+          "Annabel Dodd"
+        ],
+        "publishedDate": "2012",
+        "description": "\"Annabel Dodd is a maestro when it comes to demystifying even the most complex telecommunications policies. She takes on the range of issues in the telecom world that shape how we learn, share information, conduct business, and enjoy entertainment. It's an illuminating, accessible account that provides a much-needed primer for anyone interested in communications policy.\" -Congressman Edward J. Markey, Ranking Member Subcommittee on Telecommunications, Trade and Consumer Protection \"Annabel Dodd's book is a clear guide and big picture view of technologies and industries. It is an up-to-date guide for anyone who wants to be familiar with important innovations and key technologies. This is truly an industry bible for mobile, Internet, and networking services.\" -Hiawatha Bray, technology reporter, Boston Globe A Completely Revised Bestseller with an Updated Industry Overview and New Coverage of Mobile Networks, LTE, Spectrum, Cloud Computing, and More! The #1 Telecom Guide for Businesspeople and Nontechnical Professionals, Fully Updated for Cloud Services, Social Media, and Advanced Mobile Networks Completely updated for the newest trends and technologies, The Essential Guide to Telecommunications, Fifth Edition, is the world's top-selling nontechnical guide to today's fast-changing telecommunications industry. More than 170,000 copies of previous editions are in print, and this indispensible resource has been translated into nine languages. Writing in plain language, Dodd demystifies today's most significant technologies, standards, and architectures. She introduces the industry-leading providers worldwide, explains where they fit in a fast-changing marketplace, and presents their key strategies. Coverage includes Assessing the massive business and technical implications of the cloud computing revolution How traffic from ubiquitous tools like Skype, Facebook, and smartphones are transforming networks Understanding recent radical changes in data centers How mobile carriers are balancing performance and cost in timing 4G upgrades How new concerns about regulation, security, and privacy are reshaping the industry This indispensable guide provides everything you need to know about telecommunications now-whether you're a salesperson, marketer, investor, or customer.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0137058845"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780137058846"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 600,
+        "printType": "BOOK",
+        "categories": [
+          "Telecommunication"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=1QohzgEACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=1QohzgEACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Essential_Guide_to_Telecommunication.html?hl=&id=1QohzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1QohzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "It is an up-to-date guide for anyone who wants to be familiar with important innovations and key technologies. This is truly an industry bible for mobile, Internet, and networking services."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lyTIwgEACAAJ",
+      "etag": "kxe+DuI3UUc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lyTIwgEACAAJ",
+      "volumeInfo": {
+        "title": "The Essential Guide to Telecommunication",
+        "authors": [
+          "Annabel Z. Dodd"
+        ],
+        "publishedDate": "2019",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0134507819"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780134507811"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "categories": [
+          "Telecommunication"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=lyTIwgEACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=lyTIwgEACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Essential_Guide_to_Telecommunication.html?hl=&id=lyTIwgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lyTIwgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book is a must-read for anyone who wants to understand the rapidly evolving world of telecommunications in the 21st century!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lX9dPgAACAAJ",
+      "etag": "2BTInuL8oeo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lX9dPgAACAAJ",
+      "volumeInfo": {
+        "title": "Essential Guide Telecommunications",
+        "authors": [
+          "Annabel Z. Dodd"
+        ],
+        "publisher": "Prentice Hall",
+        "publishedDate": "1999-07",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0130176125"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780130176127"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Telecommunication"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=lX9dPgAACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=lX9dPgAACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Essential_Guide_Telecommunications.html?hl=&id=lX9dPgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lX9dPgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xFG7AwAAQBAJ",
+      "etag": "XSuy3r1NhTg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xFG7AwAAQBAJ",
+      "volumeInfo": {
+        "title": "Telecom Today",
+        "subtitle": "Application & Management of Information Technology",
+        "authors": [
+          "Virender Kapoor",
+          "S. Tatke"
+        ],
+        "publisher": "Allied Publishers",
+        "publishedDate": "1999-06-25",
+        "description": "The infrastructural development of the capital intensive telecom sector would require a large number of people. These people would be managers, who need not necessarily be telecom engineers. In fact a large number of them would be from very diverse academic backgrounds, They will have to manage the technology and eventually act as a conduit for the technology to reach the end user. They ought to know more about the manag(~ment and applications of technology rather than the technology itself. Traditionally telecom is a hi-tech subject. Telecom engineers have to study the subject from the technical and mathematical perspectives. This book is for those, who would like to know all about telecommunications, without delving into detailed technical treatment of the subject. At the same time it will be a satisfying update for telecom engineers and professionals. Most books on telecomrnunications have a large technical content. This book deals with concepts which are essential for handling day to day affairs by a large number of decision makers. The technical depth is more than adequate. Its strength lies in the simplicity of appreach and presentation, a non-mathematical treatment of the subject and above all a very wide coverage. The global telecom infrastructure has been presented as a 'seamless system,' one component leading to the other. The structure of the book flows out of this concept. We have strived to present both analog and digital communications, techniques and their aplications in a straight forward manner. More than four hundred diagrams and a number of product photographs have been used as illustrations. Where relevant, live networks and systems from the Indian context have been used as examples for easy understanding. Clear shift from voice to data and now more recendy towards picture and video transmission has been emphasised and has been the overall theme while structuring the entire book as well as each chapter.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788170239604"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8170239605"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 745,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xFG7AwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xFG7AwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=xFG7AwAAQBAJ&printsec=frontcover&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xFG7AwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xFG7AwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 520.19,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 520.19,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xFG7AwAAQBAJ&rdid=book-xFG7AwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 520190000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 520190000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Telecom_Today-sample-pdf.acsm?id=xFG7AwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xFG7AwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Telecom engineers have to study the subject from the technical and mathematical perspectives. This book is for those, who would like to know all about telecommunications, without delving into detailed technical treatment of the subject."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UzOQUhE12s0C",
+      "etag": "iRyB5u9gI1U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UzOQUhE12s0C",
+      "volumeInfo": {
+        "title": "Telecommunications",
+        "subtitle": "Concepts, Development, and Management",
+        "authors": [
+          "W. John Blyth",
+          "Mary M. Blyth"
+        ],
+        "publisher": "McGraw-Hill/Glencoe",
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0026808412"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780026808415"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 386,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.7.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UzOQUhE12s0C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UzOQUhE12s0C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=UzOQUhE12s0C&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=UzOQUhE12s0C&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Telecommunications.html?hl=&id=UzOQUhE12s0C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UzOQUhE12s0C&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "N0BZDwAAQBAJ",
+      "etag": "hpnH/pB4osg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/N0BZDwAAQBAJ",
+      "volumeInfo": {
+        "title": "The Telecommunications Handbook",
+        "authors": [
+          "Kornel Terplan",
+          "Patricia A. Morreale"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2018-10-08",
+        "description": "A panel of renowned experts from around the world contributed to this authoritative handbook that covers the essential aspects of this most dynamic field of communications and networking activity. Edited by Dr. Kornel Terplan and Patricia Morreale - well known authorities in telecommunications- this important new handbook provides basic principles and definitions, details the tremendous advances in technology, outlines implementation techniques, and discusses the outstanding issues and key challenges faced by communications and networking specialists. The telecommunications topics addressed include: o Basic principles o Services on broadband networks o Signal processing and coding schemes o Mobile and wireless networks o DSL technologies o Digital video and multimedia o Quality of service o Regulation o Standards o Emerging technologies Exhaustive in scope and packed with diagrams, tables, and illustrations, The Telecommunications Handbook is an indispensable, detailed reference for engineers, analysts, managers, and students involved in a wide range of telecommunication and networking activities.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781420049633"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1420049631"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 412,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=N0BZDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=N0BZDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=N0BZDwAAQBAJ&printsec=frontcover&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=N0BZDwAAQBAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Telecommunications_Handbook.html?hl=&id=N0BZDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/The_Telecommunications_Handbook-sample-pdf.acsm?id=N0BZDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=N0BZDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A panel of renowned experts from around the world contributed to this authoritative handbook that covers the essential aspects of this most dynamic field of communications and networking activity."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2KviQQAACAAJ",
+      "etag": "17HOE5d+2sU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2KviQQAACAAJ",
+      "volumeInfo": {
+        "title": "The Essential Guide to Telecommunications",
+        "authors": [
+          "Annabel Dodd"
+        ],
+        "publishedDate": "2000",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9814035475"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789814035477"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 251,
+        "printType": "BOOK",
+        "categories": [
+          "Telecommunication"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=2KviQQAACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=2KviQQAACAAJ&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Essential_Guide_to_Telecommunication.html?hl=&id=2KviQQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2KviQQAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "wn1_DwAAQBAJ",
+      "etag": "LlOLMzwSW6Y",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wn1_DwAAQBAJ",
+      "volumeInfo": {
+        "title": "The Telecommunications Illustrated Dictionary",
+        "authors": [
+          "J.K. Petersen"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2018-10-08",
+        "description": "From fundamental physics concepts to the World Wide Web, the Telecommunications Illustrated Dictionary, Second Edition describes protocols, computer and telephone devices, basic security concepts, and Internet-related legislation, along with capsule biographies of the pioneering inventors who developed the technologies that changed our world. The new edition offers even more than the acclaimed and bestselling first edition, including: Thousands of new definitions and existing definitions updated and expanded Expanded coverage, from telegraph and radio technologies to modern wireline and mobile telephones, optical technologies, PDAs, and GPS-equipped devices More than 100 new charts and illustrations Expanded appendices with categorized RFC listings Categorized charts of ITU-T Series Recommendations that facilitate online lookups Hundreds of Web URLs and descriptions for major national and international standards and trade organizations Clear, comprehensive, and current, the Telecommunications Illustrated Dictionary, Second Edition is your key to understanding a rapidly evolving field that, perhaps more than any other, shapes the way we live.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781351836111"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1351836110"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1741,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "averageRating": 1,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wn1_DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wn1_DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=wn1_DwAAQBAJ&printsec=frontcover&dq=intitle:%22Basic+Telecom+Concepts%22+inauthor:%22Dodd%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wn1_DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wn1_DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11331.43,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 11331.43,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=wn1_DwAAQBAJ&rdid=book-wn1_DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11331430000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 11331430000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/The_Telecommunications_Illustrated_Dicti-sample-epub.acsm?id=wn1_DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/The_Telecommunications_Illustrated_Dicti-sample-pdf.acsm?id=wn1_DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wn1_DwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The new edition offers even more than the acclaimed and bestselling first edition, including: Thousands of new definitions and existing definitions updated and expanded Expanded coverage, from telegraph and radio technologies to modern ..."
+      }
+    }
+  ]
+}

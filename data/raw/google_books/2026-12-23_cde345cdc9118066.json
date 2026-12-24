@@ -1,0 +1,77 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "m84eAQAAIAAJ",
+      "etag": "UYvwKdMobew",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/m84eAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Management Information Systems",
+        "subtitle": "Managing the Digital Firm",
+        "authors": [
+          "Kenneth C. Laudon",
+          "Jane Price Laudon"
+        ],
+        "publisher": "Prentice Hall",
+        "publishedDate": "2006",
+        "description": "It's not business as usual anymore... that's why you need this seventh edition. Businesses can no longer survive without becoming digital. The Laudon's is the world's top-selling MIS text. Here you'll find opportunities to build the skills and acquire the knowledge you'll need to use information systems successfully. You'll find, along with MIS foundation concepts, up-to-the-minute coverage of digital firms, e-commerce, the wireless web, enterprise systems, customer relationship management, and many more. Includes free office XP training CD and interactive text on CD. Selected as a suggested resource for CAQ(R) Information Technology Systems exam preparation.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105114593820"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 744,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=m84eAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=m84eAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=m84eAQAAIAAJ&dq=isbn:9780131538412&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=m84eAQAAIAAJ&dq=isbn:9780131538412&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Management_Information_Systems.html?hl=&id=m84eAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=m84eAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "It&#39;s not business as usual anymore... that&#39;s why you need this seventh edition. Businesses can no longer survive without becoming digital. The Laudon&#39;s is the world&#39;s top-selling MIS text."
+      }
+    }
+  ]
+}

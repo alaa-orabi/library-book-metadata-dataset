@@ -1,0 +1,75 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "6acZAQAAIAAJ",
+      "etag": "pM5jYrruJds",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6acZAQAAIAAJ",
+      "volumeInfo": {
+        "title": "A First Course in Database Systems",
+        "authors": [
+          "Jeffrey D. Ullman",
+          "Jennifer Widom"
+        ],
+        "publishedDate": "1997",
+        "description": "The worlds of databases systems; Database modeling; The relational data model; Operations in the relational model; The database language SQL; Constraints and triggers in SQL; Systems aspects of SQL; Object-oriented query languages.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105019490429"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 504,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.9.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6acZAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6acZAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=6acZAQAAIAAJ&dq=isbn:9780138613372&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=6acZAQAAIAAJ&dq=isbn:9780138613372&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_First_Course_in_Database_Systems.html?hl=&id=6acZAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6acZAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This text covers the material most useful to the majority of database students: databases from the point of view of the database designer, user, and application programmer."
+      }
+    }
+  ]
+}

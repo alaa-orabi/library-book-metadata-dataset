@@ -1,0 +1,800 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 34,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "6ftYxEokK7AC",
+      "etag": "/R08TOhW8Nc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6ftYxEokK7AC",
+      "volumeInfo": {
+        "title": "Peer-to-Peer Computing",
+        "subtitle": "Building Supercomputers with Web Technologies",
+        "authors": [
+          "Alfred Wai-Sing Loo"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2007-10-18",
+        "description": "The Client/Server architecture for computing systems was first proposed in the late 1980s as an alternative to conventional mainframes. Processing in the mainframe quickly becomes a bottleneck in any system. Client/server models shift the processing burden to the client computer. Through workload sharing, client/server systems can improve efficiency while reducing costs. Companies are again searching for ways to improve their processing power without further investment in new hardware and software. Many client computers are idle most of the time, and have unused disk space. The next logical step is to maximise the use of these computers. The peer-to-peer (P2P) model is the answer. A new and simple peer-to-peer model will be introduced in this book, which will teach readers to install peer-to-peer systems in which users can share their computing power. The target readers are those who have basic Java knowledge and are interested in building (or testing the performance of) peer-to-peer systems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781846287473"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1846287472"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 279,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.5.9.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=6ftYxEokK7AC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=6ftYxEokK7AC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=6ftYxEokK7AC&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=6ftYxEokK7AC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6ftYxEokK7AC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=6ftYxEokK7AC&rdid=book-6ftYxEokK7AC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Peer_to_Peer_Computing-sample-epub.acsm?id=6ftYxEokK7AC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Peer_to_Peer_Computing-sample-pdf.acsm?id=6ftYxEokK7AC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6ftYxEokK7AC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The peer-to-peer (P2P) model is the answer. A new and simple peer-to-peer model will be introduced in this book, which will teach readers to install peer-to-peer systems in which users can share their computing power."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kd8_AAAAQBAJ",
+      "etag": "lEYqwdr3SM8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kd8_AAAAQBAJ",
+      "volumeInfo": {
+        "title": "Peer-to-Peer Computing",
+        "subtitle": "Principles and Applications",
+        "authors": [
+          "Quang Hieu Vu",
+          "Mihai Lupu",
+          "Beng Chin Ooi"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2009-10-20",
+        "description": "Peer-to-peer (P2P) technology, or peer computing, is a paradigm that is viewed as a potential technology for redesigning distributed architectures and, consequently, distributed processing. Yet the scale and dynamism that characterize P2P systems demand that we reexamine traditional distributed technologies. A paradigm shift that includes self-reorganization, adaptation and resilience is called for. On the other hand, the increased computational power of such networks opens up completely new applications, such as in digital content sharing, scientific computation, gaming, or collaborative work environments. In this book, Vu, Lupu and Ooi present the technical challenges offered by P2P systems, and the means that have been proposed to address them. They provide a thorough and comprehensive review of recent advances on routing and discovery methods; load balancing and replication techniques; security, accountability and anonymity, as well as trust and reputation schemes; programming models and P2P systems and projects. Besides surveying existing methods and systems, they also compare and evaluate some of the more promising schemes. The need for such a book is evident. It provides a single source for practitioners, researchers and students on the state of the art. For practitioners, this book explains best practice, guiding selection of appropriate techniques for each application. For researchers, this book provides a foundation for the development of new and more effective methods. For students, it is an overview of the wide range of advanced techniques for realizing effective P2P systems, and it can easily be used as a text for an advanced course on Peer-to-Peer Computing and Technologies, or as a companion text for courses on various subjects, such as distributed systems, and grid and cluster computing.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783642035142"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3642035140"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 330,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kd8_AAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kd8_AAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=kd8_AAAAQBAJ&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=kd8_AAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=kd8_AAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6061.26,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 6061.26,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=kd8_AAAAQBAJ&rdid=book-kd8_AAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6061260000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 6061260000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Peer_to_Peer_Computing-sample-pdf.acsm?id=kd8_AAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kd8_AAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "For practitioners, this book explains best practice, guiding selection of appropriate techniques for each application. For researchers, this book provides a foundation for the development of new and more effective methods."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tYB2QwAACAAJ",
+      "etag": "XEbfrnLxtug",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tYB2QwAACAAJ",
+      "volumeInfo": {
+        "title": "Web Engineering and Peer-to-peer Computing",
+        "subtitle": "NETWORKING 2002 Workshops : Revised Papers",
+        "authors": [
+          "Enrico Gregori (et al.)"
+        ],
+        "publishedDate": "2002",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:474932546"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 352,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=tYB2QwAACAAJ&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=tYB2QwAACAAJ&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Web_Engineering_and_Peer_to_peer_Computi.html?hl=&id=tYB2QwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tYB2QwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3ef8EM8xZR0C",
+      "etag": "1rWUT5ww/r4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3ef8EM8xZR0C",
+      "volumeInfo": {
+        "title": "Agents and Peer-to-Peer Computing",
+        "subtitle": "5th International Workshop, AP2PC 2006, Hakodate, Japan, May 9, 2006, Revised and Invited Papers",
+        "authors": [
+          "Sam Joseph",
+          "Zoran Despotovic",
+          "Sonia Bergamaschi",
+          "Moro Gianluca"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2008-07",
+        "description": "This book constitutes the thoroughly refereed post-workshop proceedings of the 5th International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2006, held in Hakodate, Japan, in May 2006, in the context of the 5th International Joint Conference on Autonomous Agents and Multi-Agent Systems, AAMAS 2006. The 10 revised full papers and 6 revised short papers presented together with 1 invited paper were carefully reviewed and selected from 23 submissions; they are fully revised to incorporate reviewers' comments and discussions at the workshop. The volume is organized in topical sections on P2P Infrastructure, agents in P2P, P2P search, and applications.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540797043"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3540797041"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 199,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3ef8EM8xZR0C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3ef8EM8xZR0C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=3ef8EM8xZR0C&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=3ef8EM8xZR0C&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Agents_and_Peer_to_Peer_Computing.html?hl=&id=3ef8EM8xZR0C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Agents_and_Peer_to_Peer_Computing-sample-epub.acsm?id=3ef8EM8xZR0C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Agents_and_Peer_to_Peer_Computing-sample-pdf.acsm?id=3ef8EM8xZR0C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3ef8EM8xZR0C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book constitutes the thoroughly refereed post-workshop proceedings of the 5th International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2006, held in Hakodate, Japan, in May 2006, in the context of the 5th International Joint ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lFQUswEACAAJ",
+      "etag": "UpZW+fYuNtM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lFQUswEACAAJ",
+      "volumeInfo": {
+        "title": "Agents and Peer-To-Peer Computing",
+        "authors": [
+          "Gianluca Moro",
+          "Manolis Koubarakis"
+        ],
+        "publishedDate": "2014-01-15",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3662163292"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783662163290"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 184,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lFQUswEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lFQUswEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=lFQUswEACAAJ&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=lFQUswEACAAJ&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Agents_and_Peer_To_Peer_Computing.html?hl=&id=lFQUswEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lFQUswEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "r49ZH_vnvvIC",
+      "etag": "+rheNtvfo5k",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/r49ZH_vnvvIC",
+      "volumeInfo": {
+        "title": "AP2PC 2002",
+        "authors": [
+          "Gianluca Moro",
+          "Manolis Koubarakis"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2003-07-09",
+        "description": "Peer-to-peer (P2P) computing is currently attracting enormous public attention, spurred by the popularity of file-sharing systems such as Napster, Gnutella, and Morpheus. In P2P systems a very large number of autonomous computing nodes, the peers, rely on each other for services. P2P networks are emerging as a new distributed computing paradigm because of their potential to harness the computing power of the hosts composing the network, and because they make their underutilized resources available to each other. This book brings together three especially commissioned invited articles, an introduction, and revised versions of the papers presented at the 1st International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2002, held in Bologna, Italy in July 2002. The book is organized into topical sections on peer-to-peer services, discovery and delivery of trustworthy services, and search and cooperation in peer-to-peer agent systems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540405382"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3540405380"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 182,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=r49ZH_vnvvIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=r49ZH_vnvvIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=r49ZH_vnvvIC&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=r49ZH_vnvvIC&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/AP2PC_2002.html?hl=&id=r49ZH_vnvvIC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/AP2PC_2002-sample-pdf.acsm?id=r49ZH_vnvvIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=r49ZH_vnvvIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book brings together three especially commissioned invited articles, an introduction, and revised versions of the papers presented at the 1st International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2002, held in Bologna, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Fz1RA3I7pjAC",
+      "etag": "ctosteq8e7E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Fz1RA3I7pjAC",
+      "volumeInfo": {
+        "title": "Agents and Peer-to-Peer Computing",
+        "subtitle": "4th International Workshop, AP2PC 2005, Utrecht, Netherlands, J Uly 25, 2005, Revised and Invited Papers",
+        "authors": [
+          "Zoran Despotovic"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2006-12-14",
+        "description": "This book constitutes the thoroughly refereed post-proceedings of the 4th International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2005, held in Utrecht, Netherlands, July 2005, in the context of the 4th International Joint Conference on Autonomous Agents and Multi-Agent Systems, AAMAS 2005. The 13 revised full papers cover trust and reputation, P2P infrastructure, semantic infrastructure, as well as community and mobile applications.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540490258"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3540490256"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 185,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Fz1RA3I7pjAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Fz1RA3I7pjAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Fz1RA3I7pjAC&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Fz1RA3I7pjAC&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Agents_and_Peer_to_Peer_Computing.html?hl=&id=Fz1RA3I7pjAC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Agents_and_Peer_to_Peer_Computing-sample-epub.acsm?id=Fz1RA3I7pjAC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Agents_and_Peer_to_Peer_Computing-sample-pdf.acsm?id=Fz1RA3I7pjAC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Fz1RA3I7pjAC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book constitutes the thoroughly refereed post-proceedings of the 4th International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2005, held in Utrecht, Netherlands, July 2005, in the context of the 4th International Joint ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tXIFCAAAQBAJ",
+      "etag": "O06Jux/j37U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tXIFCAAAQBAJ",
+      "volumeInfo": {
+        "title": "Agents and Peer-to-Peer Computing",
+        "subtitle": "Second International Workshop, AP2PC 2003, Melbourne, Australia, July 14, 2003, Revised and Invited Papers",
+        "authors": [
+          "Gianluca Moro",
+          "Claudio Sartori",
+          "Munindar P. Singh"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "2004-11-18",
+        "description": "Peer-to-peer (P2P) computing is currently attracting enormous public attention, spurred by the popularity of file-sharing systems such as Napster, Gnutella, Morpheus, Kaza, and several others. In P2P systems, a very large number of autonomous computing nodes, the peers, rely on each other for services. P2P networks are emerging as a new distributed computing paradigm because of their potential to harness the computing power and the storage capacity of the hosts composing the network, and because they realize a completely open decentralized environment where everybody can join in autonomously. Although researchers working on distributed computing, multiagent systems, databases, and networks have been using similar concepts for a long time, it is only recently that papers motivated by the current P2P paradigm have started appearing in high quality conferences and workshops. In particular, research on agent systems appears to be most relevant because multiagent systems have always been thought of as networks of autonomous peers since their inception. Agents, which can be superimposed on the P2P architecture, embody the description of task environments, decision-support capabilities, social behaviors, trust and reputation, and interaction protocols among peers. The emphasis on decentralization, autonomy, ease, and speed of growth that gives P2P its advantages also leads to significant potential problems. Most prominent among these are coordination – the ability of an agent to make decisions on its own actions in the context of activities of other agents, and scalability – the value of the P2P systems in how well they self-organize so as to scale along several dimensions, including complexity, heterogeneity of peers, robustness, traffic redistribution, etc. This book brings together an introduction, three invited articles, and revised versions of the papers presented at the Second International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2003, held in Melbourne, Australia, July 2003.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540258407"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "354025840X"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 217,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tXIFCAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tXIFCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=tXIFCAAAQBAJ&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=tXIFCAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=tXIFCAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=tXIFCAAAQBAJ&rdid=book-tXIFCAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Agents_and_Peer_to_Peer_Computing-sample-pdf.acsm?id=tXIFCAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tXIFCAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book brings together an introduction, three invited articles, and revised versions of the papers presented at the Second International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2003,held in Melbourne, Australia, July 2003."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oDTJCJ6ZatUC",
+      "etag": "Mpiwe4pv9MU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oDTJCJ6ZatUC",
+      "volumeInfo": {
+        "title": "Agents and Peer-to-Peer Computing",
+        "subtitle": "Third International Workshop, AP2PC 2004, New York, NY, USA, July 19, 2004, Revised and Invited Papers",
+        "authors": [
+          "Gianluca Moro",
+          "Sonia Bergamaschi"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2005-11-04",
+        "description": "Peer-to-peer (P2P) computing is attracting enormous media attention, spurred by the popularity of file sharing systems such as Napster, Gnutella, and Morpheus. The peers are autonomous, or as some call them, first-class citizens. P2P networks are emerging as a new distributed computing paradigm for their potential to harness the computing power of the hosts composing the network and make their under-utilized resources available to others. Although researchers working on distributed computing, multiagent systems, databases and networks have been using similar concepts for a long time, it is only recently that papers motivated by the current P2P paradigm have started appearing in high-quality conferences and workshops. Research in agent systems in particular appears to be most relevant because, since their inception, multiagent systems have always been thought of as networks of peers. The multiagent paradigm can thus be superimposed on the P2P architecture, where agents embody the description of the task environments, the decision-support capabilities, the collective behavior, and the interaction protocols of each peer. The emphasis in this context on decentralization, user autonomy, ease and speed of growth that gives P2P its advantages also leads to significant potential problems. Most prominent among these problems are coordination, the ability of an agent to make decisions on its own actions in the context of activities of other agents, and scalability, the value of the P2P systems lies in how well they scale along several dimensions, including complexity, heterogeneity of peers, robustness, traffic redistribution, and so on. This volume presents the fully revised papers presented at the Third International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2004, held in New York City on July 19, 2004 in the context of the Third International Joint Conference on Autonomous Agents and Multi-Agent Systems (AAMAS 2004). The volume is organized in topical sections on P2P networks and search performance, emergent communities and social behaviours, semantic integration, mobile P2P systems, adaptive systems, agent-based resource discovery, as well as trust and reputation.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540297550"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3540297553"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 258,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oDTJCJ6ZatUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oDTJCJ6ZatUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=oDTJCJ6ZatUC&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=oDTJCJ6ZatUC&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Agents_and_Peer_to_Peer_Computing.html?hl=&id=oDTJCJ6ZatUC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Agents_and_Peer_to_Peer_Computing-sample-epub.acsm?id=oDTJCJ6ZatUC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Agents_and_Peer_to_Peer_Computing-sample-pdf.acsm?id=oDTJCJ6ZatUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oDTJCJ6ZatUC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This volume presents the fully revised papers presented at the Third International Workshop on Agents and Peer-to-Peer Computing, AP2PC 2004, held in New York City on July 19, 2004 in the context of the Third International Joint Conference ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qJfLBQAAQBAJ",
+      "etag": "WCvfrAA/kFk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qJfLBQAAQBAJ",
+      "volumeInfo": {
+        "title": "Peer-to-Peer Computing",
+        "subtitle": "Applications, Architecture, Protocols, and Challenges",
+        "authors": [
+          "Yu-Kwong Ricky Kwok"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2011-08-17",
+        "description": "While people are now using peer-to-peer (P2P) applications for various processes, such as file sharing and video streaming, many research and engineering issues still need to be tackled in order to further advance P2P technologies. Peer-to-Peer Computing: Applications, Architecture, Protocols, and Challenges provides comprehensive theoretical and practical coverage of the major features of contemporary P2P systems and examines the obstacles to further success. Setting the stage for understanding important research issues in P2P systems, the book first introduces various P2P network architectures. It then details the topology control research problem as well as existing technologies for handling topology control issues. The author describes novel and interesting incentive schemes for enticing peers to cooperate and explores recent innovations on trust issues. He also examines security problems in a P2P network. The final chapter addresses the future of the field. Throughout the text, the highly popular P2P IPTV application, PPLive, is used as a case study to illustrate the practical aspects of the concepts covered. Addressing the unique challenges of P2P systems, this book presents practical applications of recent theoretical results in P2P computing. It also stimulates further research on critical issues, including performance and security problems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781439809358"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1439809356"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 214,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qJfLBQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qJfLBQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=qJfLBQAAQBAJ&printsec=frontcover&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=qJfLBQAAQBAJ&dq=intitle:%22Peer-to-Peer+Computing%22+inauthor:%22Milojicic%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Peer_to_Peer_Computing.html?hl=&id=qJfLBQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Peer_to_Peer_Computing-sample-pdf.acsm?id=qJfLBQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qJfLBQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Addressing the unique challenges of P2P systems, this book presents practical applications of recent theoretical results in P2P computing. It also stimulates further research on critical issues, including performance and security problems."
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "gTqbAgAAQBAJ",
+      "etag": "Ec8PDPD/JCE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/gTqbAgAAQBAJ",
+      "volumeInfo": {
+        "title": "Dreamweaver 8",
+        "subtitle": "The Missing Manual",
+        "authors": [
+          "David Sawyer McFarland"
+        ],
+        "publisher": "\"O'Reilly Media, Inc.\"",
+        "publishedDate": "2006",
+        "description": "\"Includes 140 pages of hands-on tutorials\"--Cover.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780596100568"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0596100566"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 952,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.4.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=gTqbAgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=gTqbAgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=gTqbAgAAQBAJ&printsec=frontcover&dq=isbn:9780596100568&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=gTqbAgAAQBAJ&dq=isbn:9780596100568&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dreamweaver_8.html?hl=&id=gTqbAgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=gTqbAgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Includes 140 pages of hands-on tutorials&quot;--Cover."
+      }
+    }
+  ]
+}

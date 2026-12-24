@@ -1,0 +1,58 @@
+table,column,type,description
+books.csv,book_id,text,"ISBN-13, or NOISBN-<hash> when none is known"
+books.csv,isbn13,text,Verified ISBN-13 of the edition
+books.csv,title,text,Book title
+books.csv,authors,text,"Authors, ' | ' separated"
+books.csv,edition,integer,Edition number
+books.csv,pub_date_utc,datetime (UTC),Publication date at 00:00 UTC; unknown month/day set to 01
+books.csv,pub_date_precision,text,"year, month or day: which parts of pub_date_utc are real"
+books.csv,publication_year,integer,Publication year
+books.csv,language,text,Language code (ISO 639)
+books.csv,categories,text,"Subjects/categories, ' | ' separated"
+books.csv,page_count,integer,Number of pages
+books.csv,availability,text,"Google Books viewability and saleability, or Open Library ebook access"
+books.csv,sources,text,APIs that supplied the record
+books.csv,openlibrary_id,text,Open Library key
+books.csv,google_id,text,Google Books volume id
+books.csv,openlibrary_raw_file,text,Raw Open Library file
+books.csv,google_raw_file,text,Raw Google Books file
+course_books.csv,item_id,text,Reading-list item: course id # position of the citation on the page
+course_books.csv,course_id,text,MIT OCW course slug
+course_books.csv,course_title,text,Course page title
+course_books.csv,source_url,text,Scraped page
+course_books.csv,raw_file,text,Raw snapshot in data/raw
+course_books.csv,raw_citation,text,Citation text as found on the page
+course_books.csv,cited_author,text,"Author(s) split from the citation, ' | ' separated"
+course_books.csv,cited_title,text,Title split from the citation
+course_books.csv,cited_edition,integer,Edition number cited
+course_books.csv,cited_year,integer,Year written in the citation
+course_books.csv,cited_isbn_raw,text,ISBN as written
+course_books.csv,cited_isbn13,text,Verified ISBN-13 from the citation
+course_books.csv,book_id,text,"ISBN-13, or NOISBN-<hash> when none is known"
+course_books.csv,match_method,text,"isbn, title or unresolved"
+course_books.csv,match_score,number,Title similarity 0-1 (title matches)
+course_books.csv,status,text,resolved or flagged
+course_books.csv,flag_reason,text,Why the item needs attention
+book_authors.csv,book_id,text,"ISBN-13, or NOISBN-<hash> when none is known"
+book_authors.csv,author_order,integer,Position of the author
+book_authors.csv,author,text,One author
+book_categories.csv,book_id,text,"ISBN-13, or NOISBN-<hash> when none is known"
+book_categories.csv,category_order,integer,Position of the category
+book_categories.csv,category,text,One category
+unresolved_titles.csv,item_id,text,Reading-list item: course id # position of the citation on the page
+unresolved_titles.csv,course_id,text,MIT OCW course slug
+unresolved_titles.csv,course_title,text,Course page title
+unresolved_titles.csv,source_url,text,Scraped page
+unresolved_titles.csv,raw_file,text,Raw snapshot in data/raw
+unresolved_titles.csv,raw_citation,text,Citation text as found on the page
+unresolved_titles.csv,cited_author,text,"Author(s) split from the citation, ' | ' separated"
+unresolved_titles.csv,cited_title,text,Title split from the citation
+unresolved_titles.csv,cited_edition,integer,Edition number cited
+unresolved_titles.csv,cited_year,integer,Year written in the citation
+unresolved_titles.csv,cited_isbn_raw,text,ISBN as written
+unresolved_titles.csv,cited_isbn13,text,Verified ISBN-13 from the citation
+unresolved_titles.csv,book_id,text,"ISBN-13, or NOISBN-<hash> when none is known"
+unresolved_titles.csv,match_method,text,"isbn, title or unresolved"
+unresolved_titles.csv,match_score,number,Title similarity 0-1 (title matches)
+unresolved_titles.csv,status,text,resolved or flagged
+unresolved_titles.csv,flag_reason,text,Why the item needs attention

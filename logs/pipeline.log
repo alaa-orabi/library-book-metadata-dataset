@@ -1,0 +1,196 @@
+2026-12-23T21:22:07Z INFO stage: scrape
+2026-12-23T21:22:08Z INFO 6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016: 1 citations
+2026-12-23T21:22:09Z INFO 6-0002-introduction-to-computational-thinking-and-data-science-fall-2016: 1 citations
+2026-12-23T21:22:10Z INFO 6-006-introduction-to-algorithms-spring-2008: 4 citations
+2026-12-23T21:22:11Z INFO 6-100l-introduction-to-cs-and-programming-using-python-fall-2022: 1 citations
+2026-12-23T21:22:12Z INFO 6-170-software-studio-spring-2013: 24 citations
+2026-12-23T21:22:12Z INFO scrape: 10 citations
+2026-12-23T21:22:12Z INFO stage: clean
+2026-12-23T21:22:12Z INFO clean: 10 raw = 8 kept + 2 rejected
+2026-12-23T21:22:12Z INFO stage: lookup
+2026-12-23T21:22:14Z WARNING HTTP 429, retry in 2s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:22:17Z WARNING HTTP 429, retry in 4s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:22:21Z WARNING HTTP 429, retry in 8s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:22:29Z WARNING HTTP 429, retry in 16s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:22:46Z ERROR request failed (HTTP 429): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:22:49Z WARNING HTTP 429, retry in 2s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:22:51Z WARNING HTTP 429, retry in 4s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:22:55Z WARNING HTTP 429, retry in 8s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:23:04Z WARNING HTTP 429, retry in 16s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:23:21Z ERROR request failed (HTTP 429): https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:23:21Z WARNING HTTP 429, retry in 2s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:23:24Z WARNING HTTP 429, retry in 4s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:23:28Z WARNING HTTP 429, retry in 8s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:23:36Z WARNING HTTP 429, retry in 16s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:23:52Z ERROR request failed (HTTP 429): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262529624&startIndex=0&maxResults=10
+2026-12-23T21:23:53Z WARNING HTTP 429, retry in 2s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:23:56Z WARNING HTTP 429, retry in 4s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:24:00Z WARNING HTTP 429, retry in 8s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:24:09Z WARNING HTTP 429, retry in 16s: https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:24:25Z ERROR request failed (HTTP 429): https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Introduction+to+Computation+and+Programming+Using+Python%3A+With+Application+to+Understanding+Data%22+inauthor%3A%22Guttag%22&startIndex=0&maxResults=10
+2026-12-23T21:24:32Z WARNING HTTP 429, retry in 2s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262032933&startIndex=0&maxResults=10
+2026-12-23T21:24:35Z WARNING HTTP 429, retry in 4s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262032933&startIndex=0&maxResults=10
+2026-12-23T21:24:39Z WARNING HTTP 429, retry in 8s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262032933&startIndex=0&maxResults=10
+2026-12-23T21:24:47Z WARNING HTTP 429, retry in 16s: https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262032933&startIndex=0&maxResults=10
+2026-12-23T21:25:04Z ERROR request failed (HTTP 429): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262032933&startIndex=0&maxResults=10
+2026-12-23T21:25:07Z ERROR skipped (too many failures for www.googleapis.com): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9783540709176&startIndex=0&maxResults=10
+2026-12-23T21:25:10Z ERROR skipped (too many failures for www.googleapis.com): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780262542364&startIndex=0&maxResults=10
+2026-12-23T21:25:13Z ERROR skipped (too many failures for www.googleapis.com): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780596517748&startIndex=0&maxResults=10
+2026-12-23T21:25:16Z ERROR skipped (too many failures for www.googleapis.com): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780321601667&startIndex=0&maxResults=10
+2026-12-23T21:25:19Z ERROR skipped (too many failures for www.googleapis.com): https://www.googleapis.com/books/v1/volumes?q=isbn%3A9780672328848&startIndex=0&maxResults=10
+2026-12-23T21:25:19Z INFO lookup: 6 openlibrary records
+2026-12-23T21:25:19Z INFO lookup: 0 google_books records
+2026-12-23T22:05:33Z INFO stage: scrape
+2026-12-23T22:05:33Z INFO 6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016: 1 citations
+2026-12-23T22:05:33Z INFO 6-0002-introduction-to-computational-thinking-and-data-science-fall-2016: 1 citations
+2026-12-23T22:05:34Z INFO 6-006-introduction-to-algorithms-spring-2008: 4 citations
+2026-12-23T22:05:34Z INFO 6-100l-introduction-to-cs-and-programming-using-python-fall-2022: 1 citations
+2026-12-23T22:05:34Z INFO 6-170-software-studio-spring-2013: 24 citations
+2026-12-23T22:05:34Z INFO scrape: 10 citations
+2026-12-23T22:05:34Z INFO stage: clean
+2026-12-23T22:05:34Z INFO clean: 10 raw = 8 kept + 2 rejected
+2026-12-23T22:05:34Z INFO stage: lookup
+2026-12-23T22:05:41Z INFO lookup: 6 openlibrary records
+2026-12-23T22:05:41Z INFO lookup: 7 google_books records
+2026-12-23T22:08:36Z INFO raw files verified against manifest: 0
+2026-12-23T22:08:36Z INFO stage: scrape
+2026-12-23T22:08:38Z INFO 6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016: 1 citations
+2026-12-23T22:08:39Z INFO 6-0002-introduction-to-computational-thinking-and-data-science-fall-2016: 1 citations
+2026-12-23T22:08:40Z INFO 6-006-introduction-to-algorithms-spring-2008: 4 citations
+2026-12-23T22:08:41Z INFO 6-100l-introduction-to-cs-and-programming-using-python-fall-2022: 1 citations
+2026-12-23T22:08:42Z INFO 6-170-software-studio-spring-2013: 24 citations
+2026-12-23T22:08:43Z INFO 6-171-software-engineering-for-web-applications-fall-2003: 2 citations
+2026-12-23T22:08:44Z INFO 6-828-operating-system-engineering-fall-2012: 2 citations
+2026-12-23T22:08:45Z INFO 6-830-database-systems-fall-2010: 2 citations
+2026-12-23T22:08:46Z INFO 1-264j-database-internet-and-systems-integration-technologies-fall-2013: 8 citations
+2026-12-23T22:08:47Z INFO 15-561-information-technology-essentials-spring-2005: 18 citations
+2026-12-23T22:08:48Z INFO 15-564-information-technology-i-spring-2003: 18 citations
+2026-12-23T22:08:49Z INFO 6-034-artificial-intelligence-fall-2010: 3 citations
+2026-12-23T22:08:50Z INFO 6-034-artificial-intelligence-spring-2005: 1 citations
+2026-12-23T22:08:51Z INFO 6-046j-design-and-analysis-of-algorithms-spring-2012: 18 citations
+2026-12-23T22:08:52Z INFO 6-046j-introduction-to-algorithms-sma-5503-fall-2005: 29 citations
+2026-12-23T22:08:52Z INFO scrape: 132 citations
+2026-12-23T22:08:52Z INFO stage: clean
+2026-12-23T22:08:52Z INFO clean: 132 raw = 108 kept + 24 rejected
+2026-12-23T22:08:52Z INFO stage: lookup
+2026-12-23T22:10:13Z WARNING invalid publication date '196?' (MX0_tAEACAAJ)
+2026-12-23T22:10:39Z WARNING invalid publication date '192?' (wAUBGwAACAAJ)
+2026-12-23T22:13:58Z WARNING invalid publication date '2007-10-?' (/books/OL51275278M)
+2026-12-23T22:14:50Z INFO lookup: 109 openlibrary records
+2026-12-23T22:14:50Z INFO lookup: 232 google_books records
+2026-12-23T22:14:50Z INFO stage: integrate
+2026-12-23T22:14:50Z INFO integrate: 108 items, 81 books
+2026-12-23T22:14:50Z INFO stage: transform
+2026-12-23T22:14:50Z INFO transform: book_authors.csv 105 rows
+2026-12-23T22:14:50Z INFO transform: book_categories.csv 481 rows
+2026-12-23T22:14:50Z INFO stage: validate
+2026-12-23T22:14:50Z INFO validate: 13/13 checks passed
+2026-12-23T22:14:50Z INFO stage: publish
+2026-12-23T22:14:51Z INFO publish: 81 books, 108 links, 6 figures
+2026-12-23T22:14:51Z INFO done
+2026-12-23T22:33:49Z INFO raw files verified against manifest: 371
+2026-12-23T22:33:49Z INFO stage: scrape
+2026-12-23T22:33:49Z INFO 6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016: 1 citations
+2026-12-23T22:33:49Z INFO 6-0002-introduction-to-computational-thinking-and-data-science-fall-2016: 1 citations
+2026-12-23T22:33:49Z INFO 6-006-introduction-to-algorithms-spring-2008: 4 citations
+2026-12-23T22:33:49Z INFO 6-100l-introduction-to-cs-and-programming-using-python-fall-2022: 1 citations
+2026-12-23T22:33:49Z INFO 6-170-software-studio-spring-2013: 24 citations
+2026-12-23T22:33:49Z INFO 6-171-software-engineering-for-web-applications-fall-2003: 2 citations
+2026-12-23T22:33:49Z INFO 6-828-operating-system-engineering-fall-2012: 2 citations
+2026-12-23T22:33:49Z INFO 6-830-database-systems-fall-2010: 2 citations
+2026-12-23T22:33:49Z INFO 1-264j-database-internet-and-systems-integration-technologies-fall-2013: 8 citations
+2026-12-23T22:33:49Z INFO 15-561-information-technology-essentials-spring-2005: 18 citations
+2026-12-23T22:33:49Z INFO 15-564-information-technology-i-spring-2003: 18 citations
+2026-12-23T22:33:50Z INFO 6-034-artificial-intelligence-fall-2010: 3 citations
+2026-12-23T22:33:50Z INFO 6-034-artificial-intelligence-spring-2005: 1 citations
+2026-12-23T22:33:50Z INFO 6-046j-design-and-analysis-of-algorithms-spring-2012: 18 citations
+2026-12-23T22:33:50Z INFO 6-046j-introduction-to-algorithms-sma-5503-fall-2005: 29 citations
+2026-12-23T22:33:50Z INFO scrape: 132 citations
+2026-12-23T22:33:50Z INFO stage: clean
+2026-12-23T22:33:50Z INFO clean: 132 raw = 108 kept + 24 rejected
+2026-12-23T22:33:50Z INFO stage: lookup
+2026-12-23T22:33:50Z WARNING invalid publication date '196?' (MX0_tAEACAAJ)
+2026-12-23T22:33:50Z WARNING invalid publication date '192?' (wAUBGwAACAAJ)
+2026-12-23T22:33:50Z WARNING invalid publication date '2007-10-?' (/books/OL51275278M)
+2026-12-23T22:33:50Z INFO lookup: 109 openlibrary records
+2026-12-23T22:33:50Z INFO lookup: 232 google_books records
+2026-12-23T22:33:50Z INFO stage: integrate
+2026-12-23T22:33:50Z INFO integrate: 108 items, 81 books
+2026-12-23T22:33:50Z INFO stage: transform
+2026-12-23T22:33:50Z INFO transform: book_authors.csv 105 rows
+2026-12-23T22:33:50Z INFO transform: book_categories.csv 481 rows
+2026-12-23T22:33:50Z INFO stage: validate
+2026-12-23T22:33:50Z INFO validate: 13/13 checks passed
+2026-12-23T22:33:50Z INFO stage: publish
+2026-12-23T22:33:51Z INFO publish: 81 books, 108 links, 6 figures
+2026-12-23T22:33:51Z INFO done
+2026-12-23T22:55:36Z INFO raw files verified against manifest: 371
+2026-12-23T22:55:36Z INFO stage: scrape
+2026-12-23T22:55:36Z INFO 6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016: 1 citations
+2026-12-23T22:55:36Z INFO 6-0002-introduction-to-computational-thinking-and-data-science-fall-2016: 1 citations
+2026-12-23T22:55:36Z INFO 6-006-introduction-to-algorithms-spring-2008: 4 citations
+2026-12-23T22:55:36Z INFO 6-100l-introduction-to-cs-and-programming-using-python-fall-2022: 1 citations
+2026-12-23T22:55:36Z INFO 6-170-software-studio-spring-2013: 24 citations
+2026-12-23T22:55:36Z INFO 6-171-software-engineering-for-web-applications-fall-2003: 2 citations
+2026-12-23T22:55:36Z INFO 6-828-operating-system-engineering-fall-2012: 2 citations
+2026-12-23T22:55:36Z INFO 6-830-database-systems-fall-2010: 2 citations
+2026-12-23T22:55:36Z INFO 1-264j-database-internet-and-systems-integration-technologies-fall-2013: 8 citations
+2026-12-23T22:55:36Z INFO 15-561-information-technology-essentials-spring-2005: 18 citations
+2026-12-23T22:55:36Z INFO 15-564-information-technology-i-spring-2003: 18 citations
+2026-12-23T22:55:36Z INFO 6-034-artificial-intelligence-fall-2010: 3 citations
+2026-12-23T22:55:36Z INFO 6-034-artificial-intelligence-spring-2005: 1 citations
+2026-12-23T22:55:36Z INFO 6-046j-design-and-analysis-of-algorithms-spring-2012: 18 citations
+2026-12-23T22:55:36Z INFO 6-046j-introduction-to-algorithms-sma-5503-fall-2005: 29 citations
+2026-12-23T22:55:36Z INFO scrape: 132 citations
+2026-12-23T22:55:36Z INFO stage: clean
+2026-12-23T22:55:37Z INFO clean: 132 raw = 108 kept + 24 rejected
+2026-12-23T22:55:37Z INFO stage: lookup
+2026-12-23T22:55:37Z WARNING invalid publication date '196?' (MX0_tAEACAAJ)
+2026-12-23T22:55:37Z WARNING invalid publication date '192?' (wAUBGwAACAAJ)
+2026-12-23T22:55:37Z WARNING invalid publication date '2007-10-?' (/books/OL51275278M)
+2026-12-23T22:55:37Z INFO lookup: 109 openlibrary records
+2026-12-23T22:55:37Z INFO lookup: 232 google_books records
+2026-12-23T22:55:37Z INFO stage: integrate
+2026-12-23T22:55:37Z INFO integrate: 108 items, 81 books
+2026-12-23T22:55:37Z INFO stage: transform
+2026-12-23T22:55:37Z INFO transform: book_authors.csv 105 rows
+2026-12-23T22:55:37Z INFO transform: book_categories.csv 481 rows
+2026-12-23T22:55:37Z INFO stage: validate
+2026-12-23T22:55:37Z INFO validate: 13/13 checks passed
+2026-12-23T22:55:37Z INFO stage: publish
+2026-12-23T22:57:35Z INFO raw files verified against manifest: 371
+2026-12-23T22:57:35Z INFO stage: scrape
+2026-12-23T22:57:35Z INFO 6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016: 1 citations
+2026-12-23T22:57:35Z INFO 6-0002-introduction-to-computational-thinking-and-data-science-fall-2016: 1 citations
+2026-12-23T22:57:35Z INFO 6-006-introduction-to-algorithms-spring-2008: 4 citations
+2026-12-23T22:57:35Z INFO 6-100l-introduction-to-cs-and-programming-using-python-fall-2022: 1 citations
+2026-12-23T22:57:35Z INFO 6-170-software-studio-spring-2013: 24 citations
+2026-12-23T22:57:35Z INFO 6-171-software-engineering-for-web-applications-fall-2003: 2 citations
+2026-12-23T22:57:35Z INFO 6-828-operating-system-engineering-fall-2012: 2 citations
+2026-12-23T22:57:35Z INFO 6-830-database-systems-fall-2010: 2 citations
+2026-12-23T22:57:35Z INFO 1-264j-database-internet-and-systems-integration-technologies-fall-2013: 8 citations
+2026-12-23T22:57:35Z INFO 15-561-information-technology-essentials-spring-2005: 18 citations
+2026-12-23T22:57:35Z INFO 15-564-information-technology-i-spring-2003: 18 citations
+2026-12-23T22:57:35Z INFO 6-034-artificial-intelligence-fall-2010: 3 citations
+2026-12-23T22:57:35Z INFO 6-034-artificial-intelligence-spring-2005: 1 citations
+2026-12-23T22:57:35Z INFO 6-046j-design-and-analysis-of-algorithms-spring-2012: 18 citations
+2026-12-23T22:57:35Z INFO 6-046j-introduction-to-algorithms-sma-5503-fall-2005: 29 citations
+2026-12-23T22:57:35Z INFO scrape: 132 citations
+2026-12-23T22:57:35Z INFO stage: clean
+2026-12-23T22:57:36Z INFO clean: 132 raw = 108 kept + 24 rejected
+2026-12-23T22:57:36Z INFO stage: lookup
+2026-12-23T22:57:36Z WARNING invalid publication date '196?' (MX0_tAEACAAJ)
+2026-12-23T22:57:36Z WARNING invalid publication date '192?' (wAUBGwAACAAJ)
+2026-12-23T22:57:36Z WARNING invalid publication date '2007-10-?' (/books/OL51275278M)
+2026-12-23T22:57:36Z INFO lookup: 109 openlibrary records
+2026-12-23T22:57:36Z INFO lookup: 232 google_books records
+2026-12-23T22:57:36Z INFO stage: integrate
+2026-12-23T22:57:36Z INFO integrate: 108 items, 81 books
+2026-12-23T22:57:36Z INFO stage: transform
+2026-12-23T22:57:36Z INFO transform: book_authors.csv 105 rows
+2026-12-23T22:57:36Z INFO transform: book_categories.csv 481 rows
+2026-12-23T22:57:36Z INFO stage: validate
+2026-12-23T22:57:36Z INFO validate: 13/13 checks passed
+2026-12-23T22:57:36Z INFO stage: publish
+2026-12-23T22:57:36Z INFO publish: 81 books, 108 links, 6 figures
+2026-12-23T22:57:36Z INFO done

@@ -1,0 +1,82 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "iuGuqQWrnRUC",
+      "etag": "BLBsGxZMfYs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/iuGuqQWrnRUC",
+      "volumeInfo": {
+        "title": "The Practical SQL Handbook",
+        "subtitle": "Using SQL Variants",
+        "authors": [
+          "Judith S. Bowman",
+          "Sandra L. Emerson",
+          "Marcy Darnovsky"
+        ],
+        "publisher": "Alyson Publishing",
+        "publishedDate": "2001",
+        "description": "This latest edition of the best-selling implementation guide to the Structured Query Language teaches SQL fundamentals while providing practical solutions for critical business applications. The Practical SQL Handbook, Fourth Edition now includes expanded platform SQL coverage and extensive real-world examples based on feedback from actual SQL users. The Practical SQL Handbook begins with a step-by-step introduction to SQL basics and examines the issues involved in designing SQL-based database applications. It fully explores SQL's most popular implementations from industry leaders, Oracle, Microsoft, Sybase, and Informix. Highlights include: Detailed coverage of SQL commands for creating databases, tables, and indexes, and for adding, changing, and deleting data Using the SELECT command to retrieve specific data Handling NULL values (missing information) in a relational database Joining tables, including self joins and outer joins (ANSI and WHERE-clause syntax) Working with nested queries (subqueries) to get data from multiple tables Creating views (virtual tables) to provide customized access to data Using SQL functions A bonus CD-ROM contains a time-limited, full-feature version of the Sybase(R) Adaptive Server Anywhere(TM) software as well as the sample database, scripts, and examples included in the book. The Practical SQL Handbook is the most complete reference available for day-to-day SQL implementations. 0201703092B05222001",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201703092"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201703092"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 26,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=iuGuqQWrnRUC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=iuGuqQWrnRUC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=iuGuqQWrnRUC&dq=isbn:9780201703092&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=iuGuqQWrnRUC&dq=isbn:9780201703092&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Practical_SQL_Handbook.html?hl=&id=iuGuqQWrnRUC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=iuGuqQWrnRUC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This latest edition of the best-selling implementation guide to the Structured Query Language teaches SQL fundamentals while providing practical solutions for critical business applications."
+      }
+    }
+  ]
+}
